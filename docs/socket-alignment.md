@@ -25,6 +25,6 @@ This is CAD and routing verification. It does not replace a physical socket, swi
 The top Choc switch is now a separate mechanical assembly using the C400230
 supplier mesh imported with `tsci import`. It adds no duplicated electrical
 contacts. The switch body, keycap envelope and locked stem share the same
-origin and thumb rotation. The key plate top is at Z 3.8 mm, at the actual
-model flange. Native exported meshes are checked by `check-assembly-models.py`;
+origin and thumb rotation. The key plate top is now at Z 3.0 mm, at the actual
+model flange underside. Native exported meshes are checked by `check-assembly-models.py`;
 keycaps and the raw-panel model remain mechanical envelopes.

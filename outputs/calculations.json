@@ -25,7 +25,7 @@
     "ilimOhms": 24000,
     "nominalInputLimitMa": 100,
     "batteryRegulationV": 4.2,
-    "battery": "Candidate Adafruit 1578 protected 500mAh, charge limit <=500mA, $7.95 listed. NTC must be attached externally."
+    "battery": "Candidate Adafruit 1578 protected 500mAh, charge limit <=500mA. NTC must be attached externally."
   },
   "batteryLife": {
     "assumptions": "Scenario 3V currents include MCU/radio, scan and display. 60Hz VCOM thread cost is NOT characterized; actual runtime may be much shorter. Assumed 85% regulator efficiency, 11uA regulator IQ, 4uA charger drain, 80% usable capacity, continuous operation.",

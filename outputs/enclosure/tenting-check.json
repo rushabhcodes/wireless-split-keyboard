@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "construction": "Lift-out PLA cradle; 0.5 mm contour clearance, 1.4 mm retaining lip; 1 mm adhesive rubber below frame",
+  "halves": {
+    "left": {
+      "5": {
+        "watertight": true,
+        "volumeMm3": 31508.235,
+        "boundsMm": [
+          [
+            -75.11284637451172,
+            -60.516998291015625,
+            1.0
+          ],
+          [
+            76.99540710449219,
+            60.525001525878906,
+            17.489025115966797
+          ]
+        ],
+        "caseRotationYDegrees": -5,
+        "caseLiftZMm": 20.1941,
+        "lowestCaseFloorAboveDeskMm": 3,
+        "retainerHeightMm": 1.4,
+        "contourClearanceMm": 0.5,
+        "minimumKeyAndCellLoadProjectionMarginMm": 12.438,
+        "portWindowAboveRetainerMm": 3.4
+      },
+      "10": {
+        "watertight": true,
+        "volumeMm3": 54110.177,
+        "boundsMm": [
+          [
+            -73.33796691894531,
+            -60.516876220703125,
+            1.0
+          ],
+          [
+            77.0887680053711,
+            60.525001525878906,
+            30.483474731445312
+          ]
+        ],
+        "caseRotationYDegrees": -10,
+        "caseLiftZMm": 26.4573,
+        "lowestCaseFloorAboveDeskMm": 3,
+        "retainerHeightMm": 1.4,
+        "contourClearanceMm": 0.5,
+        "minimumKeyAndCellLoadProjectionMarginMm": 10.505,
+        "portWindowAboveRetainerMm": 3.4
+      },
+      "15": {
+        "watertight": true,
+        "volumeMm3": 75737.399,
+        "boundsMm": [
+          [
+            -71.02397155761719,
+            -60.51666259765625,
+            1.0
+          ],
+          [
+            76.61446380615234,
+            60.525001525878906,
+            43.289730072021484
+          ]
+        ],
+        "caseRotationYDegrees": -15,
+        "caseLiftZMm": 32.5419,
+        "lowestCaseFloorAboveDeskMm": 3,
+        "retainerHeightMm": 1.4,
+        "contourClearanceMm": 0.5,
+        "minimumKeyAndCellLoadProjectionMarginMm": 8.511,
+        "portWindowAboveRetainerMm": 3.4
+      }
+    },
+    "right": {
+      "5": {
+        "watertight": true,
+        "volumeMm3": 31508.235,
+        "boundsMm": [
+          [
+            -76.99540710449219,
+            -60.516998291015625,
+            1.0
+          ],
+          [
+            75.11284637451172,
+            60.525001525878906,
+            17.489025115966797
+          ]
+        ],
+        "caseRotationYDegrees": 5,
+        "caseLiftZMm": 20.1941,
+        "lowestCaseFloorAboveDeskMm": 3,
+        "retainerHeightMm": 1.4,
+        "contourClearanceMm": 0.5,
+        "minimumKeyAndCellLoadProjectionMarginMm": 12.438,
+        "portWindowAboveRetainerMm": 3.4
+      },
+      "10": {
+        "watertight": true,
+        "volumeMm3": 54110.177,
+        "boundsMm": [
+          [
+            -77.0887680053711,
+            -60.516876220703125,
+            1.0
+          ],
+          [
+            73.33796691894531,
+            60.525001525878906,
+            30.483474731445312
+          ]
+        ],
+        "caseRotationYDegrees": 10,
+        "caseLiftZMm": 26.4573,
+        "lowestCaseFloorAboveDeskMm": 3,
+        "retainerHeightMm": 1.4,
+        "contourClearanceMm": 0.5,
+        "minimumKeyAndCellLoadProjectionMarginMm": 10.505,
+        "portWindowAboveRetainerMm": 3.4
+      },
+      "15": {
+        "watertight": true,
+        "volumeMm3": 75737.399,
+        "boundsMm": [
+          [
+            -76.61446380615234,
+            -60.51666259765625,
+            1.0
+          ],
+          [
+            71.02397155761719,
+            60.525001525878906,
+            43.289730072021484
+          ]
+        ],
+        "caseRotationYDegrees": 15,
+        "caseLiftZMm": 32.5419,
+        "lowestCaseFloorAboveDeskMm": 3,
+        "retainerHeightMm": 1.4,
+        "contourClearanceMm": 0.5,
+        "minimumKeyAndCellLoadProjectionMarginMm": 8.511,
+        "portWindowAboveRetainerMm": 3.4
+      }
+    }
+  }
+}

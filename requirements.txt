@@ -7,3 +7,5 @@ mapbox-earcut>=2,<3
 manifold3d>=3,<4
 reportlab>=4,<5
 pypdf>=6,<7
+scipy>=1.16,<2
+networkx>=3,<4

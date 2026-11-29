@@ -1,0 +1,5308 @@
+{
+  "passed": true,
+  "method": "Native GLB triangles; matching watertight case STLs for booleans; conservative clipped-slab envelopes for open vendor switch shells and convex solids for other open vendor shells; full key travel",
+  "maximumKeyTravelMm": 3.5,
+  "encoderTipZMm": 22.3,
+  "knobTopZMm": 24,
+  "previousKnobTopZMm": 28,
+  "knobBottomZMm": 14,
+  "knobNeckClearanceAtFullPushMm": 0.9,
+  "keycapAtRestZMm": [
+    8.1,
+    11.9
+  ],
+  "keycapAtFullPressZMm": [
+    4.6,
+    8.4
+  ],
+  "batteryNominalMm": [
+    29,
+    36,
+    4.75
+  ],
+  "caseFastener": "M2 x 12, head <=3.5 mm OD / <=1.3 mm high",
+  "screwHeadToFullPressCapMm": 0.3,
+  "bottomPartsEnteringBatteryBounds": [],
+  "checks": [
+    {
+      "pair": "SW1 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW1 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW2 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW3 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW4 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW5 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW6 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW7 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW8 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW9 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW10 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW11 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW12 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW13 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW14 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW15 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW16 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW17 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW18 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW19 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW20 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW21 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW22 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW23 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW24 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW26 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW27 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW28 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW29 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        1.8,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.7
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        1.7,
+        2.3
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        2.3,
+        2.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        1.4,
+        1.5
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        1.5,
+        1.6
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        2.8,
+        3.0
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 switch / plate slab",
+      "zMm": [
+        3.0,
+        3.8
+      ],
+      "conservativeIntersectionMm2": 0.0
+    },
+    {
+      "pair": "SW30 full-press cap / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 full-press cap / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH3 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 full-press cap / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH4 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 full-press cap / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH5 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 full-press cap / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH6 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 full-press cap / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH7 screw",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH3 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH4 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH5 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH6 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 fixed switch / TH7 spacer",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 full-press cap / fixed housing",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "LCD_GLASS / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "LCD_GLASS / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "LCD_ACTIVE / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "LCD_ACTIVE / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "LCD_FLEX / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "LCD_FLEX / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_LCD / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_LCD / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_USB / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_USB / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW_PWR / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW_PWR / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "ENC1_KNOB / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "ENC1_KNOB / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "BATTERY_CELL / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "BATTERY_CELL / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "BATTERY_LABEL / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "BATTERY_LABEL / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW3 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D3 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW4 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D4 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW5 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D5 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW6 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D6 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW7 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D7 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW8 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D8 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW9 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D9 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW10 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D10 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW11 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D11 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW12 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D12 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW13 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D13 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW14 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D14 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW15 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D15 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW16 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D16 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW17 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D17 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW18 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D18 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW19 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D19 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW20 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D20 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW21 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D21 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW22 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D22 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW23 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D23 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW24 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D24 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW26 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D26 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW27 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D27 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW28 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D28 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW29 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D29 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW30 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D30 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "D_ENC / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "U1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N9 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N5 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N6 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N7 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N8 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N12 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N14 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N15 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N16 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N20 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_N21 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "L_N2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "L_N3 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_X1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_X2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_XL1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_XL2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_DEC3 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "Y_HF / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "Y_LF / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_RF1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "L_RF1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_RF2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_RF_T1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_RF_T2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "U_CHG / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_CH_IN / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_CH_BAT / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_CH_SYS / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_ISET / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_ILIM / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_STAT1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_STAT2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_NTC / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "U_REG / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_REG_IN / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_REG_OUT1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_REG_OUT2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_FB_TOP / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_FB_BOTTOM / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_REG_EN / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW_PWR / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_BAT / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_LCD1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_LCD2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_LCD_SCS / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_LCD_DISP / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_LCD_GATE / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_LCD_EN / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "Q_LCD_P / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "Q_LCD_N / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_USB / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "U_ESD / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_CC1 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_CC2 / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_USB_VBUS / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "SW_RESET / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_RST / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_BAT_TOP / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_BAT_BOTTOM / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "C_BAT_SENSE / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_BAT_GATE / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "R_BAT_EN / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "Q_BAT_P / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "Q_BAT_N / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "10 degree cradle / case",
+      "intersectionMm3": 0.000158
+    },
+    {
+      "pair": "5 degree cradle / case STL",
+      "intersectionMm3": 0.000162
+    },
+    {
+      "pair": "USB plug / case",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "5 degree cradle / USB plug",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "power access / case",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "5 degree cradle / power access",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "10 degree cradle / case STL",
+      "intersectionMm3": 0.000173
+    },
+    {
+      "pair": "USB plug / case",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "10 degree cradle / USB plug",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "power access / case",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "10 degree cradle / power access",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "15 degree cradle / case STL",
+      "intersectionMm3": 0.00021
+    },
+    {
+      "pair": "USB plug / case",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "15 degree cradle / USB plug",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "power access / case",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "15 degree cradle / power access",
+      "intersectionMm3": 0.0
+    }
+  ],
+  "glbSha256": "3b17f953779f98a11dcc5eacee414ec74cab847582d914704ec556a5080e090c",
+  "circuitJsonSha256": "991ac8e2451e84ed3d7596d8abf4216941ccc97fcbc9bf0d21360159562f9022",
+  "physicalFitTested": false,
+  "limitations": "Nominal CAD dimensions, illustrative keycaps and battery; FPC pin-1, contact engagement, actual stem fit, printing tolerances and stability need a physical prototype."
+}

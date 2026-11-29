@@ -4,6 +4,7 @@ import { convertCircuitJsonToGltf } from 'circuit-json-to-gltf'
 import { convertCircuitJsonToSchematicSvg, convertCircuitJsonToStackedSchematicSheetsSvg } from 'circuit-to-svg'
 import { renderGLTFToPNGFromGLB } from 'poppygl'
 import { Resvg } from '@resvg/resvg-js'
+import { renderMechanicalReferences } from './mechanicalReferences'
 
 const cli = Bun.spawn([
   process.execPath, 'node_modules/tscircuit/cli.mjs', 'build',
@@ -25,6 +26,7 @@ for (const half of ['left', 'right']) {
     width: 1600, height: 1200, supersampling: 2, projection: 'orthographic',
     orthographicHeight: 145, camPos: [145,180,-145], lookAt: [0,-1,0], up: 'y+', backgroundColor: '#edf1f5', ambient: .6,
   }))
+  await renderMechanicalReferences(json,glb,half as 'left'|'right',folder)
   await mkdir(`${folder}/schematics`, { recursive: true })
   const sheets = json.filter((element: { type: string }) => element.type === 'schematic_sheet')
   for (const sheet of sheets) {

@@ -1,8 +1,8 @@
 {
   "half": "left",
   "passed": true,
-  "circuitJsonSha256": "4fb6c9d7a21f38c56b9ab49059a021d59026162a6dd205306a48903026f2cb92",
-  "glbSha256": "41f6651670c22405cf5ef2acc0bddfde21a39341d33085c1f1e574d483adb764",
+  "circuitJsonSha256": "991ac8e2451e84ed3d7596d8abf4216941ccc97fcbc9bf0d21360159562f9022",
+  "glbSha256": "3b17f953779f98a11dcc5eacee414ec74cab847582d914704ec556a5080e090c",
   "method": "Actual exported GLB geometry: fit both plastic locating-post tips to native 3 mm drills; require all outer solder-leg mesh vertices inside their pads with >0.1 mm land margin",
   "sockets": [
     {

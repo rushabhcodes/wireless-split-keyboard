@@ -3,7 +3,7 @@
   "topSwitches": [
     {
       "ref": "SW1",
-      "stemCenterErrorMm": 0.0
+      "stemCenterErrorMm": 1e-06
     },
     {
       "ref": "SW2",
@@ -27,7 +27,7 @@
     },
     {
       "ref": "SW7",
-      "stemCenterErrorMm": 0.0
+      "stemCenterErrorMm": 1e-06
     },
     {
       "ref": "SW8",
@@ -51,7 +51,7 @@
     },
     {
       "ref": "SW13",
-      "stemCenterErrorMm": 0.0
+      "stemCenterErrorMm": 1e-06
     },
     {
       "ref": "SW14",
@@ -75,7 +75,7 @@
     },
     {
       "ref": "SW19",
-      "stemCenterErrorMm": 0.0
+      "stemCenterErrorMm": 1e-06
     },
     {
       "ref": "SW20",
@@ -103,7 +103,7 @@
     },
     {
       "ref": "SW27",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 2e-06
     },
     {
       "ref": "SW28",
@@ -119,15 +119,15 @@
     }
   ],
   "keycaps": 29,
-  "minimumKeycapGapMm": 1.649998,
-  "switchFlangeAndPlateTopZ": 3.8,
+  "minimumKeycapGapMm": 1.549999,
+  "switchFlangeUndersideAndPlateTopZ": 3.0,
   "batteryConnectorMaximumLeadErrorMm": 0.0,
   "rawGlassEnvelopeMm": [
     14,
     32,
     0.745
   ],
-  "glbSha256": "64bad843b8b0b317ca760d77a6309fa89736150eb1079e9db8b47d300d3aaf75",
-  "circuitJsonSha256": "b2b035b8208c951aaefc02f42f7e869fff3a46ef5f2ff568253a6f8fd6bf91dc",
-  "limitations": "Keycaps, knob, cell and panel are envelopes; stem fit and folded FPC need physical validation."
+  "glbSha256": "de80dff25c57cba4466dd9920e4592b619310964420ac6c1556b0f00a0b91dba",
+  "circuitJsonSha256": "87a6447ed819a9f9059b32620a0b4ac1a9ba4d695a4f3334047cb2c58ebd4256",
+  "limitations": "Nominal keycap, knob, cell, encoder and panel envelopes; stem tolerances, FPC mating and printed fit need physical validation."
 }

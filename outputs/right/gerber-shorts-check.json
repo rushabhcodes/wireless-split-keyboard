@@ -1,5 +1,5 @@
 {
-  "circuitJsonSha256": "b2b035b8208c951aaefc02f42f7e869fff3a46ef5f2ff568253a6f8fd6bf91dc",
+  "circuitJsonSha256": "87a6447ed819a9f9059b32620a0b4ac1a9ba4d695a4f3334047cb2c58ebd4256",
   "command": "tsci check shorts outputs/right/keyboard.circuit.json",
   "mode": "gerber",
   "layers": "all",

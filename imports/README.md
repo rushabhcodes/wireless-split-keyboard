@@ -1,6 +1,6 @@
 # Imported JLCPCB components
 
-There are 17 imported part definitions; the current boards use 16 types in 83 placements per half. C52923 is an available 0402 capacitor option and is currently unused.
+There are 20 imported definitions. The PCB selects 17 types in 84 placements per half; C400230 also supplies the separate top-switch assembly model. C52923 and the superseded 20 mm ALPS encoder remain unused options.
 
 Every TSX component in this directory was created with `tsci import C<number> --lcsc`. The pinned local CLI is available as `bun run tsci`. See [manifest.json](manifest.json) for commands, supplier links and current file hashes. Imports remain individual components; no controller or display module is used.
 
@@ -14,6 +14,7 @@ Every TSX component in this directory was created with `tsci import C<number> --
 | [C15849](https://jlcpcb.com/partdetail/C15849) | CL10A105KB8NNNC | [CL10A105KB8NNNC.tsx](CL10A105KB8NNNC.tsx) |
 | [C19666](https://jlcpcb.com/partdetail/C19666) | CL10A475KO8NNNC | [CL10A475KO8NNNC.tsx](CL10A475KO8NNNC.tsx) |
 | [C5333465](https://jlcpcb.com/partdetail/C5333465) | CPG135001S30 | [CPG135001S30.tsx](CPG135001S30.tsx) |
+| [C18164806](https://jlcpcb.com/partdetail/C18164806) | PEC11R-4215K-S0012 (selected) | [PEC11R_4215K_S0012.tsx](PEC11R_4215K_S0012.tsx) |
 | [C470754](https://jlcpcb.com/partdetail/C470754) | EC11E15244B2 | [EC11E15244B2.tsx](EC11E15244B2.tsx) |
 | [C324723](https://jlcpcb.com/partdetail/C324723) | FH34SRJ-10S-0.5SH(50) | [FH34SRJ_10S_0_5SH_50_.tsx](FH34SRJ_10S_0_5SH_50_.tsx) |
 | [C190794](https://jlcpcb.com/partdetail/C190794) | NRF52840-QIAA-R | [NRF52840_QIAA_R.tsx](NRF52840_QIAA_R.tsx) |
@@ -45,3 +46,7 @@ mechanical assembly uses the supplier CAD without adding its electrical pads or
 drills a second time. C173752 supplies the exact S2B-PH-K-S battery connector
 model; the existing PCB lands are retained and its lead alignment is checked
 from the exported mesh. Its full side-entry body courtyard is included.
+
+The selected encoder is now Bourns PEC11R-4215K-S0012, imported using `tsci import C18164806 --lcsc`. Its mounting pattern uses A/C/B at Y −7.5, push contacts at Y +7.0, and shell slots at X ±5.7 mm. Signal drills are 1.1 mm; shell drills are 1.8 × 2.6 mm. The supplier OBJ depicts an incompatible 4 mm D shaft, so the design uses a clearly labelled **nominal parametric envelope** from [Bourns' manufacturer drawing](https://www.bourns.com/docs/product-datasheets/pec11r.pdf): 6 mm knurled shaft, 15 mm actuator, 6.5 mm body allocation. It is not certified vendor CAD. Firmware uses 48 quadrature steps and 24 detents per turn.
+
+The Hirose raw-FPC receptacle moves to the top directly beneath the screen tail, with a separate fixed bottom support-parts cluster. Its imported top silkscreen was removed. This prevents the 13.63 mm panel tail from needing to cross the PCB; confirm contact-side and pin-1 orientation against actual supplied parts.

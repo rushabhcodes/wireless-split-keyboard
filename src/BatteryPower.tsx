@@ -1,4 +1,5 @@
 import * as React from 'react'
+import { ntcWireCadModel } from './mechanicalModels'
 import { jstPhCadModel } from '../imports/S2B_PH_K_S_LF__SN_'
 import { PCM12SMTR } from '../imports/PCM12SMTR'
 import { BQ25185DLHR } from '../imports/BQ25185DLHR'
@@ -42,7 +43,7 @@ export function BatteryPower({half}:{half:Half}) {
   schX={45} schY={-34} schSectionName="charger" schWidth={2.15} schHeight={1.4}
   connections={{pin1:'net.SYS',pin2:'net.VBAT',pin3:'net.CH_STAT2',pin4:'net.GND',pin5:'net.GND',pin6:'net.BAT_NTC',pin7:'net.CH_ILIM',pin8:'net.CH_ISET',pin9:'net.CH_STAT1',pin10:'net.VBUS',pin11:'net.GND'}}/>
  <Passives half={half} anchor="U_CHG" section="charger" specs={chargerParts} schX={51} schY={-30}/>
- <chip name="J_NTC" footprint="pinrow2_p2.54mm" pinLabels={{pin1:'TS',pin2:'GND'}} schPinArrangement={{topSide:[1],bottomSide:[2]}}
+ <chip name="J_NTC" cadModel={{jscad:ntcWireCadModel}} footprint="pinrow2_p2.54mm" pinLabels={{pin1:'TS',pin2:'GND'}} schPinArrangement={{topSide:[1],bottomSide:[2]}}
   {...pcbProps(offsetPlacement(half,'J_NTC','U_CHG',8,2))} schX={53} schY={-38} schSectionName="charger"
   connections={{TS:'net.BAT_NTC',GND:'net.GND'}} />
  <TPS63802DLAR name="U_REG" {...pcbProps(placement(half,'U_REG',{x:-47,y:1,rotation:0,side:'bottom'}))}

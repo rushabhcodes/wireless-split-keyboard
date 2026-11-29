@@ -16,7 +16,7 @@ for(const half of ['left','right']) {
   if(existsSync(`${folder}/schematic.svg`))await copyFile(`${folder}/schematic.svg`,`outputs/${half}/schematic.svg`)
   else await writeFile(`outputs/${half}/schematic.svg`,convertCircuitJsonToSchematicSvg(json))
   if(existsSync(`${folder}/3d.glb`))await copyFile(`${folder}/3d.glb`,`outputs/${half}/keyboard-placement.glb`)
-  for(const asset of ['3d.png','pcb.png','assembly.svg']) {
+  for(const asset of ['3d.png','pcb.png','assembly.svg','tenting-10deg.glb','tenting-10deg.png','battery-bay.glb','battery-bay.png']) {
     if(existsSync(`${folder}/${asset}`))await copyFile(`${folder}/${asset}`,`outputs/${half}/${asset}`)
   }
   await copyFile(`${folder}/schematics/01-matrix.png`,`outputs/${half}/schematic.png`)

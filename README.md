@@ -23,13 +23,57 @@ The source includes the enclosure as native JSCAD in [KeyboardAssembly.tsx](src/
 - [Draft assembly inventory](outputs/assembly-parts-DRAFT.csv), [left draft BOM](outputs/left/BOM-DRAFT.csv), [right draft BOM](outputs/right/BOM-DRAFT.csv).
 - [Overlay validation](outputs/mechanical-validation.json), [calculations](outputs/calculations.json), [validation](docs/validation.md).
 - Routed 3D models: [left GLB](outputs/left/keyboard-placement.glb), [right GLB](outputs/right/keyboard-placement.glb), [right 3D preview](outputs/right/3d.png). Some component models are generic package representations.
-- Printable enclosure STLs are under [outputs/enclosure](outputs/enclosure): base, key plate with raised display carrier, and five M3 spacers per half. The case has a battery bay, retention-strap slots, and separate USB/power-switch access pockets. [Enclosure dimensions and assembly](docs/enclosure.md). Physical fit remains untested.
+- Printable enclosure STLs are under [outputs/enclosure](outputs/enclosure): base, key plate with supported display pocket, and five M2 spacers per half; optional tenting cradles and printable knobs. The case has a battery bay, retention-strap slots, and separate USB/power-switch access pockets. [Enclosure dimensions and assembly](docs/enclosure.md). Physical fit remains untested.
+
+## Parts to buy separately
+
+Quantities below are for **one complete two-half keyboard**. Choose an assembler for the PCB BOM first, then order the manual items. Nothing has been purchased; supplier stock, remaining unsourced PCB parts and the prototype fit still need confirmation. The [draft assembly checklist](outputs/assembly-parts-DRAFT.csv) is also downloadable.
+
+| Item | Total | Required selection / supplied by |
+|---|---:|---|
+| Custom PCBs and PCB assembly | 1 left + 1 right | Four-layer **1+2+1 HDI**, filled/capped via-in-pad. Have the fabricator review the [left](outputs/left/BOM-DRAFT.csv) and [right](outputs/right/BOM-DRAFT.csv) PCB BOMs, including **all** SoCs, crystals, RF parts/antenna, passives, charger, regulator, FETs, USB-C, slide/reset switches, FPC receptacles and JST battery receptacles. BOM entries marked UNSOURCED still require exact rated MPNs. |
+| Choc hot-swap sockets | 58, if omitted by assembler | Kailh CPG135001S30 / JLCPCB C5333465. Already in PCB BOM; do not order a second set if fitted. |
+| Low-profile key switches | 58 | Kailh **Choc V1**, e.g. CPG135001D02. Hand-plug into sockets after assembly; Choc V2/MX parts do not fit. |
+| Keycaps | 58 × 1u | Choc V1 stems, **MBK 17.5 × 16.5 mm** footprint. The CAD cap is a conservative travel envelope; test the actual stem/profile before printing the full case. |
+| Rotary encoders | 2, if omitted by assembler | **Bourns PEC11R-4215K-S0012 / C18164806**, 15 mm knurled 6 mm shaft, push switch, 24 detents / 12 pulses. Already in PCB BOM. The earlier 20 mm ALPS part does **not** give the lowered assembly. |
+| Encoder knobs | 2 prints | [14 × 10 mm STL](outputs/enclosure/encoder-knob-14x10.stl), 6.2 mm bore and radial M3 pilot. A purchased knob must clear the neck at full push and have a shaft cavity at least 8.3 mm deep; do not substitute a tall closed cap blindly. |
+| Knob grub screws | 2 | M3 × 4 mm; tap the printed pilot and use the matching hex key. |
+| Raw displays | 2 | **Sharp LS011B7DH03**, with its integral ten-contact FPC; glass only, no display board. Confirm pin 1/contact side and engagement with the top-side Hirose receptacle before assembly. |
+| Protected LiPo cells | 2 | 1S **3.7 V / 4.2 V**, 500 mAh reference: [Adafruit 1578](https://www.adafruit.com/product/1578), **29 × 36 × 4.75 mm**, JST-PH 2-pin lead. Check connector polarity against VBAT/GND on each PCB. The bay is sized for this envelope, including protection; larger cells need new CAD. Nominal charge current is about 50 mA. |
+| Cell temperature sensors | 2 | **10 kΩ NTC, B25/85 = 3435 K**, one insulated sensor attached to each pouch. Add two insulated wire pairs to the TS/GND pads; direct soldering avoids a tall header. Exact NTC MPN is still to be selected. |
+| Battery leads, if the chosen cells lack them | 2 sets, conditional | JST PHR-2 mating housings + four SPH contacts or precrimped leads. No extra leads are needed for the reference cell's included harness. |
+| Printed enclosures | 2 bases + 2 plates + 10 spacers | [Enclosure STLs](outputs/enclosure), PLA or a print service. Five spacers per half are separate parts. |
+| Case screws | 10 | M2 × 12 mm small button-head screws, head ≤3.5 mm diameter and ≤1.3 mm high, e.g. [SSB-M2-12-A2](https://www.accu.co.uk/socket-button-screws/8086-SSB-M2-12-A2), into trial-tapped 1.6 mm base pilots. No inserts or nuts are required. |
+| Battery retention / insulation | 2 strap sets + tape | Thin nonconductive straps through the floor slots, Kapton/electrical insulation for solder joints and NTCs. Keep the pouch clear of sharp leads; never drill it. |
+| Display adhesive | Small sheet/strip | **0.2 mm** nonconductive double-sided tape on the support ledge, outside the active area and flex tail. |
+| Anti-slip feet | 8 | Four thin rubber feet per flat case. |
+| Optional tenting | 1 left + 1 right cradle | Print **one matching angle pair**, 5°, **10°** or 15°, from [outputs/enclosure](outputs/enclosure). Add approximately 1 m of 1 mm-thick, 4–6 mm-wide adhesive rubber strip beneath the frames. No hinge, magnets or extra fasteners are needed. |
+| USB cables / supply | 1 data cable; 2 for simultaneous charging | USB-C plugs with an overmould within the checked **11 × 7 mm** corridor. Use a compliant 5 V USB source; each half charges separately. |
+| Programming / assembly tools | 1 shared set | 3 V-compatible SWD probe (e.g. J-Link/CMSIS-DAP), pogo leads for SWDIO/SWCLK/RESET/VCC-sense/GND, multimeter, current-limited supply, soldering tools/flux if hand-fitting parts, screwdriver, M2 and M3 taps, 1.3 mm screw hex key and knob hex key. A PC with Bluetooth is needed for wireless use. |
+
+No TRRS interconnect cable, controller module, nice!nano, nice!view or charging module is required. The PCB assembly CSVs include electrical parts; the switch, cap, pouch and screen **visual envelopes are not extra PCBA parts**.
+
+## Lower knobs, battery and tenting
+
+The encoder changes to a 15 mm Bourns shaft. The deep-bore 14 × 10 mm knob now tops out at **Z 24 mm**, down from 28 mm, with 0.7 mm nominal shaft-tip clearance and space for the full push stroke. The firmware changes to 48 quadrature steps and 24 detents per turn.
+
+![Actual native models before and after lowering the knob](outputs/encoder-knob-comparison.png)
+
+![10 degree inner-edge tenting](outputs/keyboard-tenting.png)
+
+The removable cradles raise the **inner edges**, like split-keyboard tenting stands. The 10° reference uses the actual exported PCB/case meshes; 5° and 15° printable alternatives are supplied. Each half lifts out for flat use and reset access. The broad contour frame has a retaining lip and clears the USB/power windows. [Stand dimensions, fit checks and assembly](docs/enclosure.md).
+
+![Battery visible inside the enclosure bay](outputs/left/battery-bay.png)
+
+Each native assembly includes the protected 500 mAh cell envelope. The reference above hides the PCB and upper parts to show its bay, rails and retention slots. In the tscircuit viewer, `battery-access` lowers the base and cell; `open-case` lifts the keys and screen carrier. These are inspection arrangements, not wiring instructions.
+
+The [exported-mesh fit report](outputs/left/enclosure-fit-check.json) checks the keys at rest and at a full **3.5 mm press**, screen glass/carrier/tail, USB-C, power switch, cell and 10° cradle against the actual case meshes. The panel now sits on an adhesive support ledge with a straight flex channel to its relocated **top-side FPC connector**; USB-C and power remain on the bottom. CAD clearance is verified; actual printing tolerances, keycap stems, FPC mating, cell variation and stand stability still require a physical prototype.
 
 ## Implemented architecture
 
-Each half contains 84 PCB placements from 17 selected JLCPCB component types imported with `tsci import C<number> --lcsc`. Nineteen individual JLCPCB definitions are imported: the top Choc switch supplies a mechanical model, and one capacitor remains an unused package option. The pinned CLI is available through `bun run tsci`.
+Each half contains 84 PCB placements from 17 selected JLCPCB component types imported with `tsci import C<number> --lcsc`. Twenty individual JLCPCB definitions are imported, including the top Choc mechanical model and the shorter Bourns encoder; the older ALPS encoder and one capacitor remain unused options. The pinned CLI is available through `bun run tsci`.
 
-Each half has a bare nRF52840-QIAA, crystals and support passives, 5×6 COL2ROW matrix (29 Choc sockets + encoder button), EC11 encoder, raw LS011B7DH03 FPC interface, USB-C, BQ25185 power path, TPS63802 buck-boost, battery connector/NTC connection, switched battery sensing, regulator enable switch, reset, and SWD pads.
+Each half has a bare nRF52840-QIAA, crystals and support passives, 5×6 COL2ROW matrix (29 Choc sockets + encoder button), Bourns PEC11R encoder, raw LS011B7DH03 FPC interface, USB-C, BQ25185 power path, TPS63802 buck-boost, battery connector/NTC connection, switched battery sensing, regulator enable switch, reset, and SWD pads.
 
 The shared rail is **2.989 V nominal**, rather than the brief's initial 3.3 V proposal, to leave regulator tolerance within the Sharp panel's 3.3 V recommended maximum. External VCOM is configured at **60 Hz** from the actual LS011 specification. Deep sleep is disabled until panel shutdown and wake sequencing are implemented and tested.
 

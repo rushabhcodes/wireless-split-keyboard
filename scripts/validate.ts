@@ -18,10 +18,12 @@ const halves=Object.fromEntries(['left','right'].map(half=>{
  const previewQualityPassed=previews.passed&&previews.circuitJsonSha256===hash&&previews.glbSha256===modelHash
  const assembly=read(`outputs/${half}/assembly-model-check.json`)
  const assemblyModelsPassed=assembly.passed&&assembly.circuitJsonSha256===hash&&assembly.glbSha256===modelHash
+ const fit=read(`outputs/${half}/enclosure-fit-check.json`)
+ const enclosureFitPassed=fit.passed&&fit.circuitJsonSha256===hash&&fit.glbSha256===modelHash
  const geometryPassed=geometry.circuitJsonSha256===hash&&['shorts','clearanceBelow0Point1Mm','outsideBoard','keepoutViolations','holeClearanceViolations','opens'].every(k=>geometry[k].length===0)&&geometry.rfReferenceGapAreaMm2<1e-5
- return [half,{diagnostics:json.filter((e:{type:string})=>e.type.includes('error')).length,socketModelsPassed,previewQualityPassed,assemblyModelsPassed,routedTraces:json.filter((e:{type:string})=>e.type==='pcb_trace').length,geometryPassed,gerberShortsPassed:gerber.passed&&gerber.circuitJsonSha256===hash,circuitJsonSha256:hash}]
+ return [half,{enclosureFitPassed,diagnostics:json.filter((e:{type:string})=>e.type.includes('error')).length,socketModelsPassed,previewQualityPassed,assemblyModelsPassed,routedTraces:json.filter((e:{type:string})=>e.type==='pcb_trace').length,geometryPassed,gerberShortsPassed:gerber.passed&&gerber.circuitJsonSha256===hash,circuitJsonSha256:hash}]
 }))
-const checksPass=fresh&&tests.status===0&&Object.values(halves).every(h=>h.diagnostics===0&&h.routedTraces>800&&h.geometryPassed&&h.gerberShortsPassed&&h.socketModelsPassed&&h.previewQualityPassed&&h.assemblyModelsPassed)
+const checksPass=fresh&&tests.status===0&&Object.values(halves).every(h=>h.diagnostics===0&&h.routedTraces>800&&h.geometryPassed&&h.gerberShortsPassed&&h.socketModelsPassed&&h.previewQualityPassed&&h.assemblyModelsPassed&&h.enclosureFitPassed)
 const report={status:'ROUTED PROTOTYPE — hardware validation pending',checksPass,artifactsMatchCurrentSource:fresh,contractTestsPassed:tests.status===0,halves,fabricationReady:false,manufacturingBlockers:['Fabricator approval of 1+2+1 HDI stackup, filled/capped via-in-pad process and RF impedance','Final part, footprint, solder mask, stencil and availability audit','Battery/NTC, panel/FPC and enclosure fit validation','USB suspend-current handling and panel sleep sequencing','Prototype RF tuning, power, charge, sleep and firmware hardware tests']}
 writeFileSync('outputs/validation-summary.json',JSON.stringify(report,null,2)+'\n')
 console.log(JSON.stringify(report,null,2))

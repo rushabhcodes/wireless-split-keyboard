@@ -42,3 +42,14 @@ table](https://global.sharp/products/device/lineup/selection/lcd/mobile/index.ht
 32 × 14 × 0.745 mm glass and 25.28 × 10.744 mm active area, rotated for the
 portrait carrier. This is an envelope model, not a vendor STEP model or
 a confirmed folded-FPC assembly.
+
+Mechanical update checked 2026-11-30:
+
+- [Bourns PEC11R manufacturer drawing](https://www.bourns.com/docs/product-datasheets/pec11r.pdf): shorter encoder, nominal PCB pattern and actuator envelope.
+- [FKcaps MBK dimensions](https://custom.fkcaps.com/keycaps/mbk): 17.5 × 16.5 mm Choc V1 cap footprint. The internal stem/cavity model remains illustrative.
+- [Adafruit 1578 protected 500 mAh cell](https://www.adafruit.com/product/1578): 29 × 36 × 4.75 mm nominal allocation; no current stock or price promise.
+- [Hirose FH34SRJ-10S-0.5SH(50)](https://www.hirose.com/product/p/CL0580-1251-5-50): 0.5 mm pitch, 0.3 mm FPC, horizontal insertion.
+- Sharp LD-29Y03 outline drawing (page 42 of the specification, page 45 in the reference PDF): 14 × 32 × 0.745 mm glass, 13.63 mm tail, 6.5 mm tail width, 17.173 mm active-area center from the tail-side glass edge.
+- [ZSA's inner-edge tenting explanation](https://www.zsa.io/moonlander/faq/why-doesn-t-the-moonlander-ship-with-outer-legs): interpretation of the requested stand; no commercial stand geometry was copied.
+
+- [Accu SSB-M2-12-A2](https://www.accu.co.uk/socket-button-screws/8086-SSB-M2-12-A2): small M2 × 12 button head, 3.5 mm diameter / 1.3 mm height; check the dimensions of substitutions.

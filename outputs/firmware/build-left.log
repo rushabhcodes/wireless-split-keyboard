@@ -46,737 +46,312 @@ Call Stack (most recent call first):
 warning: Deprecated symbol KSCAN is enabled.
 
 Parsing /home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/app/Kconfig
-Loaded configuration '/home/rushabh/Dev/custom-sofle-fw.DwwRFW/custom_sofle/boards/custom/custom_sofle/custom_sofle_left_nrf52840_defconfig'
-Merged configuration '/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/app/prj.conf'
-Configuration saved to '/home/rushabh/Dev/custom-sofle-fw.DwwRFW/build-left/zephyr/.config'
-Kconfig header saved to '/home/rushabh/Dev/custom-sofle-fw.DwwRFW/build-left/zephyr/include/generated/zephyr/autoconf.h'
--- Configuring done (9.0s)
+Loaded configuration '/home/rushabh/Dev/custom-sofle-fw.DwwRFW/build-left/zephyr/.config'
+No change to configuration in '/home/rushabh/Dev/custom-sofle-fw.DwwRFW/build-left/zephyr/.config'
+No change to Kconfig header in '/home/rushabh/Dev/custom-sofle-fw.DwwRFW/build-left/zephyr/include/generated/zephyr/autoconf.h'
+-- Configuring done (8.6s)
 -- Generating done (0.5s)
 -- Build files have been written to: /home/rushabh/Dev/custom-sofle-fw.DwwRFW/build-left
 -- west build: building application
-[1/724] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
-[2/723] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
-[3/723] Generating include/generated/zephyr/offsets.h
-[4/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ccm.c.obj
-[5/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/asn1parse.c.obj
-[6/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/aesni.c.obj
-[7/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/aria.c.obj
-[8/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/asn1write.c.obj
-[9/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/base64.c.obj
-[10/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/bignum_core.c.obj
-[11/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/bignum_mod_raw.c.obj
-[12/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/bignum_mod.c.obj
-[13/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/camellia.c.obj
-[14/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/bignum.c.obj
-[15/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/block_cipher.c.obj
-[16/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/chacha20.c.obj
-[17/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/chachapoly.c.obj
-[18/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ecdh.c.obj
-[19/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ecp_curves_new.c.obj
-[20/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ecjpake.c.obj
-[21/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/debug.c.obj
-[22/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/dhm.c.obj
-[23/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ecp.c.obj
-[24/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/des.c.obj
-[25/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/entropy_poll.c.obj
-[26/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/entropy.c.obj
-[27/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ecdsa.c.obj
-[28/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ecp_curves.c.obj
-[29/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/hkdf.c.obj
-[30/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/error.c.obj
-[31/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/gcm.c.obj
-[32/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/constant_time.c.obj
-[33/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/cipher_wrap.c.obj
-[34/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/md.c.obj
-[35/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/lms.c.obj
-[36/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/hmac_drbg.c.obj
-[37/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/mps_trace.c.obj
-[38/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/md5.c.obj
-[39/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/lmots.c.obj
-[40/723] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
-[41/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/mps_reader.c.obj
-[42/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/oid.c.obj
-[43/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/padlock.c.obj
-[44/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/nist_kw.c.obj
-[45/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/poly1305.c.obj
-[46/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/platform.c.obj
-[47/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/platform_util.c.obj
-[48/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/sha1.c.obj
-[49/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/sha512.c.obj
-[50/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/timing.c.obj
-[51/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/threading.c.obj
-[52/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ripemd160.c.obj
-[53/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/rsa_alt_helpers.c.obj
-[54/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/rsa.c.obj
-[55/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/version.c.obj
-[56/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/version_features.c.obj
-[57/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/sha3.c.obj
-[58/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_util.c.obj
-[59/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_se.c.obj
-[60/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_ecp.c.obj
-[61/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_driver_wrappers_no_static.c.obj
-[62/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/sha256.c.obj
-[63/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/memory_buffer_alloc.c.obj
-[64/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/cmac.c.obj
-[65/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ctr_drbg.c.obj
-[66/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/cipher.c.obj
-[67/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_storage.c.obj
-[68/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_aead.c.obj
-[69/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_pake.c.obj
-[70/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_ffdh.c.obj
-[71/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/pem.c.obj
-[72/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_its_file.c.obj
-[73/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/pkcs5.c.obj
-[74/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_hash.c.obj
-[75/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/pkparse.c.obj
-[76/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/pkcs12.c.obj
-[77/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/zephyr_init.c.obj
-[78/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_client.c.obj
-[79/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/pk.c.obj
-[80/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/zephyr_entropy.c.obj
-[81/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/x509_create.c.obj
-[82/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/pkwrite.c.obj
-[83/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/x509.c.obj
-[84/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/x509_crt.c.obj
-[85/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/aes.c.obj
-[86/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_mac.c.obj
-[87/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/x509_crl.c.obj
-[88/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/x509_csr.c.obj
-[89/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_rsa.c.obj
-[90/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/pk_ecc.c.obj
-[91/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/pk_wrap.c.obj
-[92/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/x509write_csr.c.obj
-[93/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/x509write_crt.c.obj
-[94/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_cipher.c.obj
-[95/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/x509write.c.obj
-[96/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/3rdparty/p256-m/p256-m_driver_entrypoints.c.obj
-[97/723] Building C object CMakeFiles/app.dir/src/stdlib.c.obj
-[98/723] Building C object CMakeFiles/app.dir/src/matrix_transform.c.obj
-[99/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto_slot_management.c.obj
-[100/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/3rdparty/p256-m/p256-m/p256-m.c.obj
-[101/723] Building C object CMakeFiles/app.dir/src/events/activity_state_changed.c.obj
-[102/723] Building C object CMakeFiles/app.dir/src/sensors.c.obj
-[103/723] Building C object CMakeFiles/app.dir/src/ext_power_generic.c.obj
-[104/723] Building C object CMakeFiles/app.dir/src/events/sensor_event.c.obj
-[105/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_reset.c.obj
-[106/723] Building C object CMakeFiles/app.dir/src/behavior.c.obj
-[107/723] Building C object CMakeFiles/app.dir/src/physical_layouts.c.obj
-[108/723] Building C object CMakeFiles/app.dir/src/events/usb_conn_state_changed.c.obj
-[109/723] Building C object CMakeFiles/app.dir/src/activity.c.obj
-[110/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_ext_power.c.obj
-[111/723] Building C object CMakeFiles/app.dir/src/event_manager.c.obj
-[112/723] Building C object CMakeFiles/app.dir/src/events/position_state_changed.c.obj
-[113/723] Building C object CMakeFiles/app.dir/src/pointing/input_listener.c.obj
-[114/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_mod_morph.c.obj
-[115/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_caps_word.c.obj
-[116/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_key_press.c.obj
-[117/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_key_repeat.c.obj
-[118/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_sensor_rotate_var.c.obj
-[119/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_sensor_rotate.c.obj
-[120/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_to_layer.c.obj
-[121/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_toggle_layer.c.obj
-[122/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_outputs.c.obj
-[123/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_sensor_rotate_common.c.obj
-[124/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_momentary_layer.c.obj
-[125/723] Building C object CMakeFiles/app.dir/src/hid.c.obj
-[126/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_transparent.c.obj
-[127/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_none.c.obj
-[128/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_mouse_key_press.c.obj
-[129/723] Building C object CMakeFiles/app.dir/src/events/endpoint_changed.c.obj
-[130/723] Building C object CMakeFiles/app.dir/src/combo.c.obj
-[131/723] Building C object CMakeFiles/app.dir/src/events/ble_active_profile_changed.c.obj
-[132/723] Building C object CMakeFiles/app.dir/src/events/modifiers_state_changed.c.obj
-[133/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_input_two_axis.c.obj
-[134/723] Building C object CMakeFiles/app.dir/src/behavior_queue.c.obj
-[135/723] Building C object CMakeFiles/app.dir/src/conditional_layer.c.obj
-[136/723] Building C object CMakeFiles/app.dir/src/events/keycode_state_changed.c.obj
-[137/723] Building C object CMakeFiles/app.dir/src/events/layer_state_changed.c.obj
-[138/723] Building C object CMakeFiles/app.dir/src/endpoints.c.obj
-[139/723] Building C object CMakeFiles/app.dir/src/hid_listener.c.obj
-[140/723] Building C object CMakeFiles/app.dir/src/events/battery_state_changed.c.obj
-[141/723] Building C object CMakeFiles/app.dir/src/events/split_peripheral_status_changed.c.obj
-[142/723] Building C object CMakeFiles/app.dir/src/battery.c.obj
-[143/723] Building C object CMakeFiles/app.dir/src/workqueue.c.obj
-[144/723] Building C object CMakeFiles/app.dir/src/usb.c.obj
-[145/723] Building C object CMakeFiles/app.dir/src/settings/reset_settings_none.c.obj
-[146/723] Building C object CMakeFiles/app.dir/src/usb_hid.c.obj
-[147/723] Building C object CMakeFiles/app.dir/src/split/central.c.obj
-[148/723] Building C object CMakeFiles/app.dir/src/keymap.c.obj
-[149/723] Building C object CMakeFiles/app.dir/src/hog.c.obj
-[150/723] Building C object CMakeFiles/app.dir/src/behaviors/behavior_bt.c.obj
-[151/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
-[152/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
-[153/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
-[154/723] Building C object CMakeFiles/app.dir/src/ble.c.obj
-[155/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
-[156/723] Building C object CMakeFiles/app.dir/src/main.c.obj
-[157/723] Building C object CMakeFiles/app.dir/src/display/main.c.obj
-[158/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
-[159/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
-[160/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
-[161/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/reboot.c.obj
-[162/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap_info.c.obj
-[163/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
-[164/723] Building C object CMakeFiles/app.dir/src/display/widgets/battery_status.c.obj
-[165/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
-[166/723] Building C object CMakeFiles/app.dir/src/display/widgets/layer_status.c.obj
-[167/723] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
-[168/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
-[169/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
-[170/723] Building C object CMakeFiles/app.dir/src/split/bluetooth/central.c.obj
-[171/723] Building C object CMakeFiles/app.dir/src/display/widgets/output_status.c.obj
-[172/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
-[173/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings_none.c.obj
-[174/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
-[175/723] Generating linker_zephyr_pre0.cmd
-[176/723] Linking C static library zephyr/arch/common/libisr_tables.a
-[177/723] Building C object CMakeFiles/app.dir/src/display/status_screen.c.obj
-[178/723] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/psa_crypto.c.obj
-[179/723] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
-[180/723] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
-[181/723] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
-[182/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/bluetooth/services/bas/bas.c.obj
-[183/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
-[184/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings_init.c.obj
-[185/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/bluetooth/services/dis.c.obj
-[186/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
-[187/723] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
-[188/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
-[189/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_transfer.c.obj
-[190/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings_store.c.obj
-[191/723] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
-[192/723] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
-[193/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_descriptor.c.obj
-[194/723] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
-[195/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings_line.c.obj
-[196/723] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
-[197/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/atoi.c.obj
-[198/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
-[199/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings.c.obj
-[200/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/bsearch.c.obj
-[201/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/strtoul.c.obj
-[202/723] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
-[203/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/strtoull.c.obj
-[204/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/strtol.c.obj
-[205/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
-[206/723] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_device.c.obj
-[207/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
-[208/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
-[209/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/strtoll.c.obj
-[210/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strstr.c.obj
-[211/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
-[212/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
-[213/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
-[214/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/qsort.c.obj
-[215/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strncasecmp.c.obj
-[216/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strspn.c.obj
-[217/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
-[218/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strerror.c.obj
-[219/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
-[220/723] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/gmtime_r.c.obj
-[221/723] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/localtime_r_utc.c.obj
-[222/723] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/ctime.c.obj
-[223/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
-[224/723] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/string/strnlen.c.obj
-[225/723] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
-[226/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/exit.c.obj
-[227/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/math/sqrtf.c.obj
-[228/723] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/asctime.c.obj
-[229/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/math/sqrt.c.obj
-[230/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/string.c.obj
-[231/723] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
-[232/723] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/addr.c.obj
-[233/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdout/fprintf.c.obj
-[234/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/time/gmtime.c.obj
-[235/723] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/validate_base_addresses.c.obj
-[236/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdout/sprintf.c.obj
-[237/723] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
-[238/723] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_entropy_device.c.obj
-[239/723] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/validate_enabled_instances.c.obj
-[240/723] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_xoshiro128.c.obj
-[241/723] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdout/stdout_console.c.obj
-[242/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/addr.c.obj
-[243/723] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/nrf52/soc.c.obj
-[244/723] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/dummy.c.obj
-[245/723] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/rpa.c.obj
-[246/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/uuid.c.obj
-[247/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/long_wq.c.obj
-[248/723] Building C object zephyr/subsys/usb/device/class/hid/CMakeFiles/subsys__usb__device__class__hid.dir/core.c.obj
-[249/723] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/bt_str.c.obj
-[250/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_common.c.obj
-[251/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/settings.c.obj
-[252/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/buf.c.obj
-[253/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/data.c.obj
-[254/723] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf.c.obj
-[255/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/mem.c.obj
-[256/723] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf_simple.c.obj
-[257/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/ecc.c.obj
-[258/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/scan.c.obj
-[259/723] Building C object zephyr/subsys/bluetooth/crypto/CMakeFiles/subsys__bluetooth__crypto.dir/bt_crypto.c.obj
-[260/723] Building C object zephyr/subsys/bluetooth/crypto/CMakeFiles/subsys__bluetooth__crypto.dir/bt_crypto_psa.c.obj
-[261/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/dbuf.c.obj
-[262/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/adv.c.obj
-[263/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/memq.c.obj
-[264/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/mayfly.c.obj
-[265/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/keys.c.obj
-[266/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/util.c.obj
-[267/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/id.c.obj
-[268/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/l2cap.c.obj
-[269/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/lll_common.c.obj
-[270/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ll_feat.c.obj
-[271/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ll_addr.c.obj
-[272/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ll_tx_pwr.c.obj
-[273/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_tx_queue.c.obj
-[274/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_scan.c.obj
-[275/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/hci/hci_driver.c.obj
-[276/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_adv.c.obj
-[277/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_common.c.obj
-[278/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_local.c.obj
-[279/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/conn.c.obj
-[280/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_enc.c.obj
-[281/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull.c.obj
-[282/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ticker/ticker.c.obj
-[283/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp.c.obj
-[284/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_pdu.c.obj
-[285/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_chan.c.obj
-[286/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_core.c.obj
-[287/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_chmu.c.obj
-[288/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_phy.c.obj
-[289/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/smp.c.obj
-[290/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/att.c.obj
-[291/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/hci/hci.c.obj
-[292/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/lll_chan.c.obj
-[293/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_clock.c.obj
-[294/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_sched.c.obj
-[295/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_conn_upd.c.obj
-[296/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_remote.c.obj
-[297/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/crypto/crypto.c.obj
-[298/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_conn.c.obj
-[299/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_peripheral.c.obj
-[300/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_central.c.obj
-[301/723] Building C object zephyr/subsys/input/CMakeFiles/subsys__input.dir/input_hid.c.obj
-[302/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_peripheral.c.obj
-[303/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_central.c.obj
-[304/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hci/hci_vendor.c.obj
-[305/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/mayfly.c.obj
-[306/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/ecb.c.obj
-[307/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_adv.c.obj
-[308/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/cntr.c.obj
-[309/723] Building C object zephyr/subsys/input/CMakeFiles/subsys__input.dir/input.c.obj
-[310/723] Building C object zephyr/subsys/input/CMakeFiles/subsys__input.dir/input_utils.c.obj
-[311/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/ticker.c.obj
-[312/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll.c.obj
-[313/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_scan.c.obj
-[314/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_conn.c.obj
-[315/723] Building C object zephyr/drivers/adc/CMakeFiles/drivers__adc.dir/adc_common.c.obj
-[316/723] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_bt_hci.c.obj
-[317/723] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
-[318/723] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_nrf5.c.obj
-[319/723] Building C object zephyr/drivers/kscan/CMakeFiles/drivers__kscan.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/app/module/drivers/kscan/kscan_gpio.c.obj
-[320/723] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_filter.c.obj
-[321/723] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_nrf.c.obj
-[322/723] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_weak_impl.c.obj
-[323/723] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/gatt.c.obj
-[324/723] Building C object zephyr/drivers/adc/CMakeFiles/drivers__adc.dir/adc_nrfx_saadc.c.obj
-[325/723] Building C object zephyr/drivers/sensor/nordic/temp/CMakeFiles/drivers__sensor__nordic__temp.dir/temp_nrf5.c.obj
-[326/723] Building C object zephyr/drivers/kscan/CMakeFiles/drivers__kscan.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/app/module/drivers/kscan/kscan_gpio_matrix.c.obj
-[327/723] Building C object zephyr/drivers/usb/common/nrf_usbd_common/CMakeFiles/drivers__usb__common__nrf_usbd_common.dir/nrf_usbd_common.c.obj
-[328/723] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
-[329/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_id_builtin.c.obj
-[330/723] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_nrf.c.obj
-[331/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_class.c.obj
-[332/723] Building C object zephyr/drivers/display/CMakeFiles/drivers__display.dir/ls0xx.c.obj
-[333/723] Building C object zephyr/drivers/usb/device/CMakeFiles/drivers__usb__device.dir/usb_dc_nrfx.c.obj
-[334/723] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_nrf.c.obj
-[335/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_property.c.obj
-[336/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/dma2d/lv_draw_dma2d.c.obj
-[337/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_event.c.obj
-[338/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/dma2d/lv_draw_dma2d_fill.c.obj
-[339/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/dma2d/lv_draw_dma2d_img.c.obj
-[340/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_draw.c.obj
-[341/723] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_nrfx.c.obj
-[342/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_arc.c.obj
-[343/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_group.c.obj
-[344/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj.c.obj
-[345/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_style_gen.c.obj
-[346/723] Building C object zephyr/drivers/spi/CMakeFiles/drivers__spi.dir/spi_nrfx_common.c.obj
-[347/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_image.c.obj
-[348/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_mask.c.obj
-[349/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_line.c.obj
-[350/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_vector.c.obj
-[351/723] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/nrf_rtc_timer.c.obj
-[352/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw.c.obj
-[353/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_tree.c.obj
-[354/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/pxp/lv_draw_pxp.c.obj
-[355/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/pxp/lv_draw_buf_pxp.c.obj
-[356/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/pxp/lv_draw_pxp_fill.c.obj
-[357/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/pxp/lv_draw_pxp_img.c.obj
-[358/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/pxp/lv_draw_pxp_layer.c.obj
-[359/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_rect.c.obj
-[360/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/pxp/lv_pxp_cfg.c.obj
-[361/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/pxp/lv_pxp_osa.c.obj
-[362/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_buf_vglite.c.obj
-[363/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/pxp/lv_pxp_utils.c.obj
-[364/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_triangle.c.obj
-[365/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite.c.obj
-[366/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite_arc.c.obj
-[367/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite_border.c.obj
-[368/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite_fill.c.obj
-[369/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite_img.c.obj
-[370/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite_label.c.obj
-[371/723] Building C object zephyr/drivers/spi/CMakeFiles/drivers__spi.dir/spi_nrfx_spim.c.obj
-[372/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite_layer.c.obj
-[373/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_buf.c.obj
-[374/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite_line.c.obj
-[375/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_vglite_matrix.c.obj
-[376/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_draw_vglite_triangle.c.obj
-[377/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_vglite_buf.c.obj
-[378/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_vglite_utils.c.obj
-[379/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/nxp/vglite/lv_vglite_path.c.obj
-[380/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d.c.obj
-[381/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_arc.c.obj
-[382/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_image.c.obj
-[383/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_fill.c.obj
-[384/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_scroll.c.obj
-[385/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_mask_rectangle.c.obj
-[386/723] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/radio/radio.c.obj
-[387/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_border.c.obj
-[388/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_label.c.obj
-[389/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_line.c.obj
-[390/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_image_decoder.c.obj
-[391/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_triangle.c.obj
-[392/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_utils.c.obj
-[393/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/lv_draw_label.c.obj
-[394/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_style.c.obj
-[395/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/display/lv_display.c.obj
-[396/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/blend/lv_draw_sw_blend.c.obj
-[397/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_gradient.c.obj
-[398/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_obj_pos.c.obj
-[399/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_arc.c.obj
-[400/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw.c.obj
-[401/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_fill.c.obj
-[402/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_border.c.obj
-[403/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/core/lv_refr.c.obj
-[404/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_buf_vg_lite.c.obj
-[405/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_mask_rect.c.obj
-[406/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_box_shadow.c.obj
-[407/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_vector.c.obj
-[408/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_letter.c.obj
-[409/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_arc.c.obj
-[410/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_line.c.obj
-[411/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite.c.obj
-[412/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_fill.c.obj
-[413/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_border.c.obj
-[414/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_img.c.obj
-[415/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_triangle.c.obj
-[416/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_layer.c.obj
-[417/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_line.c.obj
-[418/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_l8.c.obj
-[419/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_mask_rect.c.obj
-[420/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_img.c.obj
-[421/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_triangle.c.obj
-[422/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_vg_lite_decoder.c.obj
-[423/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_rgb888.c.obj
-[424/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_vg_lite_math.c.obj
-[425/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_vector.c.obj
-[426/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_utils.c.obj
-[427/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_argb8888.c.obj
-[428/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_al88.c.obj
-[429/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_draw_vg_lite_label.c.obj
-[430/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font.c.obj
-[431/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_box_shadow.c.obj
-[432/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_vg_lite_grad.c.obj
-[433/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_vg_lite_path.c.obj
-[434/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_vg_lite_stroke.c.obj
-[435/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_vg_lite_utils.c.obj
-[436/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_dejavu_16_persian_hebrew.c.obj
-[437/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_i1.c.obj
-[438/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/vg_lite/lv_vg_lite_pending.c.obj
-[439/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_10.c.obj
-[440/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_fmt_txt.c.obj
-[441/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_12.c.obj
-[442/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_rgb565.c.obj
-[443/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_mask.c.obj
-[444/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_14.c.obj
-[445/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/draw/sw/lv_draw_sw_transform.c.obj
-[446/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_22.c.obj
-[447/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_18.c.obj
-[448/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_20.c.obj
-[449/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_30.c.obj
-[450/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_16.c.obj
-[451/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_24.c.obj
-[452/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_28_compressed.c.obj
-[453/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_32.c.obj
-[454/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_28.c.obj
-[455/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_26.c.obj
-[456/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_34.c.obj
-[457/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_36.c.obj
-[458/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_38.c.obj
-[459/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_42.c.obj
-[460/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/layouts/grid/lv_grid.c.obj
-[461/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/layouts/flex/lv_flex.c.obj
-[462/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_8.c.obj
-[463/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_binfont_loader.c.obj
-[464/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/layouts/lv_layout.c.obj
-[465/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_40.c.obj
-[466/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_46.c.obj
-[467/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/freetype/lv_freetype.c.obj
-[468/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/ffmpeg/lv_ffmpeg.c.obj
-[469/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_unscii_8.c.obj
-[470/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/fsdrv/lv_fs_cbfs.c.obj
-[471/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_simsun_16_cjk.c.obj
-[472/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_unscii_16.c.obj
-[473/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_48.c.obj
-[474/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_montserrat_44.c.obj
-[475/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/barcode/lv_barcode.c.obj
-[476/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/font/lv_font_simsun_14_cjk.c.obj
-[477/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/gif/gifdec.c.obj
-[478/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/barcode/code128.c.obj
-[479/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/freetype/lv_freetype_image.c.obj
-[480/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/freetype/lv_ftsystem.c.obj
-[481/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/fsdrv/lv_fs_fatfs.c.obj
-[482/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/bin_decoder/lv_bin_decoder.c.obj
-[483/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/bmp/lv_bmp.c.obj
-[484/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/lz4/lz4.c.obj
-[485/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/gif/lv_gif.c.obj
-[486/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/freetype/lv_freetype_outline.c.obj
-[487/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/freetype/lv_freetype_glyph.c.obj
-[488/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/rle/lv_rle.c.obj
-[489/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/fsdrv/lv_fs_stdio.c.obj
-[490/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/tjpgd/tjpgd.c.obj
-[491/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/fsdrv/lv_fs_memfs.c.obj
-[492/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/qrcode/lv_qrcode.c.obj
-[493/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/fsdrv/lv_fs_posix.c.obj
-[494/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/fsdrv/lv_fs_littlefs.c.obj
-[495/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/fsdrv/lv_fs_win32.c.obj
-[496/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/libjpeg_turbo/lv_libjpeg_turbo.c.obj
-[497/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/libpng/lv_libpng.c.obj
-[498/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/indev/lv_indev_scroll.c.obj
-[499/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/cache/lv_cache_entry.c.obj
-[500/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/lodepng/lv_lodepng.c.obj
-[501/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_bidi.c.obj
-[502/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/lodepng/lodepng.c.obj
-[503/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/cache/lv_cache.c.obj
-[504/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_async.c.obj
-[505/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/qrcode/qrcodegen.c.obj
-[506/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/rlottie/lv_rlottie.c.obj
-[507/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/cache/lv_cache_lru_rb.c.obj
-[508/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/tjpgd/lv_tjpgd.c.obj
-[509/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/lv_init.c.obj
-[510/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_array.c.obj
-[511/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/cache/lv_image_header_cache.c.obj
-[512/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/cache/lv_image_cache.c.obj
-[513/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/libs/tiny_ttf/lv_tiny_ttf.c.obj
-[514/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_anim_timeline.c.obj
-[515/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_log.c.obj
-[516/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_color_op.c.obj
-[517/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_templ.c.obj
-[518/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_matrix.c.obj
-[519/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_palette.c.obj
-[520/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_lru.c.obj
-[521/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_iter.c.obj
-[522/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_text_ap.c.obj
-[523/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_ll.c.obj
-[524/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_color.c.obj
-[525/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/indev/lv_indev.c.obj
-[526/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_utils.c.obj
-[527/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/file_explorer/lv_file_explorer.c.obj
-[528/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_event.c.obj
-[529/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/osal/lv_os.c.obj
-[530/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/fragment/lv_fragment_manager.c.obj
-[531/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_anim.c.obj
-[532/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/fragment/lv_fragment.c.obj
-[533/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_style.c.obj
-[534/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_rb.c.obj
-[535/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/vg_lite_tvg/vg_lite_matrix.c.obj
-[536/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/ime/lv_ime_pinyin.c.obj
-[537/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/monkey/lv_monkey.c.obj
-[538/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/stdlib/builtin/lv_sprintf_builtin.c.obj
-[539/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_area.c.obj
-[540/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/gridnav/lv_gridnav.c.obj
-[541/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/stdlib/builtin/lv_tlsf.c.obj
-[542/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/stdlib/clib/lv_mem_core_clib.c.obj
-[543/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/stdlib/clib/lv_string_clib.c.obj
-[544/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_math.c.obj
-[545/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_profiler_builtin.c.obj
-[546/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/snapshot/lv_snapshot.c.obj
-[547/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/stdlib/clib/lv_sprintf_clib.c.obj
-[548/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_style_gen.c.obj
-[549/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/sysmon/lv_sysmon.c.obj
-[550/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_text.c.obj
-[551/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/bar/lv_bar.c.obj
-[552/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_timer.c.obj
-[553/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/misc/lv_fs.c.obj
-[554/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/stdlib/lv_mem.c.obj
-[555/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/animimage/lv_animimage.c.obj
-[556/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/button/lv_button.c.obj
-[557/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/imgfont/lv_imgfont.c.obj
-[558/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/buttonmatrix/lv_buttonmatrix.c.obj
-[559/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/tick/lv_tick.c.obj
-[560/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/stdlib/builtin/lv_string_builtin.c.obj
-[561/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/arc/lv_arc.c.obj
-[562/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/canvas/lv_canvas.c.obj
-[563/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/checkbox/lv_checkbox.c.obj
-[564/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/themes/default/lv_theme_default.c.obj
-[565/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/themes/lv_theme.c.obj
-[566/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/themes/mono/lv_theme_mono.c.obj
-[567/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/calendar/lv_calendar_chinese.c.obj
-[568/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/keyboard/lv_keyboard.c.obj
-[569/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/calendar/lv_calendar_header_dropdown.c.obj
-[570/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c.obj
-[571/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/led/lv_led.c.obj
-[572/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/dropdown/lv_dropdown.c.obj
-[573/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/themes/simple/lv_theme_simple.c.obj
-[574/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/imagebutton/lv_imagebutton.c.obj
-[575/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/objx_templ/lv_objx_templ.c.obj
-[576/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/lottie/lv_lottie.c.obj
-[577/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/image/lv_image.c.obj
-[578/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/property/lv_keyboard_properties.c.obj
-[579/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/chart/lv_chart.c.obj
-[580/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/property/lv_dropdown_properties.c.obj
-[581/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/property/lv_image_properties.c.obj
-[582/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/line/lv_line.c.obj
-[583/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/list/lv_list.c.obj
-[584/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/calendar/lv_calendar.c.obj
-[585/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/msgbox/lv_msgbox.c.obj
-[586/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/property/lv_style_properties.c.obj
-[587/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/menu/lv_menu.c.obj
-[588/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/property/lv_obj_properties.c.obj
-[589/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/property/lv_label_properties.c.obj
-[590/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/property/lv_textarea_properties.c.obj
-[591/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/property/lv_roller_properties.c.obj
-[592/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/slider/lv_slider.c.obj
-[593/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/span/lv_span.c.obj
-[594/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/roller/lv_roller.c.obj
-[595/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/table/lv_table.c.obj
-[596/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/others/observer/lv_observer.c.obj
-[597/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/spinbox/lv_spinbox.c.obj
-[598/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/switch/lv_switch.c.obj
-[599/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/scale/lv_scale.c.obj
-[600/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/textarea/lv_textarea.c.obj
-[601/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/tileview/lv_tileview.c.obj
-[602/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/spinner/lv_spinner.c.obj
-[603/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/win/lv_win.c.obj
-[604/723] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/nrfx_glue.c.obj
-[605/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_mem.c.obj
-[606/723] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/mdk/system_nrf52840.c.obj
-[607/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/tabview/lv_tabview.c.obj
-[608/723] Linking C static library modules/mbedtls/libmbedTLSBase.a
-[609/723] Linking C static library modules/mbedtls/libmbedTLSCrypto.a
-[610/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_cache.c.obj
-[611/723] Linking C static library modules/mbedtls/libmbedTLSX509.a
-[612/723] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/helpers/nrfx_ram_ctrl.c.obj
-[613/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/net_sockets.c.obj
-[614/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_ciphersuites.c.obj
-[615/723] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/helpers/nrfx_flag32_allocator.c.obj
-[616/723] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/drivers/src/nrfx_clock.c.obj
-[617/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_debug_helpers_generated.c.obj
-[618/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_client.c.obj
-[619/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_cookie.c.obj
-[620/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_ticket.c.obj
-[621/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_msg.c.obj
-[622/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/lib/gui/lvgl/src/widgets/label/lv_label.c.obj
-[623/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display.c.obj
-[624/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_tls12_client.c.obj
-[625/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_tls12_server.c.obj
-[626/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_tls13_generic.c.obj
-[627/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_tls13_client.c.obj
-[628/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_tls13_keys.c.obj
-[629/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_tls13_server.c.obj
-[630/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_16bit.c.obj
-[631/723] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/crypto/mbedtls/library/ssl_tls.c.obj
-[632/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_32bit.c.obj
-[633/723] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/drivers/src/nrfx_power.c.obj
-[634/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_mono.c.obj
-[635/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl.c.obj
-[636/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/input/lvgl_common_input.c.obj
-[637/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init_static.c.obj
-[638/723] Building C object modules/module/lib/zmk_debounce/CMakeFiles/..__app__module__lib__zmk_debounce.dir/debounce.c.obj
-[639/723] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_24bit.c.obj
-[640/723] Building C object modules/module/drivers/sensor/battery/CMakeFiles/..__app__module__drivers__sensor__battery.dir/battery_common.c.obj
-[641/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
-[642/723] Building C object modules/module/drivers/sensor/ec11/CMakeFiles/..__app__module__drivers__sensor__ec11.dir/ec11_trigger.c.obj
-[643/723] Building C object modules/custom-sofle/CMakeFiles/..__..__custom_sofle__zephyr.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/custom_sofle/src/display_power.c.obj
-[644/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
-[645/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/errno.c.obj
-[646/723] Building C object modules/module/drivers/sensor/ec11/CMakeFiles/..__app__module__drivers__sensor__ec11.dir/ec11.c.obj
-[647/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
-[648/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
-[649/723] Building C object modules/module/drivers/sensor/battery/CMakeFiles/..__app__module__drivers__sensor__battery.dir/battery_voltage_divider.c.obj
-[650/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
-[651/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
-[652/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
-[653/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
-[654/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
-[655/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
-[656/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
-[657/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
-[658/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
-[659/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
-[660/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
-[661/723] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/drivers/src/nrfx_spim.c.obj
-[662/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
-[663/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/priority_queues.c.obj
-[664/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
-[665/723] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
-[666/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
-[667/723] Linking C static library zephyr/arch/common/libarch__common.a
-[668/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
-[669/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
-[670/723] Linking C static library zephyr/arch/arch/arm/core/libarch__arm__core.a
-[671/723] Linking C static library app/libapp.a
-[672/723] Linking C static library zephyr/arch/arch/arm/core/cortex_m/libarch__arm__core__cortex_m.a
-[673/723] Linking C static library zephyr/libzephyr.a
-[674/723] Linking C static library zephyr/soc/soc/nrf52840/libsoc__nordic.a
-[675/723] Linking C static library zephyr/lib/libc/minimal/liblib__libc__minimal.a
-[676/723] Linking C static library zephyr/lib/libc/common/liblib__libc__common.a
-[677/723] Linking C static library zephyr/subsys/random/libsubsys__random.a
-[678/723] Linking C static library zephyr/lib/net_buf/liblib__net_buf.a
-[679/723] Linking C static library zephyr/subsys/usb/device/class/hid/libsubsys__usb__device__class__hid.a
-[680/723] Linking C static library zephyr/subsys/bluetooth/common/libsubsys__bluetooth__common.a
-[681/723] Linking C static library zephyr/subsys/bluetooth/crypto/libsubsys__bluetooth__crypto.a
-[682/723] Linking C static library zephyr/subsys/input/libsubsys__input.a
-[683/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/xip.c.obj
-[684/723] Linking C static library zephyr/drivers/usb/device/libdrivers__usb__device.a
-[685/723] Linking C static library zephyr/drivers/usb/common/nrf_usbd_common/libdrivers__usb__common__nrf_usbd_common.a
-[686/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
-[687/723] Linking C static library zephyr/drivers/adc/libdrivers__adc.a
-[688/723] Linking C static library zephyr/drivers/clock_control/libdrivers__clock_control.a
-[689/723] Linking C static library zephyr/drivers/display/libdrivers__display.a
-[690/723] Linking C static library zephyr/subsys/bluetooth/controller/ll_sw/nordic/libsubsys__bluetooth__controller__ll_sw__nordic.a
-[691/723] Linking C static library zephyr/subsys/bluetooth/host/libsubsys__bluetooth__host.a
-[692/723] Linking C static library zephyr/drivers/entropy/libdrivers__entropy.a
-[693/723] Linking C static library zephyr/drivers/gpio/libdrivers__gpio.a
-[694/723] Linking C static library zephyr/drivers/pinctrl/libdrivers__pinctrl.a
-[695/723] Linking C static library zephyr/drivers/sensor/nordic/temp/libdrivers__sensor__nordic__temp.a
-[696/723] Linking C static library zephyr/drivers/hwinfo/libdrivers__hwinfo.a
-[697/723] Linking C static library zephyr/drivers/kscan/libdrivers__kscan.a
-[698/723] Linking C static library zephyr/drivers/timer/libdrivers__timer.a
-[699/723] Linking C static library modules/module/drivers/sensor/battery/lib..__app__module__drivers__sensor__battery.a
-[700/723] Linking C static library modules/module/lib/zmk_debounce/lib..__app__module__lib__zmk_debounce.a
-[701/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
-[702/723] Linking C static library modules/custom-sofle/lib..__..__custom_sofle__zephyr.a
-[703/723] Linking C static library modules/module/drivers/sensor/ec11/lib..__app__module__drivers__sensor__ec11.a
-[704/723] Linking C static library modules/mbedtls/libmodules__mbedtls.a
-[705/723] Linking C static library zephyr/drivers/spi/libdrivers__spi.a
-[706/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
-[707/723] Linking C static library zephyr/subsys/bluetooth/controller/libsubsys__bluetooth__controller.a
-[708/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
-[709/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
-[710/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
-[711/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
-[712/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/poll.c.obj
-[713/723] Linking C static library modules/lvgl/libmodules__lvgl.a
-[714/723] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
-[715/723] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/drivers/src/nrfx_gpiote.c.obj
-[716/723] Linking C static library zephyr/kernel/libkernel.a
-[717/723] Linking C static library modules/hal_nordic/nrfx/libmodules__hal_nordic__nrfx.a
-[718/723] Linking C executable zephyr/zephyr_pre0.elf
-[719/723] Generating linker.cmd
-[720/723] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
-[721/723] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
-[722/723] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
-[723/723] Linking C executable zephyr/zmk.elf
+[1/300] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[2/299] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+[3/299] Generating include/generated/zephyr/offsets.h
+[4/299] Building C object CMakeFiles/app.dir/src/ext_power_generic.c.obj
+[5/299] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[6/299] Building C object CMakeFiles/app.dir/src/events/activity_state_changed.c.obj
+[7/299] Building C object CMakeFiles/app.dir/src/matrix_transform.c.obj
+[8/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_reset.c.obj
+[9/299] Building C object CMakeFiles/app.dir/src/events/usb_conn_state_changed.c.obj
+[10/299] Building C object CMakeFiles/app.dir/src/events/position_state_changed.c.obj
+[11/299] Building C object CMakeFiles/app.dir/src/event_manager.c.obj
+[12/299] Building C object CMakeFiles/app.dir/src/events/sensor_event.c.obj
+[13/299] Building C object CMakeFiles/app.dir/src/activity.c.obj
+[14/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_key_press.c.obj
+[15/299] Building C object CMakeFiles/app.dir/src/physical_layouts.c.obj
+[16/299] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/zephyr_entropy.c.obj
+[17/299] Building C object CMakeFiles/app.dir/src/behavior.c.obj
+[18/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_ext_power.c.obj
+[19/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_momentary_layer.c.obj
+[20/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_caps_word.c.obj
+[21/299] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/zephyr_init.c.obj
+[22/299] Building C object CMakeFiles/app.dir/src/pointing/input_listener.c.obj
+[23/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_toggle_layer.c.obj
+[24/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_to_layer.c.obj
+[25/299] Building C object CMakeFiles/app.dir/src/hid.c.obj
+[26/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_key_repeat.c.obj
+[27/299] Building C object CMakeFiles/app.dir/src/sensors.c.obj
+[28/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_outputs.c.obj
+[29/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_mod_morph.c.obj
+[30/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_sensor_rotate.c.obj
+[31/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_sensor_rotate_var.c.obj
+[32/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_sensor_rotate_common.c.obj
+[33/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_none.c.obj
+[34/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_transparent.c.obj
+[35/299] Building C object CMakeFiles/app.dir/src/combo.c.obj
+[36/299] Building C object CMakeFiles/app.dir/src/events/keycode_state_changed.c.obj
+[37/299] Building C object CMakeFiles/app.dir/src/conditional_layer.c.obj
+[38/299] Building C object CMakeFiles/app.dir/src/events/endpoint_changed.c.obj
+[39/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_mouse_key_press.c.obj
+[40/299] Building C object CMakeFiles/app.dir/src/behavior_queue.c.obj
+[41/299] Building C object CMakeFiles/app.dir/src/events/ble_active_profile_changed.c.obj
+[42/299] Building C object CMakeFiles/app.dir/src/events/layer_state_changed.c.obj
+[43/299] Building C object CMakeFiles/app.dir/src/endpoints.c.obj
+[44/299] Building C object CMakeFiles/app.dir/src/events/modifiers_state_changed.c.obj
+[45/299] Building C object CMakeFiles/app.dir/src/hid_listener.c.obj
+[46/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_bt.c.obj
+[47/299] Building C object CMakeFiles/app.dir/src/events/split_peripheral_status_changed.c.obj
+[48/299] Building C object CMakeFiles/app.dir/src/behaviors/behavior_input_two_axis.c.obj
+[49/299] Building C object CMakeFiles/app.dir/src/workqueue.c.obj
+[50/299] Building C object CMakeFiles/app.dir/src/usb_hid.c.obj
+[51/299] Building C object CMakeFiles/app.dir/src/battery.c.obj
+[52/299] Building C object CMakeFiles/app.dir/src/events/battery_state_changed.c.obj
+[53/299] Building C object CMakeFiles/app.dir/src/keymap.c.obj
+[54/299] Building C object CMakeFiles/app.dir/src/hog.c.obj
+[55/299] Building C object CMakeFiles/app.dir/src/usb.c.obj
+[56/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap_info.c.obj
+[57/299] Building C object CMakeFiles/app.dir/src/split/central.c.obj
+[58/299] Building C object CMakeFiles/app.dir/src/ble.c.obj
+[59/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj
+[60/299] Building C object CMakeFiles/app.dir/src/main.c.obj
+[61/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[62/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[63/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[64/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[65/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/reboot.c.obj
+[66/299] Building C object CMakeFiles/app.dir/src/display/main.c.obj
+[67/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[68/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+[69/299] Building C object CMakeFiles/app.dir/src/display/widgets/layer_status.c.obj
+[70/299] Building C object CMakeFiles/app.dir/src/split/bluetooth/central.c.obj
+[71/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[72/299] Building C object CMakeFiles/app.dir/src/display/widgets/battery_status.c.obj
+[73/299] Building C object CMakeFiles/app.dir/src/display/widgets/output_status.c.obj
+[74/299] Building C object CMakeFiles/app.dir/src/display/status_screen.c.obj
+[75/299] Linking C static library zephyr/arch/common/libisr_tables.a
+[76/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+[77/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/bluetooth/services/dis.c.obj
+[78/299] Generating linker_zephyr_pre0.cmd
+[79/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_transfer.c.obj
+[80/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+[81/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/bluetooth/services/bas/bas.c.obj
+[82/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+[83/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings_store.c.obj
+[84/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings_init.c.obj
+[85/299] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+[86/299] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[87/299] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+[88/299] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[89/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_descriptor.c.obj
+[90/299] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+[91/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+[92/299] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+[93/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings.c.obj
+[94/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/settings/src/settings_line.c.obj
+[95/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+[96/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+[97/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+[98/299] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_device.c.obj
+[99/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+[100/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+[101/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+[102/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+[103/299] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdout/sprintf.c.obj
+[104/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+[105/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+[106/299] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdlib/exit.c.obj
+[107/299] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdout/stdout_console.c.obj
+[108/299] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+[109/299] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/validate_enabled_instances.c.obj
+[110/299] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[111/299] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/validate_base_addresses.c.obj
+[112/299] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/stdout/fprintf.c.obj
+[113/299] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[114/299] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/time/gmtime.c.obj
+[115/299] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_xoshiro128.c.obj
+[116/299] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_entropy_device.c.obj
+[117/299] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/nrf52/soc.c.obj
+[118/299] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/rpa.c.obj
+[119/299] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/dummy.c.obj
+[120/299] Building C object zephyr/subsys/usb/device/class/hid/CMakeFiles/subsys__usb__device__class__hid.dir/core.c.obj
+[121/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/long_wq.c.obj
+[122/299] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/bt_str.c.obj
+[123/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/data.c.obj
+[124/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/buf.c.obj
+[125/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/settings.c.obj
+[126/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_common.c.obj
+[127/299] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf.c.obj
+[128/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/memq.c.obj
+[129/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/ecc.c.obj
+[130/299] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf_simple.c.obj
+[131/299] Building C object zephyr/subsys/bluetooth/crypto/CMakeFiles/subsys__bluetooth__crypto.dir/bt_crypto_psa.c.obj
+[132/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/keys.c.obj
+[133/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/scan.c.obj
+[134/299] Building C object zephyr/subsys/bluetooth/crypto/CMakeFiles/subsys__bluetooth__crypto.dir/bt_crypto.c.obj
+[135/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/adv.c.obj
+[136/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/util.c.obj
+[137/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ll_feat.c.obj
+[138/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/dbuf.c.obj
+[139/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/util/mayfly.c.obj
+[140/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/id.c.obj
+[141/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/l2cap.c.obj
+[142/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/lll_common.c.obj
+[143/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ll_addr.c.obj
+[144/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ll_tx_pwr.c.obj
+[145/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/hci/hci_driver.c.obj
+[146/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_local.c.obj
+[147/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_scan.c.obj
+[148/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_enc.c.obj
+[149/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_core.c.obj
+[150/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ticker/ticker.c.obj
+[151/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/smp.c.obj
+[152/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_adv.c.obj
+[153/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_chmu.c.obj
+[154/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_pdu.c.obj
+[155/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp.c.obj
+[156/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_common.c.obj
+[157/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_conn_upd.c.obj
+[158/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/conn.c.obj
+[159/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_phy.c.obj
+[160/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull.c.obj
+[161/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/crypto/crypto.c.obj
+[162/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_llcp_remote.c.obj
+[163/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/hci/hci.c.obj
+[164/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/lll_chan.c.obj
+[165/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_conn.c.obj
+[166/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_peripheral.c.obj
+[167/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_sched.c.obj
+[168/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_clock.c.obj
+[169/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/att.c.obj
+[170/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hci/hci_vendor.c.obj
+[171/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_central.c.obj
+[172/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/cntr.c.obj
+[173/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_peripheral.c.obj
+[174/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_central.c.obj
+[175/299] Building C object zephyr/drivers/adc/CMakeFiles/drivers__adc.dir/adc_common.c.obj
+[176/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/mayfly.c.obj
+[177/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll.c.obj
+[178/299] Building C object zephyr/subsys/input/CMakeFiles/subsys__input.dir/input_utils.c.obj
+[179/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_adv.c.obj
+[180/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_conn.c.obj
+[181/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/ecb.c.obj
+[182/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/ticker.c.obj
+[183/299] Building C object zephyr/subsys/bluetooth/controller/CMakeFiles/subsys__bluetooth__controller.dir/ll_sw/ull_filter.c.obj
+[184/299] Building C object zephyr/subsys/input/CMakeFiles/subsys__input.dir/input.c.obj
+[185/299] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_bt_hci.c.obj
+[186/299] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_weak_impl.c.obj
+[187/299] Building C object zephyr/drivers/adc/CMakeFiles/drivers__adc.dir/adc_nrfx_saadc.c.obj
+[188/299] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[189/299] Building C object zephyr/drivers/kscan/CMakeFiles/drivers__kscan.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/app/module/drivers/kscan/kscan_gpio.c.obj
+[190/299] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_nrf5.c.obj
+[191/299] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_nrf.c.obj
+[192/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/lll/lll_scan.c.obj
+[193/299] Building C object zephyr/drivers/display/CMakeFiles/drivers__display.dir/ls0xx.c.obj
+[194/299] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_nrf.c.obj
+[195/299] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[196/299] Building C object zephyr/drivers/sensor/nordic/temp/CMakeFiles/drivers__sensor__nordic__temp.dir/temp_nrf5.c.obj
+[197/299] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/gatt.c.obj
+[198/299] Building C object zephyr/drivers/kscan/CMakeFiles/drivers__kscan.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/app/module/drivers/kscan/kscan_gpio_matrix.c.obj
+[199/299] Building C object zephyr/drivers/usb/common/nrf_usbd_common/CMakeFiles/drivers__usb__common__nrf_usbd_common.dir/nrf_usbd_common.c.obj
+[200/299] Building C object zephyr/drivers/spi/CMakeFiles/drivers__spi.dir/spi_nrfx_common.c.obj
+[201/299] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/nrf_rtc_timer.c.obj
+[202/299] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_mem.c.obj
+[203/299] Building C object zephyr/drivers/usb/device/CMakeFiles/drivers__usb__device.dir/usb_dc_nrfx.c.obj
+[204/299] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_nrf.c.obj
+[205/299] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/helpers/nrfx_flag32_allocator.c.obj
+[206/299] Building C object zephyr/subsys/bluetooth/controller/ll_sw/nordic/CMakeFiles/subsys__bluetooth__controller__ll_sw__nordic.dir/hal/nrf5/radio/radio.c.obj
+[207/299] Linking C static library modules/mbedtls/libmbedTLSBase.a
+[208/299] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/nrfx_glue.c.obj
+[209/299] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/helpers/nrfx_ram_ctrl.c.obj
+[210/299] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_16bit.c.obj
+[211/299] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_32bit.c.obj
+[212/299] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_24bit.c.obj
+[213/299] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/drivers/src/nrfx_clock.c.obj
+[214/299] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl.c.obj
+[215/299] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_nrfx.c.obj
+[216/299] Building C object modules/module/drivers/sensor/battery/CMakeFiles/..__app__module__drivers__sensor__battery.dir/battery_common.c.obj
+[217/299] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/input/lvgl_common_input.c.obj
+[218/299] Building C object modules/custom-sofle/CMakeFiles/..__..__custom_sofle__zephyr.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/custom_sofle/src/display_power.c.obj
+[219/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+[220/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+[221/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/errno.c.obj
+[222/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+[223/299] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display.c.obj
+[224/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
+[225/299] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/drivers/src/nrfx_power.c.obj
+[226/299] Building C object modules/module/drivers/sensor/ec11/CMakeFiles/..__app__module__drivers__sensor__ec11.dir/ec11.c.obj
+[227/299] Building C object modules/module/drivers/sensor/ec11/CMakeFiles/..__app__module__drivers__sensor__ec11.dir/ec11_trigger.c.obj
+[228/299] Building C object modules/module/drivers/sensor/battery/CMakeFiles/..__app__module__drivers__sensor__battery.dir/battery_voltage_divider.c.obj
+[229/299] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_mono.c.obj
+[230/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+[231/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+[232/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+[233/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+[234/299] Building C object zephyr/drivers/spi/CMakeFiles/drivers__spi.dir/spi_nrfx_spim.c.obj
+[235/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+[236/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+[237/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+[238/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+[239/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+[240/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/priority_queues.c.obj
+[241/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+[242/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+[243/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+[244/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+[245/299] Linking C static library zephyr/arch/common/libarch__common.a
+[246/299] Linking C static library zephyr/arch/arch/arm/core/libarch__arm__core.a
+[247/299] Linking C static library zephyr/libzephyr.a
+[248/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+[249/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+[250/299] Linking C static library zephyr/lib/libc/common/liblib__libc__common.a
+[251/299] Linking C static library zephyr/lib/net_buf/liblib__net_buf.a
+[252/299] Linking C static library zephyr/soc/soc/nrf52840/libsoc__nordic.a
+[253/299] Linking C static library zephyr/lib/libc/minimal/liblib__libc__minimal.a
+[254/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+[255/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+[256/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+[257/299] Linking C static library zephyr/arch/arch/arm/core/cortex_m/libarch__arm__core__cortex_m.a
+[258/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+[259/299] Linking C static library zephyr/subsys/usb/device/class/hid/libsubsys__usb__device__class__hid.a
+[260/299] Linking C static library app/libapp.a
+[261/299] Linking C static library zephyr/subsys/random/libsubsys__random.a
+[262/299] Linking C static library zephyr/subsys/bluetooth/common/libsubsys__bluetooth__common.a
+[263/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/xip.c.obj
+[264/299] Linking C static library zephyr/subsys/input/libsubsys__input.a
+[265/299] Linking C static library zephyr/subsys/bluetooth/crypto/libsubsys__bluetooth__crypto.a
+[266/299] Linking C static library zephyr/drivers/usb/device/libdrivers__usb__device.a
+[267/299] Linking C static library zephyr/drivers/display/libdrivers__display.a
+[268/299] Linking C static library zephyr/drivers/clock_control/libdrivers__clock_control.a
+[269/299] Linking C static library zephyr/drivers/usb/common/nrf_usbd_common/libdrivers__usb__common__nrf_usbd_common.a
+[270/299] Linking C static library zephyr/subsys/bluetooth/controller/ll_sw/nordic/libsubsys__bluetooth__controller__ll_sw__nordic.a
+[271/299] Linking C static library zephyr/drivers/adc/libdrivers__adc.a
+[272/299] Linking C static library zephyr/drivers/entropy/libdrivers__entropy.a
+[273/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+[274/299] Linking C static library zephyr/drivers/kscan/libdrivers__kscan.a
+[275/299] Linking C static library zephyr/drivers/gpio/libdrivers__gpio.a
+[276/299] Linking C static library zephyr/drivers/hwinfo/libdrivers__hwinfo.a
+[277/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+[278/299] Linking C static library modules/custom-sofle/lib..__..__custom_sofle__zephyr.a
+[279/299] Linking C static library zephyr/subsys/bluetooth/host/libsubsys__bluetooth__host.a
+[280/299] Linking C static library modules/module/drivers/sensor/battery/lib..__app__module__drivers__sensor__battery.a
+[281/299] Linking C static library zephyr/drivers/pinctrl/libdrivers__pinctrl.a
+[282/299] Linking C static library zephyr/drivers/sensor/nordic/temp/libdrivers__sensor__nordic__temp.a
+[283/299] Linking C static library zephyr/drivers/timer/libdrivers__timer.a
+[284/299] Linking C static library modules/module/drivers/sensor/ec11/lib..__app__module__drivers__sensor__ec11.a
+[285/299] Linking C static library zephyr/drivers/spi/libdrivers__spi.a
+[286/299] Linking C static library zephyr/subsys/bluetooth/controller/libsubsys__bluetooth__controller.a
+[287/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+[288/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/poll.c.obj
+[289/299] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/drivers/src/nrfx_spim.c.obj
+[290/299] Linking C static library modules/lvgl/libmodules__lvgl.a
+[291/299] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+[292/299] Building C object modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/home/rushabh/Dev/custom-sofle-fw.DwwRFW/zmk/modules/hal/nordic/nrfx/drivers/src/nrfx_gpiote.c.obj
+[293/299] Linking C static library zephyr/kernel/libkernel.a
+[294/299] Linking C static library modules/hal_nordic/nrfx/libmodules__hal_nordic__nrfx.a
+[295/299] Linking C executable zephyr/zephyr_pre0.elf
+[296/299] Generating linker.cmd
+[297/299] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[298/299] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[299/299] Linking C executable zephyr/zmk.elf
 Memory region         Used Size  Region Size  %age Used
            FLASH:      345456 B       960 KB     35.14%
              RAM:       66772 B       256 KB     25.47%

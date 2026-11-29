@@ -1,7 +1,7 @@
 {
   "left": {
-    "circuitJsonSha256": "4fb6c9d7a21f38c56b9ab49059a021d59026162a6dd205306a48903026f2cb92",
-    "components": 206,
+    "circuitJsonSha256": "991ac8e2451e84ed3d7596d8abf4216941ccc97fcbc9bf0d21360159562f9022",
+    "components": 212,
     "pcbComponents": 136,
     "printedParts": 7,
     "jlcpcbComponents": 84,
@@ -11,6 +11,7 @@
       "C15849",
       "C173752",
       "C179635",
+      "C18164806",
       "C187794",
       "C190794",
       "C19666",
@@ -19,7 +20,6 @@
       "C2845237",
       "C3020560",
       "C324723",
-      "C470754",
       "C5333465",
       "C81598",
       "C94934"
@@ -46,7 +46,6 @@
       "R_ILIM",
       "R_STAT1",
       "R_STAT2",
-      "J_NTC",
       "C_REG_IN",
       "C_REG_OUT1",
       "C_REG_OUT2",
@@ -74,8 +73,8 @@
     ]
   },
   "right": {
-    "circuitJsonSha256": "b2b035b8208c951aaefc02f42f7e869fff3a46ef5f2ff568253a6f8fd6bf91dc",
-    "components": 206,
+    "circuitJsonSha256": "87a6447ed819a9f9059b32620a0b4ac1a9ba4d695a4f3334047cb2c58ebd4256",
+    "components": 212,
     "pcbComponents": 136,
     "printedParts": 7,
     "jlcpcbComponents": 84,
@@ -85,6 +84,7 @@
       "C15849",
       "C173752",
       "C179635",
+      "C18164806",
       "C187794",
       "C190794",
       "C19666",
@@ -93,7 +93,6 @@
       "C2845237",
       "C3020560",
       "C324723",
-      "C470754",
       "C5333465",
       "C81598",
       "C94934"
@@ -120,7 +119,6 @@
       "R_ILIM",
       "R_STAT1",
       "R_STAT2",
-      "J_NTC",
       "C_REG_IN",
       "C_REG_OUT1",
       "C_REG_OUT2",

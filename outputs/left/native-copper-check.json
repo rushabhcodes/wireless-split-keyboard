@@ -1,7 +1,7 @@
 {
   "half": "left",
   "scope": "native",
-  "circuitJsonSha256": "4fb6c9d7a21f38c56b9ab49059a021d59026162a6dd205306a48903026f2cb92",
+  "circuitJsonSha256": "991ac8e2451e84ed3d7596d8abf4216941ccc97fcbc9bf0d21360159562f9022",
   "shorts": [],
   "clearanceBelow0Point1Mm": [],
   "outsideBoard": [],
@@ -9,5 +9,5 @@
   "holeClearanceViolations": [],
   "opens": [],
   "rfReferenceGapAreaMm2": 0.0,
-  "objects": 2285
+  "objects": 2363
 }

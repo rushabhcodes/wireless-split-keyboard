@@ -81,7 +81,7 @@
       "command": "tsci import C470754 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C470754",
       "sha256": "b667c290cd4c55a962922f1d4ea7b20e8dafe029977446a4e189a229dc0b7724",
-      "selectedInCurrentBoards": true
+      "selectedInCurrentBoards": false
     },
     {
       "jlcpcb": "C324723",
@@ -89,7 +89,7 @@
       "file": "imports/FH34SRJ_10S_0_5SH_50_.tsx",
       "command": "tsci import C324723 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C324723",
-      "sha256": "11629a2ea9193e87cc64531738665ab1552726cdaab5782a3c2eab498d8bac21",
+      "sha256": "6456a594376dcf97f97b0c0b57e3c8f0a2d0446252d4ca84077439a3e3757543",
       "selectedInCurrentBoards": true
     },
     {
@@ -174,6 +174,15 @@
       "sha256": "5f191a232fb66ecec4b0af63185c042b295ba6dd94819e0abc3c3e4c7f8de531",
       "selectedInCurrentBoards": true,
       "usage": "Battery connector supplier CAD; existing audited PCB lands retained"
+    },
+    {
+      "jlcpcb": "C18164806",
+      "mpn": "PEC11R-4215K-S0012",
+      "file": "imports/PEC11R_4215K_S0012.tsx",
+      "command": "tsci import C18164806 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C18164806",
+      "sha256": "e4944931bee3d3669550ce03b9b6a56855f86a0020c322081d077b4ba63fee3c",
+      "selectedInCurrentBoards": true
     }
   ]
 }

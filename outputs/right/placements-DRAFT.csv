@@ -106,7 +106,7 @@ R_FB_BOTTOM,-63,-29,0,bottom,DRAFT; assembly datum/rotation convention unverifie
 R_REG_EN,-63,-31,0,bottom,DRAFT; assembly datum/rotation convention unverified
 SW_PWR,-63,4,270,bottom,DRAFT; assembly datum/rotation convention unverified
 J_BAT,-27,16,0,bottom,DRAFT; assembly datum/rotation convention unverified
-J_LCD,-53,13,0,bottom,DRAFT; assembly datum/rotation convention unverified
+J_LCD,-53.3,0.5,180,top,DRAFT; assembly datum/rotation convention unverified
 C_LCD1,-58.5,13,0,bottom,DRAFT; assembly datum/rotation convention unverified
 C_LCD2,-58.5,11,0,bottom,DRAFT; assembly datum/rotation convention unverified
 R_LCD_SCS,-47.5,13,0,bottom,DRAFT; assembly datum/rotation convention unverified

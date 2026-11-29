@@ -45,3 +45,25 @@ class GlbGeometry:
         if not arrays:
             raise ValueError(f'Missing native model: {name}')
         return np.concatenate(arrays)
+
+    def mesh(self, name):
+        """Triangle mesh, preserving world placement and disconnected surfaces."""
+        import trimesh
+        meshes=[]
+        for index,node in enumerate(self.document['nodes']):
+            if node.get('name')!=name or index not in self.world or 'mesh' not in node:continue
+            for primitive in self.document['meshes'][node['mesh']]['primitives']:
+                def values(accessor_index,columns):
+                    a=self.document['accessors'][accessor_index];v=self.document['bufferViews'][a['bufferView']]
+                    dtype={5121:'<u1',5123:'<u2',5125:'<u4',5126:'<f4'}[a['componentType']]
+                    size=np.dtype(dtype).itemsize
+                    return np.ndarray((a['count'],columns),dtype=dtype,buffer=self.raw,
+                        offset=self.binary_offset+v.get('byteOffset',0)+a.get('byteOffset',0),
+                        strides=(v.get('byteStride',columns*size),size))
+                verts=values(primitive['attributes']['POSITION'],3)
+                verts=(np.c_[verts,np.ones(len(verts))]@self.world[index].T)[:,:3]
+                verts=verts[:,[0,2,1]]*[-1,1,1]
+                indices=values(primitive['indices'],1).reshape(-1) if 'indices' in primitive else np.arange(len(verts))
+                meshes.append(trimesh.Trimesh(vertices=verts,faces=indices.reshape((-1,3)),process=True))
+        if not meshes:raise ValueError(f'Missing native mesh: {name}')
+        return trimesh.util.concatenate(meshes)

@@ -9,6 +9,8 @@ for(const half of ['left','right']) {
   if(models.status!==0)process.exit(1)
   const assembly=spawnSync('.venv/bin/python',['scripts/check-assembly-models.py',half],{stdio:'inherit'})
   if(assembly.status!==0)process.exit(1)
+  const fit=spawnSync('.venv/bin/python',['scripts/check-enclosure-fit.py',half],{stdio:'inherit'})
+  if(fit.status!==0)process.exit(1)
   const previews=spawnSync('.venv/bin/python',['scripts/check-preview-quality.py',half],{stdio:'inherit'})
   if(previews.status!==0)process.exit(1)
   console.log(`Checking ${half} Gerber copper`)

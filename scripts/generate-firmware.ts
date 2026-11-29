@@ -50,20 +50,20 @@ await write('custom_sofle.dtsi',`// Generated from src/pinout.ts. Application at
         compatible = "alps,ec11";
         a-gpios = ${gpio(pinout.encoderA,'GPIO_ACTIVE_LOW | GPIO_PULL_UP')};
         b-gpios = ${gpio(pinout.encoderB,'GPIO_ACTIVE_LOW | GPIO_PULL_UP')};
-        steps = <60>;
+        steps = <48>;
         status = "disabled";
     };
     encoder_right: encoder_right {
         compatible = "alps,ec11";
         a-gpios = ${gpio(pinout.encoderA,'GPIO_ACTIVE_LOW | GPIO_PULL_UP')};
         b-gpios = ${gpio(pinout.encoderB,'GPIO_ACTIVE_LOW | GPIO_PULL_UP')};
-        steps = <60>;
+        steps = <48>;
         status = "disabled";
     };
     sensors: sensors {
         compatible = "zmk,keymap-sensors";
         sensors = <&encoder_left &encoder_right>;
-        triggers-per-rotation = <30>;
+        triggers-per-rotation = <24>;
     };
     battery: battery {
         compatible = "zmk,battery-voltage-divider";

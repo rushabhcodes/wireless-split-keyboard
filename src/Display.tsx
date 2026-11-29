@@ -20,12 +20,12 @@ export function Display({half}:{half:Half}) {
  <FH34SRJ_10S_0_5SH_50_ name="J_LCD" {...pcbProps(placement(half,'J_LCD',{x:-53,y:13,rotation:0,side:'bottom'}))}
   schX={84} schY={-16} schWidth={3.0} schHeight={1.4} schSectionName="display"
   connections={{pin1:'net.displaySck',pin2:'net.displayMosi',pin3:'net.displayCs',pin4:'net.displayVcom',pin5:'net.displayDisp',pin6:'net.LCD_VDD',pin7:'net.LCD_VDD',pin8:'net.LCD_VDD',pin9:'net.GND',pin10:'net.GND'}}/>
- <Passives half={half} anchor="J_LCD" section="display" specs={specs} schX={91} schY={-13}/>
+ <Passives half={half} anchor="LCD_SUPPORT" section="display" specs={specs} schX={91} schY={-13}/>
  <chip name="Q_LCD_P" manufacturerPartNumber="AO3401A" pinLabels={{pin1:'G',pin2:'S',pin3:'D'}} footprint="sot23"
-  {...pcbProps(offsetPlacement(half,'Q_LCD_P','J_LCD',5.5,4))} schX={91} schY={-21} schSectionName="display"
+  {...pcbProps(offsetPlacement(half,'Q_LCD_P','LCD_SUPPORT',5.5,4))} schX={91} schY={-21} schSectionName="display"
   connections={{G:'net.LCD_GATE',S:'net.VCC',D:'net.LCD_VDD'}}/>
  <chip name="Q_LCD_N" manufacturerPartNumber="2N7002" pinLabels={{pin1:'G',pin2:'S',pin3:'D'}} footprint="sot23"
-  {...pcbProps(offsetPlacement(half,'Q_LCD_N','J_LCD',-9.5,-1))} schX={96} schY={-21} schSectionName="display"
+  {...pcbProps(offsetPlacement(half,'Q_LCD_N','LCD_SUPPORT',-9.5,-1))} schX={96} schY={-21} schSectionName="display"
   connections={{G:'net.displayPower',S:'net.GND',D:'net.LCD_GATE'}}/>
  </>
 }

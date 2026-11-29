@@ -15,13 +15,13 @@ bun=shutil.which('bun') or str(Path.home()/'.bun/bin/bun')
 placements=json.loads(subprocess.check_output([bun,'-e',
  'import {placement,offsetPlacement} from "./src/componentPlacement"; console.log(JSON.stringify(Object.fromEntries(["left","right"].map(h=>[h,Object.fromEntries(["SW_PWR","J_USB","SW_RESET_BODY"].map(r=>[r,r==="SW_RESET_BODY"?offsetPlacement(h,r,"SW_RESET",0,h==="right"?1.4:1.5):placement(h,r,{x:0,y:0,rotation:0,side:"top"})]))]))))'],cwd=ROOT))
 PARAMS={'pcbClearance':.35,'wall':1.8,'floorBottom':-10.8,'floorThickness':1.8,
- 'boardBottom':-.8,'boardTop':.8,'plateBottom':2.6,'plateThickness':1.2,
+ 'boardBottom':-.8,'boardTop':.8,'plateBottom':1.8,'plateThickness':1.2,
  'batteryWidth':29,'batteryHeight':36,'batteryThickness':4.75,'batteryBayClearance':.5,
- 'mountScrew':'M3','basePilotDiameter':2.6,'plateClearanceDiameter':3.2,
+ 'mountScrew':'M2 x 12, head OD <=3.5, height <=1.3','basePilotDiameter':1.6,'plateClearanceDiameter':2.2,
  'switchTravel':1.5,'switchActuatorOutreach':3.385,'switchAccessWidth':12,
  'panelBodyWidth':14,'panelBodyHeight':32,'panelWindowWidth':11.5,'panelWindowHeight':26,
- 'panelCenterX':53.3,'panelSeatZ':5.6,'usbBodyBottomAllocationZ':-4.1,'portWindowBottomZ':-6,'portWindowTopZ':2.6}
-plan={'version':2,'units':'mm','parameters':PARAMS,'halves':{}}
+ 'panelCenterX':53.3,'panelSeatZ':1.8,'usbBodyBottomAllocationZ':-4.1,'portWindowBottomZ':-6,'portWindowTopZ':1.8}
+plan={'version':3,'units':'mm','parameters':PARAMS,'halves':{}}
 qa={'status':'CAD-validated prototype; physical fit pending','halves':{}}
 
 def polygons(g):
@@ -46,8 +46,8 @@ for half in ['left','right']:
  outer=pcb.buffer(PARAMS['pcbClearance']+PARAMS['wall'],quad_segs=8)
  wall=outer.difference(inner)
  mounts=g['mountingHoles'][2:]
- pilot=unary_union([Point(h['x'],h['y']).buffer(1.3,quad_segs=16) for h in mounts])
- clear=unary_union([Point(h['x'],h['y']).buffer(1.6,quad_segs=16) for h in mounts])
+ pilot=unary_union([Point(h['x'],h['y']).buffer(.8,quad_segs=16) for h in mounts])
+ clear=unary_union([Point(h['x'],h['y']).buffer(1.1,quad_segs=16) for h in mounts])
  # Bottom-mounted connectors exit through the lower side wall.
  usb=placements[half]['J_USB'];sw=placements[half]['SW_PWR']
  def access(y,width):return box(58 if sign>0 else -82,y-width/2,82 if sign>0 else -58,y+width/2)
@@ -57,9 +57,9 @@ for half in ['left','right']:
  reset=placements[half]['SW_RESET_BODY']
  reset_access=Point(reset['x'],reset['y']).buffer(1.5,quad_segs=24)
  floor=outer.difference(pilot.union(reset_access))
- base=[solid(floor,-10.8,1.8),solid(wall,-9,3),solid(wall.difference(both),-6,8.6)]
+ base=[solid(floor,-10.8,1.8),solid(wall,-9,3),solid(wall.difference(both),-6,7.8)]
  for h in mounts:
-  post=Point(h['x'],h['y']).buffer(3.2,quad_segs=24).difference(Point(h['x'],h['y']).buffer(1.3,quad_segs=16))
+  post=Point(h['x'],h['y']).buffer(2.4,quad_segs=24).difference(Point(h['x'],h['y']).buffer(.8,quad_segs=16))
   base.append(solid(post,-9,8.2))
  # Battery sits below the key field, away from the antenna/controller cluster.
  bx=-8 if half=='left' else 8;by=5
@@ -77,20 +77,23 @@ for half in ['left','right']:
  enc=g['encoder'];encoder_cut=box(enc['x']-7.5,enc['y']-7.5,enc['x']+7.5,enc['y']+7.5)
  px=PARAMS['panelCenterX']*sign;py=29
  panel_pocket=box(px-7.2,py-16.2,px+7.2,py+16.2)
- panel_window=box(px-5.75,py-13,px+5.75,py+13)
- common=unary_union(keys+[encoder_cut,clear])
- # Raised display carrier clears the USB receptacle below the panel's outer edge.
+ panel_window=box(px-5.75,30.173-13,px+5.75,30.173+13)
+ # Flat 13.63 mm tail reaches the top-side receptacle; no PCB penetration.
+ flex_channel=box(px-3.9,-2,px+3.9,14)
+ common=unary_union(keys+[encoder_cut,clear,flex_channel])
  bezel=box(px-8,py-17,px+8,py+17)
- bezel_ring=bezel.difference(panel_pocket)
- plate=[solid(outer.difference(common.union(panel_pocket)),2.6,1.2),
-        solid(bezel_ring,2.6,1.9),
-        solid(bezel_ring,4.5,1.1),
-        solid(bezel.difference(panel_window),5.6,1.2)]
+ bezel_ring=bezel.difference(panel_pocket).difference(flex_channel)
+ support=bezel.difference(panel_window).difference(flex_channel)
+ plate=[solid(outer.difference(common.union(panel_pocket)),1.8,1.2),
+        solid(bezel_ring,1.4,1.4),
+        solid(support,1.4,.2),
+        solid(bezel.difference(panel_window).difference(flex_channel),2.8,1.0)]
  parts=[{'name':'CASE_BASE','label':'Enclosure base','color':'#263b4d','solids':base},
         {'name':'CASE_PLATE','label':'Key plate and display carrier','color':'#d7dde5','solids':plate}]
  for h in mounts:
-  spacer=Point(h['x'],h['y']).buffer(2.8,quad_segs=24).difference(Point(h['x'],h['y']).buffer(1.6,quad_segs=16))
-  parts.append({'name':'SPACER_'+h['reference'],'label':'M3 PCB-to-plate spacer','color':'#d5a04b','solids':[solid(spacer,.8,1.8)]})
+  spacer=Point(h['x'],h['y']).buffer(2.8,quad_segs=24).difference(Point(h['x'],h['y']).buffer(1.1,quad_segs=16))
+  collar=Point(h['x'],h['y']).buffer(1.95,quad_segs=24).difference(Point(h['x'],h['y']).buffer(1.1,quad_segs=16))
+  parts.append({'name':'SPACER_'+h['reference'],'label':'M2 PCB-to-plate spacer with centering collar','color':'#d5a04b','solids':[solid(spacer,.8,1.0),solid(collar,-.6,1.4)]})
  models={};part_qa={}
  for p in parts:
   mesh=mesh_for(p['solids']);assert mesh.is_watertight and mesh.volume>0
@@ -120,7 +123,7 @@ for half in ['left','right']:
  for name,mesh in models.items():scene.add_geometry(mesh,node_name=name)
  scene.export(OUT/f'{half}-enclosure.glb')
  plan['halves'][half]={'switch':sw,'usb':usb,'batteryCenter':[bx,by],'parts':parts}
- qa['halves'][half]={'pcbEdgeClearanceMm':.35,'primaryMounts':5,'switchAccess':access_checks,'batteryNominalMm':[29,36,4.75],'batteryTopZ':-4.25,'panelFit':'Provisional 14 x 32 x 1 mm allocation; verify exact raw panel/FPC','panelBottomZ':4.6,'usbBodyBottomAllocationZ':-4.1,'portWindowZ':[-6,2.6],'usbPlugEnvelopeMm':[11,7],'usbAccessObstructionMm2':round(usb_obstruction,8),'resetAccessObstructionMm2':round(reset_obstruction,8),'resetAccessDiameterMm':3,'resetAccessCenter':[reset['x'],reset['y']], 'panelToUsbVerticalClearanceMm':5.4,'parts':part_qa}
+ qa['halves'][half]={'pcbEdgeClearanceMm':.35,'primaryMounts':5,'switchAccess':access_checks,'batteryNominalMm':[29,36,4.75],'batteryTopZ':-4.25,'panelFit':'14 x 32 x 0.745 mm glass on 0.2 mm adhesive, straight 13.63 mm FPC to top connector','panelBottomZ':1.8,'panelSupportZ':1.6,'panelAdhesiveThicknessMm':.2,'panelXYClearancePerSideMm':.2,'panelUpperLipClearanceMm':.255,'panelSupportAreaMm2':round(support.intersection(box(px-7,13,px+7,45)).area,3),'panelWindowActiveClearanceMm':[.378,.36],'flexChannelWidthMm':7.8,'flexMaximumNeckWidthMm':7.3,'flexStiffenerWidthMm':6.5,'keycapFullTravelMm':3.5,'keycapRimToPlateAtFullTravelMm':1.6,'keycapCavityToHousingAtFullTravelMm':.3,'usbBodyBottomAllocationZ':-4.1,'portWindowZ':[-6,1.8],'usbPlugEnvelopeMm':[11,7],'usbAccessObstructionMm2':round(usb_obstruction,8),'resetAccessObstructionMm2':round(reset_obstruction,8),'resetAccessDiameterMm':3,'resetAccessCenter':[reset['x'],reset['y']], 'panelToUsbVerticalClearanceMm':1.6,'parts':part_qa}
 
 (ROOT/'src/generated/enclosure.json').write_text(json.dumps(plan,separators=(',',':'))+'\n')
 (OUT/'clearance-check.json').write_text(json.dumps(qa,indent=2)+'\n')

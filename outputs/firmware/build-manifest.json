@@ -12,11 +12,11 @@
       "settingsOffset": 983040,
       "files": {
         "custom_sofle_left-DEVELOPMENT.hex": {
-          "sha256": "b83f48ac5b11c7b2855740b4f19e62708d168af14c1a4c630da1d9058b6fad33",
+          "sha256": "3b341e3020d008fafd82f984ea3ff467990184bfcbfb532d7e8fe58d12ac969a",
           "bytes": 971844
         },
         "custom_sofle_left-DEVELOPMENT.bin": {
-          "sha256": "a4dbbd35046c6f991d61bf86a2f8d161e3b87acf5e7b596a6c9a515f6d577e38",
+          "sha256": "fe2db684dbf332ff9c22c5d4a12ee41f1454054668a9f37edabcec12e13e037f",
           "bytes": 345456
         }
       }
@@ -29,11 +29,11 @@
       "settingsOffset": 983040,
       "files": {
         "custom_sofle_right-DEVELOPMENT.hex": {
-          "sha256": "5291bb5e4e3d61332b4885b371e13bbaa98bb5c5aa0b60c7374ff87c9200035b",
+          "sha256": "6bec92fd0286f2715b2571d0acea7bf6232442ba693bf824f8a2bb8bb72db700",
           "bytes": 846327
         },
         "custom_sofle_right-DEVELOPMENT.bin": {
-          "sha256": "9764614387238e44fecea2cde9711af69d717f8a0e10710ea91657b13031bafb",
+          "sha256": "678e8b51d182c30c990ef79775d19e8faedbf1e7f17f5989b3a6040821355afa",
           "bytes": 300836
         }
       }
@@ -45,7 +45,7 @@
     "boards/custom/custom_sofle/Kconfig.defconfig": "2a052a7310fe898ace2e291761a06b88357eb1cee0808113e065ebe67239c064",
     "boards/custom/custom_sofle/board.cmake": "ec235a97df4673aeda2c20fe79e9c917dcda770ee9255b3aa1853f69fbfaca3b",
     "boards/custom/custom_sofle/board.yml": "56f9259f002228d381452a989a052a51f509e39d4050ea23bb511731e07acf1d",
-    "boards/custom/custom_sofle/custom_sofle.dtsi": "bd0f7ea46acde110eacd101d821d37b53b9ef7bb64d1e0f3ecfc3e990094fd52",
+    "boards/custom/custom_sofle/custom_sofle.dtsi": "d0d660503ea75adfb90a253d2f371ec2b73c8510620ca783010685ca4ff6a1eb",
     "boards/custom/custom_sofle/custom_sofle.keymap": "ba40fb55abb6107125bee2ece012ba703973927921ce3a74e8e408c5589d8c4b",
     "boards/custom/custom_sofle/custom_sofle_left.yaml": "e687879e3018d0430f1b0966367c2d2f0a0aa77bda5853911209b1baf6eb0264",
     "boards/custom/custom_sofle/custom_sofle_left_nrf52840.dts": "804ab2f454f059c275ee77b701f145afeaa877303a7f2b92e4afd43e36de5d55",
@@ -61,6 +61,6 @@
     "zephyr/CMakeLists.txt": "cf445a140015d4b48f3198ae4a14f220e67c7b0885c319239daf3a6c9c7b8d24",
     "zephyr/module.yml": "00c8f6a1a558342398481cf108f77fe68cd0459f102e980572e905d541480871"
   },
-  "generatorSha256": "f0e067e05d39066185f887599259db32781ed60b8202f04e6e531ed79649456f",
+  "generatorSha256": "367901f9102f80fec844d8a39217b12f4e2bf5a983236a72cab43aad3b606c9e",
   "pinoutSha256": "a1974969b214b414cc41772426f9837e0f9e9d09be42f4680a3761f171d634e4"
 }

@@ -1,0 +1,47 @@
+{
+  "version": "0.3.1",
+  "releaseId": "2dfd7e7c-5402-479f-9a07-91d62a4e92bc",
+  "buildId": "d382b9dd-4ff7-43bd-a9a3-ef2aa1ad9c93",
+  "buildSource": "cloud",
+  "completedAt": "2026-11-29T18:56:40.594Z",
+  "boards": {
+    "left": {
+      "pcbAndAllCadMatch": true,
+      "nativeErrors": 0,
+      "traceRecords": 1102,
+      "vias": 234,
+      "sixSchematicSheetsPresent": true,
+      "boardTexturePixels": [
+        [
+          4096,
+          3193
+        ],
+        [
+          4096,
+          3193
+        ]
+      ],
+      "topSwitchesAndCaps": 29,
+      "remoteGlbSha256": "41f6651670c22405cf5ef2acc0bddfde21a39341d33085c1f1e574d483adb764"
+    },
+    "right": {
+      "pcbAndAllCadMatch": true,
+      "nativeErrors": 0,
+      "traceRecords": 1248,
+      "vias": 268,
+      "sixSchematicSheetsPresent": true,
+      "boardTexturePixels": [
+        [
+          4096,
+          3193
+        ],
+        [
+          4096,
+          3193
+        ]
+      ],
+      "topSwitchesAndCaps": 29,
+      "remoteGlbSha256": "64bad843b8b0b317ca760d77a6309fa89736150eb1079e9db8b47d300d3aaf75"
+    }
+  }
+}
