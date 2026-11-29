@@ -9,6 +9,12 @@ for half in ['left','right']:
  assert hashlib.sha256(data).hexdigest()==report['halves'][half]['circuitJsonSha256'], 'Rebuild/recheck before publishing'
 out=root/'.cache/registry-publish';out.mkdir(parents=True,exist_ok=True)
 for folder in ['src','imports','dist']:shutil.copytree(root/folder,out/folder,dirs_exist_ok=True)
+# Registry request limits are lower than the full GLBs and pretty Circuit JSON.
+# Keep the identical JSON data compact; complete GLBs remain in the GitHub repo.
+for file in (out/'dist').rglob('*.glb'):file.unlink()
+for folder in ['src','imports','dist']:
+ for file in (out/folder).rglob('*.json'):
+  file.write_text(json.dumps(json.loads(file.read_text()),separators=(',',':'),ensure_ascii=False)+'\n')
 for file in ['package.json','tsconfig.json','tscircuit.config.json','index.tsx','left.circuit.tsx','right.circuit.tsx','LICENSE']:
  shutil.copy2(root/file,out/file)
 config=json.loads((out/'tscircuit.config.json').read_text());config['mainEntrypoint']='left.circuit.tsx'
@@ -20,7 +26,8 @@ USB-C charging, battery management, raw Sharp LS011B7DH03 display interface,
 29 Choc sockets and an EC11 encoder per half. No controller or display boards.
 
 Open `left.circuit.tsx` or `right.circuit.tsx` to view each board. Both routed
-Circuit JSON files, PCB/schematic/3D previews and GLBs are included in `dist`.
+Circuit JSON files and PCB/schematic/3D previews are included in `dist`.
+Full GLBs are hosted with the GitHub project to fit registry upload limits.
 
 The Sofle Choc Wireless outline, key centers and mounting points are preserved.
 Independent all-layer copper continuity, shorts, clearance and keep-out checks,

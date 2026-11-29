@@ -1,0 +1,25 @@
+{
+  "verifiedAt": "2026-11-29T12:05:53.601297+00:00",
+  "github": "https://github.com/rushabhcodes/custom-sofle-wireless",
+  "designCommit": "73c6267c8b31ac66ac0d311f615d02428573ed03",
+  "registry": "https://tscircuit.com/rushabhcodes/custom-sofle-wireless",
+  "registryVersion": "0.1.1",
+  "public": true,
+  "command": "tsci push left.circuit.tsx --include-dist",
+  "remoteFiles": 63,
+  "boards": {
+    "left": {
+      "matchesVerifiedLocalCircuit": true,
+      "traceRecords": 930,
+      "uniqueVias": 245,
+      "registryFileSha256": "ab615fde9bd6edd6ba6b1e112c95cd0a27ba1832cc8aeca6622609276e45bf08"
+    },
+    "right": {
+      "matchesVerifiedLocalCircuit": true,
+      "traceRecords": 923,
+      "uniqueVias": 235,
+      "registryFileSha256": "96563ad2f4e07b86f882ce08031a0d89b8eab46573faaef3c30b0151b31777f8"
+    }
+  },
+  "assets": "Registry JSON is minified without geometry changes; full GLBs are on GitHub."
+}
