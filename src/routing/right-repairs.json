@@ -1,601 +1,97 @@
 {
   "removeNets": [
-    "CH_STAT1"
+    "CC2"
   ],
-  "description": "Final charger/regulator repairs and short status reroute, checked independently on all four layers. Coordinates in millimetres.",
   "paths": [
     {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
+      "net": "CC2",
+      "connection": ".J_USB > .pin9",
       "route": [
         {
           "route_type": "wire",
-          "x": -59.0999573,
-          "y": -28,
+          "x": -58.0,
+          "y": 20.9792,
           "width": 0.145,
           "layer": "bottom"
         },
         {
           "route_type": "wire",
-          "x": -59.0999573,
-          "y": -27.500128,
+          "x": -58.7709,
+          "y": 21.7501,
           "width": 0.145,
           "layer": "bottom"
         },
         {
           "route_type": "wire",
-          "x": -59.25,
-          "y": -27.55,
-          "width": 0.145,
-          "layer": "bottom"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -59.25,
-          "y": -27.55,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "via",
-          "x": -59.25,
-          "y": -27.55,
-          "from_layer": "bottom",
-          "to_layer": "inner2",
-          "via_diameter": 0.35,
-          "via_hole_diameter": 0.15
-        },
-        {
-          "route_type": "wire",
-          "x": -59.25,
-          "y": -27.55,
-          "width": 0.145,
-          "layer": "inner2"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -60.825,
-          "y": -25,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "via",
-          "x": -60.825,
-          "y": -25,
-          "from_layer": "top",
-          "to_layer": "bottom",
-          "via_diameter": 0.5,
-          "via_hole_diameter": 0.25
-        },
-        {
-          "route_type": "wire",
-          "x": -60.825,
-          "y": -25,
+          "x": -59.5904,
+          "y": 21.7501,
           "width": 0.145,
           "layer": "bottom"
         }
       ]
     },
     {
-      "net": "REG_EN",
-      "connection": ".U_REG > .pin1",
+      "net": "CC2",
+      "connection": ".J_USB > .pin9",
       "route": [
         {
           "route_type": "wire",
-          "x": -59.09995735,
-          "y": -27.000002,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "via",
-          "x": -59.09995735,
-          "y": -27.000002,
-          "from_layer": "top",
-          "to_layer": "bottom",
-          "via_diameter": 0.5,
-          "via_hole_diameter": 0.25
-        },
-        {
-          "route_type": "wire",
-          "x": -59.09995735,
-          "y": -27.000002,
-          "width": 0.145,
-          "layer": "bottom"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -59.25,
-          "y": -27.55,
-          "width": 0.145,
-          "layer": "inner2"
-        },
-        {
-          "route_type": "wire",
-          "x": -60.125,
-          "y": -27.3,
-          "width": 0.145,
-          "layer": "inner2"
-        },
-        {
-          "route_type": "wire",
-          "x": -60.275,
-          "y": -26.85,
-          "width": 0.145,
-          "layer": "inner2"
-        },
-        {
-          "route_type": "wire",
-          "x": -60.825,
-          "y": -25,
-          "width": 0.145,
-          "layer": "inner2"
-        }
-      ]
-    },
-    {
-      "net": "REG_EN",
-      "connection": ".U_REG > .pin1",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -59.0999573,
-          "y": -27.000002,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -59.7785,
-          "y": -27.4282,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -61.9785,
-          "y": -28.3782,
-          "width": 0.145,
-          "layer": "top"
-        }
-      ]
-    },
-    {
-      "net": "CH_ISET",
-      "connection": ".U_CHG > .pin8",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -52.999873,
-          "y": 23.050036,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "via",
-          "x": -52.999873,
-          "y": 23.050036,
-          "from_layer": "bottom",
-          "to_layer": "inner2",
-          "via_diameter": 0.35,
-          "via_hole_diameter": 0.15
-        },
-        {
-          "route_type": "wire",
-          "x": -52.999873,
-          "y": 23.050036,
-          "width": 0.145,
-          "layer": "inner2"
-        }
-      ]
-    },
-    {
-      "net": "CH_ISET",
-      "connection": ".U_CHG > .pin8",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -49.49,
-          "y": 22,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "via",
-          "x": -49.49,
-          "y": 22,
-          "from_layer": "bottom",
-          "to_layer": "inner2",
-          "via_diameter": 0.35,
-          "via_hole_diameter": 0.15
-        },
-        {
-          "route_type": "wire",
-          "x": -49.49,
-          "y": 22,
-          "width": 0.145,
-          "layer": "inner2"
-        }
-      ]
-    },
-    {
-      "net": "CH_ISET",
-      "connection": ".U_CHG > .pin8",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -52.999873,
-          "y": 23.050036,
-          "width": 0.145,
-          "layer": "inner2"
-        },
-        {
-          "route_type": "wire",
-          "x": -49.49,
-          "y": 22,
-          "width": 0.145,
-          "layer": "inner2"
-        }
-      ]
-    },
-    {
-      "net": "CH_STAT1",
-      "connection": ".U_CHG > .pin9",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -52.600077,
-          "y": 23.050036,
+          "x": -58.0,
+          "y": 20.51,
           "width": 0.145,
           "layer": "bottom"
         },
         {
           "route_type": "wire",
-          "x": -52.600077,
-          "y": 23.65,
+          "x": -58.0,
+          "y": 20.9792,
           "width": 0.145,
           "layer": "bottom"
         }
       ]
-    },
+    }
+  ],
+  "removeRoutes": [
     {
-      "net": "CH_STAT1",
-      "connection": ".U_CHG > .pin9",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -52.600077,
-          "y": 23.65,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "via",
-          "x": -52.600077,
-          "y": 23.65,
-          "from_layer": "bottom",
-          "to_layer": "inner2",
-          "via_diameter": 0.35,
-          "via_hole_diameter": 0.15
-        },
-        {
-          "route_type": "wire",
-          "x": -52.600077,
-          "y": 23.65,
-          "width": 0.145,
-          "layer": "inner2"
-        }
+      "net": "VBAT",
+      "layer": "inner2",
+      "points": [
+        [
+          -26.7992,
+          14.2248
+        ],
+        [
+          -26.7992,
+          16.0
+        ]
       ]
     },
     {
-      "net": "CH_STAT1",
-      "connection": ".U_CHG > .pin9",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -55.49,
-          "y": 20,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "via",
-          "x": -55.49,
-          "y": 20,
-          "from_layer": "bottom",
-          "to_layer": "inner2",
-          "via_diameter": 0.35,
-          "via_hole_diameter": 0.15
-        },
-        {
-          "route_type": "wire",
-          "x": -55.49,
-          "y": 20,
-          "width": 0.145,
-          "layer": "inner2"
-        }
+      "net": "VBAT",
+      "layer": "inner2",
+      "points": [
+        [
+          -26.0,
+          14.0
+        ],
+        [
+          -26.7992,
+          14.0
+        ]
       ]
     },
     {
-      "net": "CH_STAT1",
-      "connection": ".U_CHG > .pin9",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -52.600077,
-          "y": 23.65,
-          "width": 0.145,
-          "layer": "inner2"
-        },
-        {
-          "route_type": "wire",
-          "x": -53.39,
-          "y": 23.25,
-          "width": 0.145,
-          "layer": "inner2"
-        },
-        {
-          "route_type": "wire",
-          "x": -55.19,
-          "y": 21.1,
-          "width": 0.145,
-          "layer": "inner2"
-        },
-        {
-          "route_type": "wire",
-          "x": -55.49,
-          "y": 20,
-          "width": 0.145,
-          "layer": "inner2"
-        }
-      ]
-    },
-    {
-      "net": "RESET",
-      "connection": ".SW_RESET > .pin1",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -57.9,
-          "y": 9.475,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "wire",
-          "x": -57.9,
-          "y": 8.075,
-          "width": 0.145,
-          "layer": "bottom"
-        }
-      ]
-    },
-    {
-      "net": "RESET",
-      "connection": ".SW_RESET > .pin2",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -62.1,
-          "y": 9.475,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "wire",
-          "x": -62.1,
-          "y": 8.075,
-          "width": 0.145,
-          "layer": "bottom"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".SW_RESET > .pin3",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -57.9,
-          "y": 7.325,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "wire",
-          "x": -57.9,
-          "y": 5.925,
-          "width": 0.145,
-          "layer": "bottom"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".SW_RESET > .pin4",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -62.1,
-          "y": 7.325,
-          "width": 0.145,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "via",
-          "x": -62.1,
-          "y": 7.325,
-          "from_layer": "bottom",
-          "to_layer": "inner2",
-          "via_diameter": 0.35,
-          "via_hole_diameter": 0.15
-        },
-        {
-          "route_type": "wire",
-          "x": -62.1,
-          "y": 7.325,
-          "width": 0.145,
-          "layer": "inner2"
-        }
-      ]
-    },
-    {
-      "net": "SYS",
-      "connection": ".C_CH_SYS > .pin1",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -61.77507865,
-          "y": 6.249931999999999,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -60.77507865,
-          "y": 6.249931999999999,
-          "width": 0.145,
-          "layer": "top"
-        }
-      ]
-    },
-    {
-      "net": "REG_EN",
-      "connection": ".R_REG_EN > .pin1",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -61.77507865,
-          "y": 3.2499379999999998,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -60.77507865,
-          "y": 3.2499379999999998,
-          "width": 0.145,
-          "layer": "top"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -61.77507865,
-          "y": 1.7500679999999997,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -60.77507865,
-          "y": 1.7500679999999997,
-          "width": 0.145,
-          "layer": "top"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -62.57492465,
-          "y": 0.3500200000000002,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -61.57492465,
-          "y": 0.3500200000000002,
-          "width": 0.145,
-          "layer": "top"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -64.57492065,
-          "y": 0.35002000000000066,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -63.57492065,
-          "y": 0.35002000000000066,
-          "width": 0.145,
-          "layer": "top"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -64.57492065,
-          "y": 0.35002000000000066,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -64.57492065,
-          "y": 7.64998,
-          "width": 0.145,
-          "layer": "top"
-        }
-      ]
-    },
-    {
-      "net": "GND",
-      "connection": ".U1 > .pin13",
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -64.57492065,
-          "y": 7.64998,
-          "width": 0.145,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -62.57492465,
-          "y": 7.649979999999999,
-          "width": 0.145,
-          "layer": "top"
-        }
+      "net": "VBAT",
+      "layer": "inner2",
+      "points": [
+        [
+          -26.7992,
+          14.2248
+        ],
+        [
+          -26.7992,
+          14.0
+        ]
       ]
     }
   ]

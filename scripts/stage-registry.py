@@ -25,10 +25,20 @@ config=json.loads((out/'tscircuit.config.json').read_text());config['mainEntrypo
 (out/'README.md').write_text('''# Wireless Split Keyboard
 
 Open the 3D view and choose `left.circuit.tsx` or `right.circuit.tsx`.
-Both entries build the routed PCB together with its native JSCAD enclosure:
+Both entries build the routed PCB with top Choc switches, keycap models,
+a raw Sharp panel envelope, encoder knob, cell and connector models.
+They also include a native JSCAD enclosure:
 a Sofle-shaped base, key plate, raised raw-display carrier, battery bay and
 five mounting spacers. The power switch sits at the edge with a dedicated
 access opening. The open-case explosion stage lifts the key plate.
+
+USB-C and the power switch are bottom-mounted with lower case windows.
+All silkscreen is on the bottom. Cloud builds create native 4096-pixel board
+textures, antialiased 1600 x 1200 previews and six schematic sheets per half.
+
+The bottom-side socket mirror and origin are corrected. All 58 actual
+exported socket meshes are checked against their copper lands and locating
+drills, and the matrix is rerouted for the corrected footprint.
 
 This package is published as source. tscircuit's server installs the pinned
 dependencies, compiles both assemblies, and generates PCB, schematic and 3D

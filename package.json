@@ -1,12 +1,12 @@
 {
   "name": "wireless-split-keyboard",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "Wireless Split Keyboard: routed bare-nRF52840 PCBs and a printable Sofle-shaped enclosure",
   "scripts": {
     "geometry": "python3 scripts/extract_geometry.py",
-    "build": "bun node_modules/tscircuit/cli.mjs build --disable-parts-engine --pcb-png --svgs --3d-png --glbs --all-images",
+    "build": "bun src/build-project.ts",
     "build:pcb": "bun scripts/build.ts",
     "test": "bun test",
     "typecheck": "tsc --noEmit",
@@ -16,7 +16,12 @@
     "inventory": "python3 scripts/export-inventory.py"
   },
   "dependencies": {
-    "tscircuit": "0.0.3301"
+    "tscircuit": "0.0.3301",
+    "circuit-json-to-gltf": "0.0.169",
+    "circuit-to-svg": "0.0.463",
+    "poppygl": "0.0.38",
+    "@resvg/resvg-js": "2.6.2",
+    "jscad-planner": "0.0.21"
   },
   "devDependencies": {
     "@tscircuit/cli": "0.1.2491",

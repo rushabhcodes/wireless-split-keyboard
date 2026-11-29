@@ -14,7 +14,7 @@ export function Programming({half}:{half:Half}) {
  {ref:'R_BAT_EN',kind:'R',value:'100k',from:'batterySenseEnable',to:'GND',dx:9,dy:-3},
  ]
  return <>
- <schematicsection name="debug" displayName="SWD / reset / battery ADC" sectionTitleFontSize={.18}/>
+ <schematicsection name="debug" displayName="SWD / reset / battery ADC" sectionTitleFontSize={.4}/>
  <chip name="J_SWD" pinLabels={Object.fromEntries(nets.map((n,i)=>[`pin${i+1}`,`${n}_${i}`]))}
   footprint={<footprint insertionDirection="from_above">{nets.map((_,i)=><React.Fragment key={i}><smtpad shape="circle" radius={0.45} pcbX={(i%3)*1.5} pcbY={Math.floor(i/3)*1.5} portHints={[`pin${i+1}`]}/></React.Fragment>)}</footprint>}
   {...pcbProps(offsetPlacement(half,'J_SWD','SW_RESET',7,1.8))} schX={84} schY={-32} schSectionName="debug"

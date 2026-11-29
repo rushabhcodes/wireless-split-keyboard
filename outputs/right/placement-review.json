@@ -1,5 +1,5 @@
 {
-  "circuitJsonSha256": "d2c678e883df6f3a25a031aa3b313d88df70f593e5a9ffe1846c4c3c5ae912e2",
+  "circuitJsonSha256": "b2b035b8208c951aaefc02f42f7e869fff3a46ef5f2ff568253a6f8fd6bf91dc",
   "method": "Exact Shapely polygons from native pcb_courtyard_rect/outline; rotate rectangles by ccw_rotation",
   "reviewedPairs": [
     {
@@ -8,7 +8,7 @@
         "D26"
       ],
       "courtyardIntersectionMm2": 0.0,
-      "courtyardGapMm": 5.800226990265824,
+      "courtyardGapMm": 4.773131682058645,
       "result": "No overlap of actual rotated courtyards; adviser uses axis-aligned bounds"
     },
     {
@@ -17,7 +17,7 @@
         "C_REG_OUT1"
       ],
       "courtyardIntersectionMm2": 0.0,
-      "courtyardGapMm": 0.08067339502043433,
+      "courtyardGapMm": 5.093209567695371,
       "result": "No overlap of actual rotated courtyards; adviser uses axis-aligned bounds"
     }
   ],

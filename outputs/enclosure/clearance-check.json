@@ -24,12 +24,27 @@
       "batteryTopZ": -4.25,
       "panelFit": "Provisional 14 x 32 x 1 mm allocation; verify exact raw panel/FPC",
       "panelBottomZ": 4.6,
-      "usbBodyTopAllocationZ": 4.1,
-      "panelToUsbVerticalClearanceMm": 0.5,
+      "usbBodyBottomAllocationZ": -4.1,
+      "portWindowZ": [
+        -6,
+        2.6
+      ],
+      "usbPlugEnvelopeMm": [
+        11,
+        7
+      ],
+      "usbAccessObstructionMm2": 0.0,
+      "resetAccessObstructionMm2": 0.0,
+      "resetAccessDiameterMm": 3,
+      "resetAccessCenter": [
+        57,
+        -0.5
+      ],
+      "panelToUsbVerticalClearanceMm": 5.4,
       "parts": {
         "CASE_BASE": {
           "watertight": true,
-          "volumeMm3": 37809.576,
+          "volumeMm3": 36643.656,
           "bounds": [
             [
               -73.83509063720703,
@@ -39,18 +54,18 @@
             [
               73.83509063720703,
               58.025001525878906,
-              3.700000047683716
+              2.5999999046325684
             ]
           ]
         },
         "CASE_PLATE": {
           "watertight": true,
-          "volumeMm3": 9718.166,
+          "volumeMm3": 10041.732,
           "bounds": [
             [
               -73.83509063720703,
               -58.02227783203125,
-              3.700000047683716
+              2.5999999046325684
             ],
             [
               73.83509063720703,
@@ -61,7 +76,7 @@
         },
         "SPACER_TH3": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               20.45797,
@@ -71,13 +86,13 @@
             [
               26.05797,
               36.10136,
-              3.7
+              2.6
             ]
           ]
         },
         "SPACER_TH4": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               -55.014909,
@@ -87,13 +102,13 @@
             [
               -49.41491,
               32.175,
-              3.7
+              2.6
             ]
           ]
         },
         "SPACER_TH5": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               20.60997,
@@ -103,13 +118,13 @@
             [
               26.209971,
               -2.17764,
-              3.7
+              2.6
             ]
           ]
         },
         "SPACER_TH6": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               -55.014909,
@@ -119,13 +134,13 @@
             [
               -49.41491,
               -6.325,
-              3.7
+              2.6
             ]
           ]
         },
         "SPACER_TH7": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               47.985091,
@@ -135,7 +150,7 @@
             [
               53.58509,
               -25.325,
-              3.7
+              2.6
             ]
           ]
         }
@@ -164,12 +179,27 @@
       "batteryTopZ": -4.25,
       "panelFit": "Provisional 14 x 32 x 1 mm allocation; verify exact raw panel/FPC",
       "panelBottomZ": 4.6,
-      "usbBodyTopAllocationZ": 4.1,
-      "panelToUsbVerticalClearanceMm": 0.5,
+      "usbBodyBottomAllocationZ": -4.1,
+      "portWindowZ": [
+        -6,
+        2.6
+      ],
+      "usbPlugEnvelopeMm": [
+        11,
+        7
+      ],
+      "usbAccessObstructionMm2": 0.0,
+      "resetAccessObstructionMm2": 0.0,
+      "resetAccessDiameterMm": 3,
+      "resetAccessCenter": [
+        -57,
+        -0.5
+      ],
+      "panelToUsbVerticalClearanceMm": 5.4,
       "parts": {
         "CASE_BASE": {
           "watertight": true,
-          "volumeMm3": 37809.576,
+          "volumeMm3": 36643.655,
           "bounds": [
             [
               -73.83509063720703,
@@ -179,18 +209,18 @@
             [
               73.83509063720703,
               58.025001525878906,
-              3.700000047683716
+              2.5999999046325684
             ]
           ]
         },
         "CASE_PLATE": {
           "watertight": true,
-          "volumeMm3": 9718.166,
+          "volumeMm3": 10041.732,
           "bounds": [
             [
               -73.83509063720703,
               -58.02227783203125,
-              3.700000047683716
+              2.5999999046325684
             ],
             [
               73.83509063720703,
@@ -201,7 +231,7 @@
         },
         "SPACER_TH3": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               -26.05797,
@@ -211,13 +241,13 @@
             [
               -20.45797,
               36.10136,
-              3.7
+              2.6
             ]
           ]
         },
         "SPACER_TH4": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               49.41491,
@@ -227,13 +257,13 @@
             [
               55.014909,
               32.175,
-              3.7
+              2.6
             ]
           ]
         },
         "SPACER_TH5": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               -26.209971,
@@ -243,13 +273,13 @@
             [
               -20.60997,
               -2.17764,
-              3.7
+              2.6
             ]
           ]
         },
         "SPACER_TH6": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               49.41491,
@@ -259,13 +289,13 @@
             [
               55.014909,
               -6.325,
-              3.7
+              2.6
             ]
           ]
         },
         "SPACER_TH7": {
           "watertight": true,
-          "volumeMm3": 48.091,
+          "volumeMm3": 29.849,
           "bounds": [
             [
               -53.58509,
@@ -275,7 +305,7 @@
             [
               -47.985091,
               -25.325,
-              3.7
+              2.6
             ]
           ]
         }

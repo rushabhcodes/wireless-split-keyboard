@@ -51,7 +51,7 @@ export const EC11E15244B2 = (props: ChipProps<typeof pinLabels>) => {
         <platedhole portHints={['pin12']} pcbX={2.5} pcbY={5} outerDiameter={1.8} holeDiameter={1.1} shape="circle"/>
         <platedhole portHints={['pin6']} pcbX={5.5} pcbY={0} holeWidth={1.5} holeHeight={2.8} outerWidth={2.1} outerHeight={3.4} shape="pill"/>
         <platedhole portHints={['pin7']} pcbX={-5.5} pcbY={0} holeWidth={1.5} holeHeight={2.8} outerWidth={2.1} outerHeight={3.4} shape="pill"/>
-        <silkscreenrect width={11.7} height={12} strokeWidth={.15}/>
+        <silkscreentext text="{NAME}" pcbX={0} pcbY={-6.6} fontSize={.8} layer="bottom"/>
       </footprint>}
       cadModel={{
         objUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C470754.obj?uuid=98040a81456e4e72ba6314de5f862cda",

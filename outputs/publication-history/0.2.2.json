@@ -1,0 +1,26 @@
+{
+  "version": "0.2.2",
+  "releaseId": "c04b1d75-5fda-4ab7-aba1-db228bf34587",
+  "buildId": "9bd6aae0-5cd7-4f71-8992-5219e70659df",
+  "buildSource": "cloud",
+  "completedAt": "2026-11-29T14:54:27.090Z",
+  "githubCommit": "1944f5e658bae2520780f7d5a3b92bb52db25b90",
+  "boards": {
+    "left": {
+      "pcbAndEnclosureMatch": true,
+      "nativeErrors": 0,
+      "traceRecords": 937,
+      "vias": 245,
+      "sourceSha256": "fdf1fa54c7788784224f0d2760de79eb9f7cba29aec1a04e82eb4413518523eb",
+      "allPreviewAssetsPresent": true
+    },
+    "right": {
+      "pcbAndEnclosureMatch": true,
+      "nativeErrors": 0,
+      "traceRecords": 927,
+      "vias": 235,
+      "sourceSha256": "18b624d52cd309bf4dc30b5d58f82d6b3ed50af534abd83283002e0d9d0a2765",
+      "allPreviewAssetsPresent": true
+    }
+  }
+}

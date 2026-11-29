@@ -1,8 +1,1561 @@
 {
   "half": "left",
   "scope": "seed",
+  "circuitJsonSha256": "926a108bd4af6a2ceb41fbf4d584aa70d90aa9355fe4eec305b01a00f06c83dd",
   "shorts": [],
   "clearanceBelow0Point1Mm": [],
   "outsideBoard": [],
-  "objects": 446
+  "keepoutViolations": [],
+  "holeClearanceViolations": [],
+  "opens": [
+    {
+      "net": "COL0",
+      "components": [
+        [
+          {
+            "ref": "SW1",
+            "selector": ".SW1 > .pin1",
+            "x": 36.510034499999996,
+            "y": 34.974926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW7",
+            "selector": ".SW7 > .pin1",
+            "x": 36.510034499999996,
+            "y": 15.874925999999999,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW13",
+            "selector": ".SW13 > .pin1",
+            "x": 36.510034499999996,
+            "y": -3.1250739999999997,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW19",
+            "selector": ".SW19 > .pin1",
+            "x": 36.510034499999996,
+            "y": -22.175074,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "ENC1",
+            "selector": ".ENC1 > .pin11",
+            "x": 57.1828905,
+            "y": -21.275,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin55",
+            "x": 54.499871999999996,
+            "y": 30.249942,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "ROW0",
+      "components": [
+        [
+          {
+            "ref": "D1",
+            "selector": ".D1 > .pin1",
+            "x": 34.9700375,
+            "y": 48.375,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D2",
+            "selector": ".D2 > .pin1",
+            "x": 15.920037500000001,
+            "y": 50.875,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D3",
+            "selector": ".D3 > .pin1",
+            "x": -3.1299624999999995,
+            "y": 53.375,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D4",
+            "selector": ".D4 > .pin1",
+            "x": -22.179962500000002,
+            "y": 50.875,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D5",
+            "selector": ".D5 > .pin1",
+            "x": -41.2299625,
+            "y": 45.975,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D6",
+            "selector": ".D6 > .pin1",
+            "x": -60.2799625,
+            "y": 45.975,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin42",
+            "x": 56.750058,
+            "y": 32.000002,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "COL1",
+      "components": [
+        [
+          {
+            "ref": "SW2",
+            "selector": ".SW2 > .pin1",
+            "x": 17.4600345,
+            "y": 37.474926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW8",
+            "selector": ".SW8 > .pin1",
+            "x": 17.4600345,
+            "y": 18.424926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW14",
+            "selector": ".SW14 > .pin1",
+            "x": 17.4600345,
+            "y": -0.6250739999999995,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW20",
+            "selector": ".SW20 > .pin1",
+            "x": 17.4600345,
+            "y": -19.675074,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW26",
+            "selector": ".SW26 > .pin1",
+            "x": 63.82217646820807,
+            "y": -42.63885230002858,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin66",
+            "x": 54.249936,
+            "y": 29.75007,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "COL2",
+      "components": [
+        [
+          {
+            "ref": "SW3",
+            "selector": ".SW3 > .pin1",
+            "x": -1.5899655000000017,
+            "y": 39.974926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW9",
+            "selector": ".SW9 > .pin1",
+            "x": -1.5899655000000017,
+            "y": 20.924926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW15",
+            "selector": ".SW15 > .pin1",
+            "x": -1.5899655000000017,
+            "y": 1.8749260000000005,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW21",
+            "selector": ".SW21 > .pin1",
+            "x": -1.5899655000000017,
+            "y": -17.175074,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW27",
+            "selector": ".SW27 > .pin1",
+            "x": 37.82139197053622,
+            "y": -44.07165173246088,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin57",
+            "x": 53.499874,
+            "y": 30.249942,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "COL3",
+      "components": [
+        [
+          {
+            "ref": "SW4",
+            "selector": ".SW4 > .pin1",
+            "x": -20.639965500000002,
+            "y": 37.474926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW10",
+            "selector": ".SW10 > .pin1",
+            "x": -20.639965500000002,
+            "y": 18.424926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW16",
+            "selector": ".SW16 > .pin1",
+            "x": -20.639965500000002,
+            "y": -0.6250739999999995,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW22",
+            "selector": ".SW22 > .pin1",
+            "x": -20.639965500000002,
+            "y": -19.675074,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW28",
+            "selector": ".SW28 > .pin1",
+            "x": 17.4600345,
+            "y": -38.725074,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin68",
+            "x": 53.249938,
+            "y": 29.75007,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "COL4",
+      "components": [
+        [
+          {
+            "ref": "SW5",
+            "selector": ".SW5 > .pin1",
+            "x": -39.6899655,
+            "y": 32.574926000000005,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW11",
+            "selector": ".SW11 > .pin1",
+            "x": -39.6899655,
+            "y": 13.524926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW17",
+            "selector": ".SW17 > .pin1",
+            "x": -39.6899655,
+            "y": -5.525074,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW23",
+            "selector": ".SW23 > .pin1",
+            "x": -39.6899655,
+            "y": -24.575074,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW29",
+            "selector": ".SW29 > .pin1",
+            "x": -1.5899655000000017,
+            "y": -36.225074,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin58",
+            "x": 53.000002,
+            "y": 30.249942,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "COL5",
+      "components": [
+        [
+          {
+            "ref": "SW6",
+            "selector": ".SW6 > .pin1",
+            "x": -58.739965500000004,
+            "y": 32.574926000000005,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW12",
+            "selector": ".SW12 > .pin1",
+            "x": -58.739965500000004,
+            "y": 13.524926,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW18",
+            "selector": ".SW18 > .pin1",
+            "x": -58.739965500000004,
+            "y": -5.525074,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW24",
+            "selector": ".SW24 > .pin1",
+            "x": -58.739965500000004,
+            "y": -24.575074,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW30",
+            "selector": ".SW30 > .pin1",
+            "x": -20.639965500000002,
+            "y": -38.725074,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin69",
+            "x": 52.750066,
+            "y": 29.75007,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "ROW1",
+      "components": [
+        [
+          {
+            "ref": "D7",
+            "selector": ".D7 > .pin1",
+            "x": 34.9700375,
+            "y": 29.275,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D8",
+            "selector": ".D8 > .pin1",
+            "x": 15.920037500000001,
+            "y": 31.825,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D9",
+            "selector": ".D9 > .pin1",
+            "x": -3.1299624999999995,
+            "y": 34.325,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D10",
+            "selector": ".D10 > .pin1",
+            "x": -22.179962500000002,
+            "y": 31.825,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D11",
+            "selector": ".D11 > .pin1",
+            "x": -41.2299625,
+            "y": 26.925,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D12",
+            "selector": ".D12 > .pin1",
+            "x": -60.2799625,
+            "y": 26.925,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin44",
+            "x": 57.24993,
+            "y": 31.750066,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "ROW2",
+      "components": [
+        [
+          {
+            "ref": "D13",
+            "selector": ".D13 > .pin1",
+            "x": 34.9700375,
+            "y": 10.275,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "D14",
+            "selector": ".D14 > .pin1",
+            "x": 15.920037500000001,
+            "y": 12.775,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D15",
+            "selector": ".D15 > .pin1",
+            "x": -3.1299624999999995,
+            "y": 15.275,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D16",
+            "selector": ".D16 > .pin1",
+            "x": -22.179962500000002,
+            "y": 12.775,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D17",
+            "selector": ".D17 > .pin1",
+            "x": -41.2299625,
+            "y": 7.875,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D18",
+            "selector": ".D18 > .pin1",
+            "x": -60.2799625,
+            "y": 7.875,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin64",
+            "x": 55.249934,
+            "y": 29.75007,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "ROW3",
+      "components": [
+        [
+          {
+            "ref": "D19",
+            "selector": ".D19 > .pin1",
+            "x": 34.9700375,
+            "y": -8.774999999999999,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D20",
+            "selector": ".D20 > .pin1",
+            "x": 15.920037500000001,
+            "y": -6.275,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D21",
+            "selector": ".D21 > .pin1",
+            "x": -3.1299624999999995,
+            "y": -3.7750000000000004,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D22",
+            "selector": ".D22 > .pin1",
+            "x": -22.179962500000002,
+            "y": -6.275,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D23",
+            "selector": ".D23 > .pin1",
+            "x": -41.2299625,
+            "y": -11.175,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D24",
+            "selector": ".D24 > .pin1",
+            "x": -60.2799625,
+            "y": -11.175,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin54",
+            "x": 54.999998,
+            "y": 30.249942,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "ROW4",
+      "components": [
+        [
+          {
+            "ref": "D26",
+            "selector": ".D26 > .pin1",
+            "x": 52.31484697161671,
+            "y": -38.77499999999999,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D27",
+            "selector": ".D27 > .pin1",
+            "x": 39.8611803382689,
+            "y": -30.280556302831986,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D28",
+            "selector": ".D28 > .pin1",
+            "x": 15.920037500000001,
+            "y": -25.325000000000003,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D29",
+            "selector": ".D29 > .pin1",
+            "x": -3.1299624999999995,
+            "y": -22.825,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D30",
+            "selector": ".D30 > .pin1",
+            "x": -22.179962500000002,
+            "y": -25.325000000000003,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "D_ENC",
+            "selector": ".D_ENC > .pin1",
+            "x": 48.4178375,
+            "y": -24.275,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin65",
+            "x": 54.750062,
+            "y": 29.75007,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "components": [
+        [
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin13",
+            "x": 55.49987,
+            "y": 35.750058,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin26",
+            "x": 51.249942,
+            "y": 34.49987,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "U1",
+            "selector": ".U1 > .pin73",
+            "x": 54,
+            "y": 33,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N9",
+            "selector": ".C_N9 > .pin2",
+            "x": 47.590037200000005,
+            "y": 31.000004,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N5",
+            "selector": ".C_N5 > .pin2",
+            "x": 60.2451234,
+            "y": 35.7,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N6",
+            "selector": ".C_N6 > .pin2",
+            "x": 59.5,
+            "y": 27.3499972,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N7",
+            "selector": ".C_N7 > .pin2",
+            "x": 53.7499878,
+            "y": 27.4548752,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N8",
+            "selector": ".C_N8 > .pin2",
+            "x": 50.974987,
+            "y": 27.4548752,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N12",
+            "selector": ".C_N12 > .pin2",
+            "x": 52.879884,
+            "y": 37.4,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N14",
+            "selector": ".C_N14 > .pin2",
+            "x": 61.2,
+            "y": 37.2,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N15",
+            "selector": ".C_N15 > .pin2",
+            "x": 57.050008000000005,
+            "y": 39.2,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N16",
+            "selector": ".C_N16 > .pin2",
+            "x": 55.8522,
+            "y": 37.826,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N20",
+            "selector": ".C_N20 > .pin2",
+            "x": 57.8000178,
+            "y": 26.625005,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_N21",
+            "selector": ".C_N21 > .pin2",
+            "x": 56.15,
+            "y": 26.625005,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_X1",
+            "selector": ".C_X1 > .pin2",
+            "x": 47.65,
+            "y": 38.5854158,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_X2",
+            "selector": ".C_X2 > .pin2",
+            "x": 51.85,
+            "y": 39.605415799999996,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_XL1",
+            "selector": ".C_XL1 > .pin2",
+            "x": 63.3,
+            "y": 34.5600106,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_XL2",
+            "selector": ".C_XL2 > .pin2",
+            "x": 60.8873812,
+            "y": 32.25,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_DEC3",
+            "selector": ".C_DEC3 > .pin2",
+            "x": 47.990011,
+            "y": 36.9250112,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "Y_HF",
+            "selector": ".Y_HF > .pin2",
+            "x": 50.4388184,
+            "y": 39.645198799999996,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "Y_HF",
+            "selector": ".Y_HF > .pin4",
+            "x": 49.038770400000004,
+            "y": 38.545378799999995,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_RF1",
+            "selector": ".C_RF1 > .pin2",
+            "x": 49.4484216,
+            "y": 34.785384799999996,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_RF2",
+            "selector": ".C_RF2 > .pin2",
+            "x": 46.5934362,
+            "y": 34.830799999999996,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_ANT_TUNE",
+            "selector": ".C_ANT_TUNE > .pin2",
+            "x": 44.49,
+            "y": 39,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "U_CHG",
+            "selector": ".U_CHG > .pin4",
+            "x": 52.600077,
+            "y": 20.950218,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "U_CHG",
+            "selector": ".U_CHG > .pin5",
+            "x": 52.200027,
+            "y": 20.950218,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "U_CHG",
+            "selector": ".U_CHG > .pin11",
+            "x": 53.000127,
+            "y": 22,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_CH_IN",
+            "selector": ".C_CH_IN > .pin2",
+            "x": 55.099999999999994,
+            "y": 22,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_CH_BAT",
+            "selector": ".C_CH_BAT > .pin2",
+            "x": 52.3,
+            "y": 19.2,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_CH_SYS",
+            "selector": ".C_CH_SYS > .pin2",
+            "x": 49.175,
+            "y": 25,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_ISET",
+            "selector": ".R_ISET > .pin2",
+            "x": 49.49,
+            "y": 22,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_ILIM",
+            "selector": ".R_ILIM > .pin2",
+            "x": 49.49,
+            "y": 19.5,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "U_REG",
+            "selector": ".U_REG > .pin8",
+            "x": 59.44995665,
+            "y": -28,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "U_REG",
+            "selector": ".U_REG > .pin3",
+            "x": 60.90004265,
+            "y": -28,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "U_REG",
+            "selector": ".U_REG > .pin2",
+            "x": 60.90004265,
+            "y": -27.500128,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_REG_IN",
+            "selector": ".C_REG_IN > .pin2",
+            "x": 59.175,
+            "y": -25,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_REG_OUT1",
+            "selector": ".C_REG_OUT1 > .pin2",
+            "x": 59.0875,
+            "y": -31,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_REG_OUT2",
+            "selector": ".C_REG_OUT2 > .pin2",
+            "x": 63.0875,
+            "y": -33.5,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_FB_BOTTOM",
+            "selector": ".R_FB_BOTTOM > .pin2",
+            "x": 62.49,
+            "y": -29,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_REG_EN",
+            "selector": ".R_REG_EN > .pin2",
+            "x": 62.49,
+            "y": -31,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW_PWR",
+            "selector": ".SW_PWR > .pin3",
+            "x": 61.77507865,
+            "y": 6.249931999999999,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "SW_PWR",
+            "selector": ".SW_PWR > .pin4",
+            "x": 62.57492465,
+            "y": 7.649979999999999,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "SW_PWR",
+            "selector": null,
+            "x": 64.57492065,
+            "y": 7.649979999999999,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "SW_PWR",
+            "selector": null,
+            "x": 64.57492065,
+            "y": 0.3500200000000002,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "SW_PWR",
+            "selector": null,
+            "x": 62.57492465,
+            "y": 0.3500200000000002,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "J_LCD",
+            "selector": ".J_LCD > .pin9",
+            "x": 54.7499457,
+            "y": 14.2501245,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "J_LCD",
+            "selector": ".J_LCD > .pin10",
+            "x": 55.2500717,
+            "y": 14.2501245,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_LCD1",
+            "selector": ".C_LCD1 > .pin2",
+            "x": 57.8,
+            "y": 13,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_LCD2",
+            "selector": ".C_LCD2 > .pin2",
+            "x": 58.079884,
+            "y": 11,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_LCD_SCS",
+            "selector": ".R_LCD_SCS > .pin2",
+            "x": 46.99,
+            "y": 13,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_LCD_DISP",
+            "selector": ".R_LCD_DISP > .pin2",
+            "x": 43.99,
+            "y": 13,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_LCD_EN",
+            "selector": ".R_LCD_EN > .pin2",
+            "x": 43.99,
+            "y": 10,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "Q_LCD_N",
+            "selector": ".Q_LCD_N > .pin2",
+            "x": 63.6375,
+            "y": 11.05,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "J_USB",
+            "selector": ".J_USB > .pin5",
+            "x": 59.590396600000005,
+            "y": 23.350006,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "J_USB",
+            "selector": ".J_USB > .pin6",
+            "x": 59.590396600000005,
+            "y": 23.050032,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "J_USB",
+            "selector": ".J_USB > .pin19",
+            "x": 59.590396600000005,
+            "y": 16.949968,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "J_USB",
+            "selector": ".J_USB > .pin20",
+            "x": 59.590396600000005,
+            "y": 16.649994,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "U_ESD",
+            "selector": ".U_ESD > .pin3",
+            "x": 56.7,
+            "y": 19.500001,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "R_CC1",
+            "selector": ".R_CC1 > .pin2",
+            "x": 54.7,
+            "y": 23.51,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "R_CC2",
+            "selector": ".R_CC2 > .pin2",
+            "x": 54.7,
+            "y": 19.49,
+            "layers": [
+              "top"
+            ]
+          },
+          {
+            "ref": "J_SWD",
+            "selector": ".J_SWD > .pin4",
+            "x": 53,
+            "y": 10.3,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "J_SWD",
+            "selector": ".J_SWD > .pin6",
+            "x": 50,
+            "y": 10.3,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW_RESET",
+            "selector": ".SW_RESET > .pin3",
+            "x": 62.1,
+            "y": 7.425,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "SW_RESET",
+            "selector": ".SW_RESET > .pin4",
+            "x": 57.9,
+            "y": 7.425,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_BAT_BOTTOM",
+            "selector": ".R_BAT_BOTTOM > .pin2",
+            "x": 53.49,
+            "y": 4,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_BAT_SENSE",
+            "selector": ".C_BAT_SENSE > .pin2",
+            "x": 53.49,
+            "y": 2,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_BAT_EN",
+            "selector": ".R_BAT_EN > .pin2",
+            "x": 50.49,
+            "y": 4,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "Q_BAT_N",
+            "selector": ".Q_BAT_N > .pin2",
+            "x": 47.6375,
+            "y": 2.05,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "TP_GND",
+            "selector": ".TP_GND > .pin1",
+            "x": 52,
+            "y": -6,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "ENC1",
+            "selector": ".ENC1 > .pin9",
+            "x": 54.6828905,
+            "y": -8.774999999999999,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          },
+          {
+            "ref": "ENC1",
+            "selector": ".ENC1 > .pin6",
+            "x": 49.1828905,
+            "y": -16.275,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          },
+          {
+            "ref": "ENC1",
+            "selector": ".ENC1 > .pin7",
+            "x": 60.1828905,
+            "y": -16.275,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          },
+          {
+            "ref": "J_NTC",
+            "selector": ".J_NTC > .pin2",
+            "x": 43.73,
+            "y": 24,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          },
+          {
+            "ref": "J_USB",
+            "selector": ".J_USB > .pin1",
+            "x": 60.1555466,
+            "y": 15.679967999999999,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          },
+          {
+            "ref": "J_USB",
+            "selector": ".J_USB > .pin2",
+            "x": 60.1555466,
+            "y": 24.320032,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          },
+          {
+            "ref": "J_USB",
+            "selector": ".J_USB > .pin3",
+            "x": 64.3356246,
+            "y": 24.320032,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          },
+          {
+            "ref": "J_USB",
+            "selector": ".J_USB > .pin4",
+            "x": 64.3356246,
+            "y": 15.679967999999999,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "J_BAT",
+            "selector": ".J_BAT > .pin2",
+            "x": 23,
+            "y": 12,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "net": "VBAT",
+      "components": [
+        [
+          {
+            "ref": "U_CHG",
+            "selector": ".U_CHG > .pin2",
+            "x": 53.399923,
+            "y": 20.950218,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C_CH_BAT",
+            "selector": ".C_CH_BAT > .pin1",
+            "x": 53.7,
+            "y": 19.2,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R_BAT_GATE",
+            "selector": ".R_BAT_GATE > .pin1",
+            "x": 51.51,
+            "y": 6,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "Q_BAT_P",
+            "selector": ".Q_BAT_P > .pin2",
+            "x": 52.1375,
+            "y": -0.95,
+            "layers": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "TP_VBAT",
+            "selector": ".TP_VBAT > .pin1",
+            "x": 58,
+            "y": -6,
+            "layers": [
+              "bottom"
+            ]
+          }
+        ],
+        [
+          {
+            "ref": "J_BAT",
+            "selector": ".J_BAT > .pin1",
+            "x": 25,
+            "y": 12,
+            "layers": [
+              "top",
+              "bottom",
+              "inner1",
+              "inner2"
+            ]
+          }
+        ]
+      ]
+    }
+  ],
+  "rfReferenceGapAreaMm2": null,
+  "objects": 1356
 }

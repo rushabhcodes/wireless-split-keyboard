@@ -24,6 +24,12 @@
       "commit": "7e01724621f12f1c1099f78c978bcb6aca19b795",
       "license": "MIT",
       "copiedFiles": false
+    },
+    {
+      "repository": "imrishabh18/corne-keyboard",
+      "commit": "3d497352c1b16e3c2110e8dbfccf01f98890e9f3",
+      "use": "Requested comparison of separate bottom hot-swap socket and top switch mechanical model; no board, routing or enclosure reused",
+      "copiedFiles": false
     }
   ],
   "firmware": {
@@ -60,5 +66,19 @@
     "placementRevision": 15907,
     "use": "Individual support-part anchors only, subsequently adjusted for imported courtyard clearances; no board import",
     "zipSha256": "e1dab5548c08e59537d615bc2dfd64a11a20d55f97cb839699b70c6d54faa370"
+  },
+  "rawPanelEnvelope": {
+    "source": "https://global.sharp/products/device/lineup/selection/lcd/mobile/index.html",
+    "model": "LS011B7DH03",
+    "bodyMm": [
+      32,
+      14,
+      0.745
+    ],
+    "activeAreaMm": [
+      25.28,
+      10.744
+    ],
+    "use": "Raw glass/active-area envelope rotated into portrait carrier; exact folded FPC and retention remain provisional"
   }
 }

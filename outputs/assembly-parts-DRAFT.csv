@@ -4,12 +4,12 @@ Right PCB,1,Custom tscircuit right board,Routed prototype; HDI fabrication revie
 Raw memory LCD panel,2,Sharp LS011B7DH03,Raw glass/FPC only; stock and cable/retention fit unconfirmed
 Protected LiPo cell,2,29 x 36 x 4.75 mm allocation,Final supplier/polarity/fit not selected
 Battery thermistor,2,10k ohm B25/85 3435K NTC,Must be physically attached to cell; exact part not selected
-Key switches,58,Kailh Choc V1 compatible,Exact force/variant not selected
+Key switches,58,Kailh CPG135001D02 C400230 reference model,Brown tactile CAD; final force/variant may be selected separately
 Keycaps,58,Choc V1 compatible,Profile/size/legends not selected
 Encoder knobs,2,6mm D-shaft compatible,Height and fit not validated
 Case base,2,outputs/enclosure/*-case_base.stl,Native JSCAD; unprinted prototype
 Key plate and display carrier,2,outputs/enclosure/*-case_plate.stl,Native JSCAD; panel fit unvalidated
-Upper PCB spacers,10,outputs/enclosure/*-spacer_th*.stl,2.9 mm tall; unprinted prototype
+Upper PCB spacers,10,outputs/enclosure/*-spacer_th*.stl,1.8 mm tall; unprinted prototype
 Fasteners,10,M3 x 14 mm screws,Trial-fit 2.6 mm printed base pilots
 Battery retention straps,2 sets,To suit printed slots,Material and fit to be selected
 PCB-mounted components,2 half-board sets,See each BOM-DRAFT.csv,Do not double-count encoders and sockets already in PCB BOM

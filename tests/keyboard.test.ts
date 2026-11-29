@@ -1,5 +1,6 @@
 import { expect,test } from 'bun:test'
 import { readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { geometryFor, mechanicalGeometry } from '../src/mechanicalGeometry'
 import { pinout } from '../src/pinout'
 import pins from '../src/generated/nrf-pins.json'
@@ -74,6 +75,9 @@ for(const half of ['left','right'] as const) {
  test(`${half}: native enclosure and edge-accessible power switch are in the assembly`,()=>{
   const sign=half==='left'?1:-1,sw=component('SW_PWR')
   expect(sw.footprint_origin.x).toBe(sign*63)
+  expect(sw.layer).toBe('bottom')
+  expect(component('J_USB').layer).toBe('bottom')
+  expect(json.filter(e=>e.type.includes('silkscreen')&&e.layer==='top')).toEqual([])
   const y=sw.footprint_origin.y
   const intersections=g.outline.flatMap((a,i)=>{
    const b=g.outline[(i+1)%g.outline.length]
@@ -81,6 +85,12 @@ for(const half of ['left','right'] as const) {
   })
   const edge=sign>0?Math.max(...intersections):Math.min(...intersections)
   expect(sign*(sw.footprint_origin.x+sign*3.385-edge)).toBeGreaterThan(.8)
+  for(const suffix of ['_KEY','_CAP']) {
+   expect(json.filter(e=>e.type==='source_component'&&/^SW\d+/.test(e.name)&&e.name.endsWith(suffix))).toHaveLength(29)
+  }
+  for(const name of ['LCD_GLASS','LCD_ACTIVE','LCD_FLEX','BATTERY_CELL','ENC1_KNOB']) {
+   expect(json.some(e=>e.type==='cad_component'&&e.source_component_id===source(name)?.source_component_id)).toBe(true)
+  }
   const printed=json.filter(e=>e.type==='source_component'&&e.ftype==='printedpart')
   expect(printed).toHaveLength(7)
   for(const name of ['CASE_BASE','CASE_PLATE','SPACER_TH3','SPACER_TH7']) {
@@ -128,11 +138,32 @@ for(const half of ['left','right'] as const) {
    const c=component(k.reference),a=(k.rotation+180)*Math.PI/180
    const holes=json.filter(e=>e.type==='pcb_hole'&&e.pcb_component_id===c.pcb_component_id&&Math.abs(e.hole_diameter-3)<.001)
    expect(holes).toHaveLength(2)
-   for(const [x,y] of [[0,5.9],[-5,3.7]]) {
+   for(const [x,y] of [[0,5.9],[5,3.7]]) {
     const px=k.x+x*Math.cos(a)-y*Math.sin(a),py=k.y+x*Math.sin(a)+y*Math.cos(a)
     expect(Math.min(...holes.map(h=>Math.hypot(h.x-px,h.y-py)))).toBeLessThan(.0002)
    }
   }
+ })
+ test(`${half}: exported socket meshes fit every pad and locating drill`,()=>{
+  const report=JSON.parse(readFileSync(`outputs/${half}/socket-model-check.json`,'utf8'))
+  expect(report.passed).toBe(true)
+  expect(report.sockets).toHaveLength(29)
+  expect(report.maximumPegErrorMm).toBeLessThan(.002)
+  expect(report.minimumLandMarginMm).toBeGreaterThan(.1)
+  expect(report.circuitJsonSha256).toBe(createHash('sha256').update(readFileSync(`outputs/${half}/keyboard.circuit.json`)).digest('hex'))
+  expect(report.glbSha256).toBe(createHash('sha256').update(readFileSync(`outputs/${half}/keyboard-placement.glb`)).digest('hex'))
+  for(const k of geometryFor(half).keys) {
+   const c=component(k.reference)
+   const courtyards=json.filter(e=>e.type.startsWith('pcb_courtyard')&&e.pcb_component_id===c.pcb_component_id)
+   expect(courtyards.length).toBe(4)
+   expect(courtyards.every(e=>e.layer==='bottom')).toBe(true)
+  }
+ })
+ test(`${half}: six native schematic sheets separate the functional blocks`,()=>{
+  const sheets=json.filter(e=>e.type==='schematic_sheet')
+  expect(json.filter(e=>e.type==='schematic_element_outside_sheet_warning')).toEqual([])
+  expect(sheets.map(e=>e.name)).toEqual(['matrix','processor','power','display','usb','debug'])
+  expect(json.filter(e=>e.type==='schematic_component').every(e=>e.schematic_sheet_id)).toBe(true)
  })
  test(`${half}: compiled components retain JLCPCB IDs and crystal loading`,()=>{
   expect(source('U1').supplier_part_numbers.jlcpcb).toEqual(['C190794'])

@@ -53,7 +53,8 @@ if repair.exists():
    if all(p['route_type']=='wire' and p['layer']==signature['layer'] and math.hypot(p['x']-xy[0],p['y']-xy[1])<.001 for p,xy in zip(route,signature['points'])):return True
   return False
  paths=[p for p in paths if p['net'] not in patch['removeNets'] and not removed(p)]+patch['paths']
-out=root/f'src/routing/{half}.json';out.parent.mkdir(exist_ok=True)
+out=Path(sys.argv[2]) if len(sys.argv)>2 else root/f'src/routing/{half}.json'
+out.parent.mkdir(parents=True,exist_ok=True)
 out.write_text(json.dumps({'format':1,'engine':'Freerouting 2.6.0','sessionSha256':hashlib.sha256(raw.encode()).hexdigest(),
  'netIds':{n['name']:n['source_net_id'] for n in m.bytype['source_net']},
  'connectionNets':m.idnet,

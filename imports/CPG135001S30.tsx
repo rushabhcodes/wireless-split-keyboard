@@ -6,7 +6,8 @@ const pinLabels = {
   pin2: ["pin2","OUT"]
 } as const
 
-export const CPG135001S30 = (props: ChipProps<typeof pinLabels>) => {
+export const CPG135001S30 = (props: ChipProps<typeof pinLabels> & { compactOuterLand?: boolean }) => {
+  const { compactOuterLand = false, ...chipProps } = props
   return (
     <chip
       pinLabels={pinLabels}
@@ -16,14 +17,14 @@ export const CPG135001S30 = (props: ChipProps<typeof pinLabels>) => {
   ]
 }}
       manufacturerPartNumber="CPG135001S30"
-      footprint={<footprint originalLayer="bottom">
+      footprint={<footprint>
         {/* Choc V1 switch alignment holes in the imported socket coordinate frame. */}
         <hole pcbX={-2.5} pcbY={4.8} diameter={3.4}/>
         <hole pcbX={-8} pcbY={4.8} diameter={1.8}/>
         <hole pcbX={3} pcbY={4.8} diameter={1.8}/>
         <hole pcbX="-2.499868mm" pcbY="-1.100074mm" diameter="2.999994mm" />
 <hole pcbX="2.500122mm" pcbY="1.100074mm" diameter="2.999994mm" />
-<smtpad portHints={["pin2"]} pcbX="5.774944mm" pcbY="1.100074mm" width="2.5999948mm" height="2.5999948mm" shape="rect" />
+<smtpad portHints={["pin2"]} pcbX="5.774944mm" pcbY="1.100074mm" width={compactOuterLand ? 2.2999948 : 2.5999948} height="2.5999948mm" shape="rect" />
 <smtpad portHints={["pin1"]} pcbX="-5.774944mm" pcbY="-1.100074mm" width="2.5999948mm" height="2.5999948mm" shape="rect" />
 <silkscreenpath route={[{"x":-4.800600000000031,"y":-2.3997920000000477},{"x":-4.800600000000031,"y":-3.448812000000089},{"x":-4.800600000000031,"y":-3.448812000000089},{"x":-0.8001000000000431,"y":-3.448812000000089}]} />
 <silkscreenpath route={[{"x":-1.2497308000000658,"y":1.1997689999998329},{"x":-4.1496742000000495,"y":1.1997689999998329}]} />
@@ -49,10 +50,10 @@ export const CPG135001S30 = (props: ChipProps<typeof pinLabels>) => {
 <fabricationnotepath route={[{"x":-4.67299039999989,"y":0.5499861999999212},{"x":-4.67299039999989,"y":-3.3230058000001463},{"x":-0.7999984000000495,"y":-3.3230058000001463},{"x":-0.6729983999999831,"y":-3.450005800000099},{"x":-0.7999984000000495,"y":-3.5770058000001654},{"x":-4.799990399999956,"y":-3.5770058000001654},{"x":-4.889792961210787,"y":-3.5398083612108167},{"x":-4.926990399999909,"y":-3.450005800000099},{"x":-4.926990399999909,"y":0.5499861999999212},{"x":-4.799990399999956,"y":0.6769861999999875},{"x":-4.67299039999989,"y":0.5499861999999212}]} strokeWidth="0mm" isFilled hasStroke={false} />
 {/* Four conservative rectangles follow the stepped Kailh socket body and
     its solder lands. A single enclosing rectangle incorrectly blocks switch holes. */}
-<courtyardrect layer="bottom" pcbX={-2.5} pcbY={-1.1} width={5.1} height={5.2}/>
-<courtyardrect layer="bottom" pcbX={2.5} pcbY={1.1} width={5.1} height={5.2}/>
-<courtyardrect layer="bottom" pcbX={-6.175} pcbY={-1.1} width={2.3} height={3.1}/>
-<courtyardrect layer="bottom" pcbX={6.175} pcbY={1.1} width={2.3} height={3.1}/>
+<courtyardrect layer="top" pcbX={-2.5} pcbY={-1.1} width={5.1} height={5.2}/>
+<courtyardrect layer="top" pcbX={2.5} pcbY={1.1} width={5.1} height={5.2}/>
+<courtyardrect layer="top" pcbX={-6.175} pcbY={-1.1} width={2.3} height={3.1}/>
+<courtyardrect layer="top" pcbX={compactOuterLand ? 5.774944 : 6.175} pcbY={1.1} width={compactOuterLand ? 2.4 : 2.3} height={3.1}/>
       </footprint>}
       cadModel={{
         objUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C5333465.obj?uuid=4430eee05ea74b1ba8a282402b8cf3af",
@@ -60,7 +61,7 @@ export const CPG135001S30 = (props: ChipProps<typeof pinLabels>) => {
         pcbRotationOffset: 0,
         modelOriginPosition: { x: 0, y: 0.00007540000014061299, z: -0.9500024 },
       }}
-      {...props}
+      {...chipProps}
     />
   )
 }

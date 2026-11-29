@@ -33,3 +33,12 @@ Exact supplier imports and post-import corrections: `imports/README.md`, with co
 - [Nordic AQFN73 board guidelines](https://docs.nordicsemi.com/r/bundle/nan_040/page/app/nan_040/nan40_aqfn73_board.html): inner-row via-in-pad requires filled/capped vias; manufacturing review is required.
 - [JLCPCB HDI capabilities](https://jlcpcb.com/pcb-fabrication/hdi-pcb): candidate 1+2+1 construction; exact stackup remains subject to engineering review.
 - [Freerouting 2.6.0](https://github.com/freerouting/freerouting/releases/tag/v2.6.0): external routing engine, given only this project's generated geometry and netlist.
+
+- [Rishabh Gupta's Corne keyboard](https://github.com/imrishabh18/corne-keyboard/tree/3d497352c1b16e3c2110e8dbfccf01f98890e9f3): socket/switch assembly comparison requested by the user. Research only; no board or copper copied. [Alignment investigation](socket-alignment.md).
+
+
+The raw-panel visual envelope and active area use [Sharp's device selection
+table](https://global.sharp/products/device/lineup/selection/lcd/mobile/index.html):
+32 × 14 × 0.745 mm glass and 25.28 × 10.744 mm active area, rotated for the
+portrait carrier. This is an envelope model, not a vendor STEP model or
+a confirmed folded-FPC assembly.

@@ -6,12 +6,12 @@ export function KeyCell({position,half}: {position:KeyPosition;half:Half}) {
   const n=Number(position.reference.slice(2))
   const a=(position.rotation+180)*Math.PI/180
   // The imported socket origin is between contact holes, not at the switch stem.
-  // Its native bottom-view pattern is calibrated to the Kailh Choc V1 drawing.
-  const socketX=position.x-2.5*Math.cos(a)-4.8*Math.sin(a)
-  const socketY=position.y-2.5*Math.sin(a)+4.8*Math.cos(a)
+  // The catalog footprint is authored on top; native bottom placement mirrors X.
+  const socketX=position.x+2.5*Math.cos(a)-4.8*Math.sin(a)
+  const socketY=position.y+2.5*Math.sin(a)+4.8*Math.cos(a)
   const diodeX=position.x+7.5*Math.sin(a), diodeY=position.y-7.5*Math.cos(a)
   return <>
-    <CPG135001S30 name={`SW${n}`}
+    <CPG135001S30 name={`SW${n}`} compactOuterLand={[6,12,18,24].includes(n)}
       pcbX={socketX} pcbY={socketY} pcbRotation={position.rotation} layer="bottom"
       schX={position.column*6} schY={-position.row*5}
       schSectionName="matrix" schWidth={1.4} schHeight={1.2}

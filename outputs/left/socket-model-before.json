@@ -1,0 +1,243 @@
+{
+  "half": "left",
+  "passed": false,
+  "circuitJsonSha256": "25cf11ec532fafa325edb9bff013a34e0c3808d54dd33570b75fbd5ef2271cb5",
+  "glbSha256": "47a306db84ba3ecfe2372a7af4d5771fc9b1274a826c4cce5aa31091f87bc546",
+  "method": "Actual exported GLB geometry: fit both plastic locating-post tips to native 3 mm drills; require all outer solder-leg mesh vertices inside their pads with >0.1 mm land margin",
+  "sockets": [
+    {
+      "ref": "SW1",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW2",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW3",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW4",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW5",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW6",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW7",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW8",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW9",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW10",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW11",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW12",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW13",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW14",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW15",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW16",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW17",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW18",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW19",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW20",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW21",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW22",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW23",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW24",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW26",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW27",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW28",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW29",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    },
+    {
+      "ref": "SW30",
+      "pegToDrillMaxErrorMm": 2.200149,
+      "metalWingVerticesOutsidePads": 901,
+      "maximumMetalOverhangMm": 1.740152,
+      "minimumLandMarginMm": 0,
+      "pegTipZ": 0.399998
+    }
+  ],
+  "maximumPegErrorMm": 2.200149,
+  "minimumLandMarginMm": 0
+}

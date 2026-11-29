@@ -16,7 +16,7 @@ export function Display({half}:{half:Half}) {
  {ref:'R_LCD_EN',kind:'R',value:'100k',from:'displayPower',to:'GND',dx:8.5,dy:-3},
  ]
  return <>
- <schematicsection name="display" displayName="Raw LS011 memory LCD" sectionTitleFontSize={.18}/>
+ <schematicsection name="display" displayName="Raw LS011 memory LCD" sectionTitleFontSize={.4}/>
  <FH34SRJ_10S_0_5SH_50_ name="J_LCD" {...pcbProps(placement(half,'J_LCD',{x:-53,y:13,rotation:0,side:'bottom'}))}
   schX={84} schY={-16} schWidth={3.0} schHeight={1.4} schSectionName="display"
   connections={{pin1:'net.displaySck',pin2:'net.displayMosi',pin3:'net.displayCs',pin4:'net.displayVcom',pin5:'net.displayDisp',pin6:'net.LCD_VDD',pin7:'net.LCD_VDD',pin8:'net.LCD_VDD',pin9:'net.GND',pin10:'net.GND'}}/>

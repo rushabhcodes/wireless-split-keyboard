@@ -20,7 +20,7 @@ export function RadioFrontend({half}:{half:Half}) {
  {ref:'C_ANT_TUNE',kind:'C',value:'1pF',from:'RF_TUNE',to:'GND',dx:-9,dy:6,doNotPlace:true},
  ]
  return <>
- <schematicsection name="rf" displayName="RF match + antenna" sectionTitleFontSize={.18}/>
+ <schematicsection name="rf" displayName="RF match + antenna" sectionTitleFontSize={.4}/>
  <Passives half={half} anchor="U1" section="rf" specs={specs} schX={82} schY={8}/>
  <chip name="ANT1" manufacturerPartNumber="2450AT18A0100002E" pinLabels={{pin1:'FEED',pin2:'NC_ANCHOR'}}
   footprint={<footprint>

@@ -1,0 +1,46 @@
+{
+  "verifiedAt": "2026-11-29T14:46:47.122433+00:00",
+  "github": "https://github.com/rushabhcodes/wireless-split-keyboard",
+  "registry": "https://tscircuit.com/rushabhcodes/wireless-split-keyboard",
+  "registryVersion": "0.2.0",
+  "public": true,
+  "command": "tsci push left.circuit.tsx",
+  "sourceFilesUploaded": 54,
+  "localDistUploaded": false,
+  "packageReleaseId": "9c973385-39d2-45ab-bd5d-11856266cbb2",
+  "packageBuildId": "734fd5c2-c38c-485e-9434-08c9fa322157",
+  "buildSource": "cloud",
+  "serverBuildStatus": "succeeded",
+  "serverBuildStartedAt": "2026-11-29T14:40:32.281Z",
+  "boards": {
+    "left": {
+      "localTraceRecords": 937,
+      "uniqueVias": 245,
+      "printedParts": 7,
+      "serverCircuitMatchesVerifiedPcb": true,
+      "serverEnclosureMatchesVerifiedJscad": true,
+      "serverTraceRecords": 937,
+      "serverCircuitJsonSha256": "a5f6c74a5303e5189c83131a118f9a3ec01dc7965a254ec1bad28186ed6f84e3",
+      "serverNativeErrors": 0,
+      "server3dGlbAvailable": true,
+      "server3dPngAvailable": true
+    },
+    "right": {
+      "localTraceRecords": 927,
+      "uniqueVias": 235,
+      "printedParts": 7,
+      "serverCircuitMatchesVerifiedPcb": true,
+      "serverEnclosureMatchesVerifiedJscad": true,
+      "serverTraceRecords": 927,
+      "serverCircuitJsonSha256": "d1b66c30356c3c0f5b84b9f7ac1a1a85d28e644b7c95d3b031edfa6212ad9fb6",
+      "serverNativeErrors": 0,
+      "server3dGlbAvailable": true,
+      "server3dPngAvailable": true
+    }
+  },
+  "designCommit": "f5af3f8658e1dd739273f0bf559d77e8ce14ac83",
+  "serverBuildCompletedAt": "2026-11-29T14:45:33.660Z",
+  "registryLastBuiltReleaseId": "9c973385-39d2-45ab-bd5d-11856266cbb2",
+  "remoteFiles": 68,
+  "proofScope": "Successful CLI source publication at 0.2.0; subsequent GitHub sync builds use the same circuit sources and are tracked on the hosted Builds page"
+}

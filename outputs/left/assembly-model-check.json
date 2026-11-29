@@ -1,0 +1,133 @@
+{
+  "passed": true,
+  "topSwitches": [
+    {
+      "ref": "SW1",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW2",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW3",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW4",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW5",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW6",
+      "stemCenterErrorMm": 2e-06
+    },
+    {
+      "ref": "SW7",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW8",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW9",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW10",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW11",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW12",
+      "stemCenterErrorMm": 2e-06
+    },
+    {
+      "ref": "SW13",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW14",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW15",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW16",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW17",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW18",
+      "stemCenterErrorMm": 2e-06
+    },
+    {
+      "ref": "SW19",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW20",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW21",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW22",
+      "stemCenterErrorMm": 0.0
+    },
+    {
+      "ref": "SW23",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW24",
+      "stemCenterErrorMm": 2e-06
+    },
+    {
+      "ref": "SW26",
+      "stemCenterErrorMm": 2e-06
+    },
+    {
+      "ref": "SW27",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW28",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW29",
+      "stemCenterErrorMm": 1e-06
+    },
+    {
+      "ref": "SW30",
+      "stemCenterErrorMm": 1e-06
+    }
+  ],
+  "keycaps": 29,
+  "minimumKeycapGapMm": 1.649998,
+  "switchFlangeAndPlateTopZ": 3.8,
+  "batteryConnectorMaximumLeadErrorMm": 0.0,
+  "rawGlassEnvelopeMm": [
+    14,
+    32,
+    0.745
+  ],
+  "glbSha256": "41f6651670c22405cf5ef2acc0bddfde21a39341d33085c1f1e574d483adb764",
+  "circuitJsonSha256": "4fb6c9d7a21f38c56b9ab49059a021d59026162a6dd205306a48903026f2cb92",
+  "limitations": "Keycaps, knob, cell and panel are envelopes; stem fit and folded FPC need physical validation."
+}

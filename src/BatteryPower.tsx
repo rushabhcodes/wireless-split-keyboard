@@ -1,4 +1,5 @@
 import * as React from 'react'
+import { jstPhCadModel } from '../imports/S2B_PH_K_S_LF__SN_'
 import { PCM12SMTR } from '../imports/PCM12SMTR'
 import { BQ25185DLHR } from '../imports/BQ25185DLHR'
 import { TPS63802DLAR } from '../imports/TPS63802DLAR'
@@ -24,11 +25,19 @@ const regulatorParts:PassiveSpec[]=[
  {ref:'R_REG_EN',kind:'R',value:'1M',from:'REG_EN',to:'GND',dx:-3,dy:-3},
 ]
 export function BatteryPower({half}:{half:Half}) {
+ const powerSwitch=placement(half,'SW_PWR',{x:-63,y:4,rotation:270,side:'bottom'})
+ const angle=powerSwitch.rotation*Math.PI/180
+ const mirror=powerSwitch.side==='bottom'?-1:1
+ const label=(travel:number)=>({
+  pcbX:powerSwitch.x-4.5*Math.sin(angle)+travel*mirror*Math.cos(angle),
+  pcbY:powerSwitch.y+4.5*Math.cos(angle)+travel*mirror*Math.sin(angle),
+  layer:powerSwitch.side,
+ })
  return <>
  <schematictext text="Li-ion charging" schX={38} schY={-27.5} fontSize={.3} anchor="left"/>
  <schematictext text="3V buck-boost" schX={36} schY={-40} fontSize={.3} anchor="left"/>
- <schematicsection name="charger" displayName="" sectionTitleFontSize={.18}/>
- <schematicsection name="regulator" displayName="" sectionTitleFontSize={.18}/>
+ <schematicsection name="charger" displayName="" sectionTitleFontSize={.4}/>
+ <schematicsection name="regulator" displayName="" sectionTitleFontSize={.4}/>
  <BQ25185DLHR name="U_CHG" {...pcbProps(placement(half,'U_CHG',{x:-55,y:-4,rotation:0,side:'bottom'}))}
   schX={45} schY={-34} schSectionName="charger" schWidth={2.15} schHeight={1.4}
   connections={{pin1:'net.SYS',pin2:'net.VBAT',pin3:'net.CH_STAT2',pin4:'net.GND',pin5:'net.GND',pin6:'net.BAT_NTC',pin7:'net.CH_ILIM',pin8:'net.CH_ISET',pin9:'net.CH_STAT1',pin10:'net.VBUS',pin11:'net.GND'}}/>
@@ -42,12 +51,14 @@ export function BatteryPower({half}:{half:Half}) {
  <Passives half={half} anchor="U_REG" section="regulator" specs={regulatorParts} schX={51} schY={-43}/>
  {/* The actuator intentionally overhangs the edge; all copper stays on-board. */}
  <PCM12SMTR name="SW_PWR" allowOffBoard
-  {...pcbProps(placement(half,'SW_PWR',{x:-64,y:-3,rotation:90,side:'top'}))} schX={44} schY={-42} schSectionName="regulator"
+  {...pcbProps(powerSwitch)} schX={44} schY={-42} schSectionName="regulator"
   connections={{pin1:'net.SYS',pin2:'net.REG_EN',pin3:'net.GND',pin4:'net.GND'}}/>
- <silkscreentext text="ON" pcbX={half==='left'?58.5:-58.5} pcbY={half==='left'?2.4:5.6} fontSize={.7} layer="top"/>
- <silkscreentext text="OFF" pcbX={half==='left'?58.5:-58.5} pcbY={half==='left'?5.6:2.4} fontSize={.7} layer="top"/>
- <connector name="J_BAT" standard="jst_ph" pinCount={2} footprint="jst2_p2mm_ph" manufacturerPartNumber="S2B-PH-K-S(LF)(SN)"
+ <silkscreentext text="ON" {...label(-1.6)} fontSize={.7}/>
+ <silkscreentext text="OFF" {...label(1.6)} fontSize={.7}/>
+ <connector cadModel={{...jstPhCadModel,pcbRotationOffset:0,modelOriginPosition:{x:1,y:0,z:0}}} supplierPartNumbers={{jlcpcb:['C173752']}} name="J_BAT" standard="jst_ph" pinCount={2} footprint="jst2_p2mm_ph" manufacturerPartNumber="S2B-PH-K-S(LF)(SN)"
   {...pcbProps(placement(half,'J_BAT',{x:-49,y:-7,rotation:0,side:'bottom'}))} schX={38} schY={-34} schSectionName="charger"
-  connections={{pin1:'net.VBAT',pin2:'net.GND'}}/>
+  connections={{pin1:'net.VBAT',pin2:'net.GND'}}>
+  <courtyardrect pcbX={0} pcbY={-2.4} width={6.5} height={8.2} layer="top"/>
+ </connector>
  </>
 }

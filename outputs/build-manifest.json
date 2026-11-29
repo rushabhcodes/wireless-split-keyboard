@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T14:37:15.994Z",
-  "builder": "tsci build --disable-parts-engine --pcb-png --svgs --glbs --3d-png --all-images",
+  "generatedAt": "2026-11-29T18:48:34.846Z",
+  "builder": "tsci build + native 4096px GLB textures and six schematic sheets via src/build-project.ts",
   "inputs": {
-    "sha256": "4129887f5f766bcf59c05f08cbc4213e71b9365b5d78f33477d6540037801256",
+    "sha256": "7c6104d7e64e20a08bddb2a10871396cfb1a990f7bf23c82daefc26fdf2a9925",
     "files": [
       "bun.lock",
       "imports/ABS07_32_768KHZ_9_T.tsx",
@@ -12,12 +12,14 @@
       "imports/CL05B104KO5NNNC.tsx",
       "imports/CL10A105KB8NNNC.tsx",
       "imports/CL10A475KO8NNNC.tsx",
+      "imports/CPG135001D02.tsx",
       "imports/CPG135001S30.tsx",
       "imports/EC11E15244B2.tsx",
       "imports/FH34SRJ_10S_0_5SH_50_.tsx",
       "imports/NRF52840_QIAA_R.tsx",
       "imports/PCM12SMTR.tsx",
       "imports/Q22FA12800025.tsx",
+      "imports/S2B_PH_K_S_LF__SN_.tsx",
       "imports/SKRPACE010.tsx",
       "imports/TPD2EUSB30ADRTR.tsx",
       "imports/TPS63802DLAR.tsx",
@@ -33,12 +35,14 @@
       "src/KeyCell.tsx",
       "src/KeyboardAssembly.tsx",
       "src/KeyboardHalf.tsx",
+      "src/KeyboardModels.tsx",
       "src/LeftKeyboard.tsx",
       "src/Nrf52840.tsx",
       "src/Programming.tsx",
       "src/RadioFrontend.tsx",
       "src/RightKeyboard.tsx",
       "src/UsbC.tsx",
+      "src/build-project.ts",
       "src/componentPlacement.ts",
       "src/components.tsx",
       "src/generated/enclosure.json",
@@ -59,16 +63,16 @@
   },
   "results": {
     "left": {
-      "elements": 6607,
+      "elements": 6965,
       "diagnostics": 0,
-      "pcbTraces": 937,
-      "vias": 245
+      "pcbTraces": 1102,
+      "vias": 234
     },
     "right": {
-      "elements": 6587,
+      "elements": 7145,
       "diagnostics": 0,
-      "pcbTraces": 927,
-      "vias": 235
+      "pcbTraces": 1248,
+      "vias": 268
     }
   },
   "status": "ROUTED PROTOTYPE — hardware validation pending"

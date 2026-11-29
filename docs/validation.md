@@ -1,13 +1,13 @@
-# Validation record — 2026-11-29
+# Validation record — 2026-11-30
 
 **Routed prototype. Manufacturing and hardware validation remain open.** The left and right default entries include the complete PCB copper. No board has been ordered or physically tested.
 
 | Check | Left | Right |
 |---|---:|---:|
 | Native PCB errors | 0 | 0 |
-| PCB trace records | 937 | 927 |
-| Unique vias | 245 | 235 |
-| Bottom–inner2 blind vias, 0.15/0.35 mm | 21 | 26 |
+| PCB trace records | 1102 | 1248 |
+| Unique vias | 234 | 268 |
+| Bottom–inner2 blind vias, 0.15/0.35 mm | 25 | 26 |
 | Independent open nets | 0 | 0 |
 | Independent copper shorts | 0 | 0 |
 | Copper clearances below 0.1 mm | 0 | 0 |
@@ -19,17 +19,21 @@ Trace-record counts include standalone vias and explicit contacts inside via-in-
 
 The current hashes and results are in [validation-summary.json](../outputs/validation-summary.json), [build-manifest.json](../outputs/build-manifest.json), and each half's `native-copper-check.json` and `gerber-shorts-check.json`. `bun scripts/check-routed.ts` reruns the physical checks and `tsci check shorts` in Gerber mode on all layers. `bun run validate` rejects stale reports, failed contracts, missing copper or native PCB errors.
 
-The pinned CLI builds both board entries successfully. TypeScript passes. Twenty-five contract tests pass, including locked geometry, real socket drills, all 74 MCU terminals, regulator nodes, raw LCD mapping, both USB orientations, matrix/GPIO allocation, supplier IDs, native routing, unique drills and HDI layer spans. Netlist checks report zero errors and zero warnings for both entries; schematic-placement checks report no issues.
+The pinned CLI builds both board entries successfully. TypeScript passes. Twenty-nine contract tests pass, including locked geometry, real socket drills, all 74 MCU terminals, regulator nodes, raw LCD mapping, both USB orientations, matrix/GPIO allocation, supplier IDs, native routing, unique drills and HDI layer spans. Netlist checks report zero errors and zero warnings for both entries; schematic-placement checks report no issues.
 
 ## Enclosure and switch access
 
-Both default entries include a native JSCAD base, key plate with raised display carrier, and five mounting spacers. All fourteen exported STL meshes are watertight with positive volume. The switch moved 1 mm outboard: its lever extends about 0.875 mm beyond the unchanged PCB outline, while copper lands remain at least 0.535 mm inside it. The 12 mm side opening clears both ends of its 1.5 mm travel. The ground return around the shifted locator holes was rerouted and checked. The display carrier clears the USB body height allocation by 0.5 mm. Exact glass/FPC, cell and printed-part fit remain untested; see [enclosure.md](enclosure.md).
+Both default entries include a native JSCAD base, key plate with raised display carrier, and five mounting spacers. All fourteen exported STL meshes are watertight with positive volume. The switch moved 1 mm outboard: its lever extends about 0.875 mm beyond the unchanged PCB outline, while copper lands remain at least 0.535 mm inside it. The 12 mm side opening clears both ends of its 1.5 mm travel. The ground return around the shifted locator holes was rerouted and checked. USB-C and the power switch are bottom-mounted. The 12 mm side windows span Z −6 to +2.6 mm, and the base has a 3 mm reset service hole. Independent corridor checks report no obstruction for both switch detents, an 11 × 7 mm USB plug envelope and a 1.6 mm reset probe. Exact glass/FPC, cell and printed-part fit remain untested; see [enclosure.md](enclosure.md).
 
-The CLI build renders both assembled 3D views successfully. The explosion checker reports limitations for non-closed imported switch meshes and unsupported PCB geometry; its warnings do not constitute complete mechanical collision certification.
+The CLI build renders both assembled 3D views with native 4096-pixel board textures and antialiased 1600 × 1200 preview images. Six native schematic sheets per half separate matrix/encoder, processor/RF, power, display, USB and programming/measurement. Individual 2400-pixel sheet images and vector SVGs are exported alongside a combined vector PDF. All silkscreen is on the bottom; engineering courtyard records remain separately selectable in PCB viewers. The open-case stage moves the retained panel and key plate in one rigid group, then lifts the key assemblies and spacers. The explosion checker reports limitations for non-closed imported switch meshes and unsupported PCB geometry; its warnings do not constitute complete mechanical collision certification.
 
-## Hosted build verification
+## Hosted builds
 
-The CLI source publication `0.2.0` completed on tscircuit's cloud at 2026-11-29 14:45:33 UTC, build `734fd5c2-c38c-485e-9434-08c9fa322157`. No local `dist` was uploaded. Both server-generated PCB element sets and native JSCAD enclosure records match the independently verified local output exactly, with zero native errors. Both halves' GLBs, 3D PNGs, PCB previews and schematic SVGs are present. The [publication record](../outputs/publication.json) contains release/build IDs and fetched artifact hashes. Linked GitHub pushes also trigger hosted builds; later synchronization releases are tracked on the project's Builds page.
+Both default entries build from TypeScript on tscircuit's server; publishing does not upload a local `dist`. The linked GitHub repository also queues hosted builds. The earlier `0.2.2` server build is preserved as [historical publication evidence](../outputs/publication-history/0.2.2.json); it predates the socket correction and is superseded. Current source/PCB/model validation is recorded separately, and the website's Builds page gives the live cloud release state.
+
+## Bottom socket footprint correction
+
+The previous top-authored socket footprint was incorrectly marked `originalLayer="bottom"`. This suppressed its bottom-side mirror while CAD still received the mirror, producing a 2.200 mm peg/drill error on all 58 sockets. Native placement now applies the same frame to both footprint and model. The actual exported meshes are independently checked for post/drill alignment and full solder-leg land coverage, including non-cardinal thumb rotations. The four outer-column sockets per half use a 2.3 mm-wide outboard land with measured metal coverage. The left battery connector moves 2 mm down for body clearance. All switch stems, PCB outlines, mounting centers and enclosure apertures stay locked. See the [3D comparison and method](socket-alignment.md).
 
 ## Routing and fabrication evidence
 
@@ -43,16 +47,16 @@ The MCU requires 1+2+1 HDI and filled/capped via-in-pad construction. The conven
 
 ## Mechanical, schematic and firmware limits
 
-All 58 switch stems and 14 mounting drill centers match the pinned Sofle reference; outline arcs are tessellated within 0.005 mm. Component lands stay within the outline. CLI PCB, schematic and 3D previews and GLBs render successfully. Some CAD bodies are generic; meshes are not a physical fit test. The reset switch was moved clear of the power-switch locator holes while all external mechanical anchors stayed fixed.
+All 58 switch stems and 14 mounting drill centers match the pinned Sofle reference; outline arcs are tessellated within 0.005 mm. Component lands stay within the outline. CLI PCB, schematic and 3D previews and GLBs render successfully. Top switches and the JST battery connector use supplier CAD. Keycaps, knob, cell and panel appearance are explicit envelopes. The plate top meets the switch flange at Z 3.8 mm. Mesh checks do not replace a physical fit test. The reset switch moves to (±57, −0.5) mm with base access. The right battery connector moves 2 mm up for its full side-entry body clearance. The external PCB anchors stay fixed.
 
-Current full placement-adviser runs finish for both halves with zero placement DRC errors and one internal-FPC access warning each. Scoped SW_PWR checks have zero errors and warnings. The left adviser gives 19 orientation recommendations and the right gives five; these use connection direction rather than the verified routed copper and do not justify changing the locked socket pattern or protected RF network. Two right-side overlap recommendations use axis-aligned bounds for the rotated, stepped SW26 footprint. An [exact courtyard-polygon review](../outputs/right/placement-review.json) confirms no intersection: SW26–D26 gap 5.800 mm, SW26–C_REG_OUT1 gap 0.081 mm. The SWD access direction is perpendicular probing. The raw FPC is intentionally internal; its cable insertion and folded-panel fit remain physical review items. Current native DRC and independent routed geometry checks pass for both halves.
+Current full placement-adviser runs finish for both halves with zero placement DRC errors and one internal-FPC access warning each. Scoped SW_PWR checks have zero errors and warnings. The left adviser gives 10 orientation recommendations and the right gives 22; these use connection direction rather than the verified routed copper and do not justify changing the locked socket pattern or protected RF network. The right-side overlap recommendation uses axis-aligned bounds for the rotated, stepped SW26 footprint. An [exact courtyard-polygon review](../outputs/right/placement-review.json) confirms no intersection: SW26–D26 gap 4.773 mm, SW26–C_REG_OUT1 gap 5.093 mm. The SWD access direction is perpendicular probing. The raw FPC is intentionally internal; its cable insertion and folded-panel fit remain physical review items. Current native DRC and independent routed geometry checks pass for both halves.
 
-Native source warnings remain for some pin classifications, reference naming, PCB-feature courtyards, intentionally unconnected pins and internal FPC access. They are not evidence of a sourcing-ready assembly. Seventeen individual JLCPCB definitions were imported with `tsci import`; 16 are selected in 83 of 136 PCB component records per half. Each assembly also contains seven native JSCAD printed parts, giving 143 source component records. Remaining parts and PCB features are distinguished in the draft inventory.
+Native source warnings remain for some pin classifications, reference naming, PCB-feature courtyards, intentionally unconnected pins and internal FPC access. They are not evidence of a sourcing-ready assembly. Nineteen individual JLCPCB definitions were imported with `tsci import`; 17 are selected in 84 of 136 PCB component records per half. C400230 supplies the separate hand-fitted top switch model. Each assembly also contains seven native JSCAD printed parts, 29 mechanical switches, 29 illustrative keycaps, a raw-panel glass/active-area/tail envelope, knob and cell model. Remaining parts and PCB features are distinguished in the draft inventory.
 
 Both native ZMK targets compile and link: left 345,456 B flash / 66,772 B RAM; right 300,836 B flash / 48,576 B RAM. The 960 KiB application / 64 KiB settings split is enforced. Development binaries, configurations and hashes are under `outputs/firmware`; they have not been flashed. PCB placement/routing updates did not change the GPIO allocation.
 
 ## Before manufacturing
 
-Obtain fabricator approval of the HDI stackup, RF impedance, filled/capped vias, mask webs and exposed-pad stencil. Complete the remaining MPN/rating/footprint and availability audit. Validate battery polarity/retention/NTC, raw FPC contact side and bend radius, panel/case clearances and component heights. Implement USB suspend-current behavior and panel shutdown/wake sequencing before enabling deep sleep. Bring up current-limited prototypes, measure rails/charging/current/VCOM, test firmware, and tune RF in the final enclosure.
+Obtain fabricator approval of the HDI stackup, RF and USB differential impedance/skew, filled/capped vias, mask webs and exposed-pad stencil. Complete the remaining MPN/rating/footprint and availability audit. Validate battery polarity/retention/NTC, raw FPC contact side and bend radius, panel/case clearances and component heights. Implement USB suspend-current behavior and panel shutdown/wake sequencing before enabling deep sleep. Bring up current-limited prototypes, measure rails/charging/current/VCOM, test firmware, and tune RF in the final enclosure.
 
 `bun run validate -- --fabrication` intentionally fails until those release tasks are complete.

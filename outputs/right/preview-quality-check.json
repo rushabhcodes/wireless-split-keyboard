@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "embeddedTexturePixels": [
+    [
+      4096,
+      3193
+    ],
+    [
+      4096,
+      3193
+    ]
+  ],
+  "previewPixels": [
+    1600,
+    1200
+  ],
+  "glbSha256": "64bad843b8b0b317ca760d77a6309fa89736150eb1079e9db8b47d300d3aaf75",
+  "circuitJsonSha256": "b2b035b8208c951aaefc02f42f7e869fff3a46ef5f2ff568253a6f8fd6bf91dc"
+}

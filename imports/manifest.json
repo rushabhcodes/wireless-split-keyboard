@@ -71,7 +71,7 @@
       "file": "imports/CPG135001S30.tsx",
       "command": "tsci import C5333465 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C5333465",
-      "sha256": "ba34fd1677d6deb18c2a07fedaa9b7465ae677ede9419692040228228a1475ef",
+      "sha256": "3c7ee17cdc8bb56eb08a3f305ae85182f8042454ed0b7e104fb2b7faee7bd07c",
       "selectedInCurrentBoards": true
     },
     {
@@ -80,7 +80,7 @@
       "file": "imports/EC11E15244B2.tsx",
       "command": "tsci import C470754 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C470754",
-      "sha256": "fe9d1b1b9679cb21513e21d70ce38e7159a0b8153d8b7b6947ab662dfd7b6b63",
+      "sha256": "b667c290cd4c55a962922f1d4ea7b20e8dafe029977446a4e189a229dc0b7724",
       "selectedInCurrentBoards": true
     },
     {
@@ -154,6 +154,26 @@
       "catalog": "https://jlcpcb.com/partdetail/C3020560",
       "sha256": "ca6028a752ff5dca7a54cfe70e26da95c660f4d604a55c920a8979aa77b3d11d",
       "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C400230",
+      "mpn": "CPG135001D02",
+      "file": "imports/CPG135001D02.tsx",
+      "command": "tsci import C400230 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C400230",
+      "sha256": "bd349448766d2e105176db72fd2b12f77018b71d70ea3ef22dfa600f95edc3f1",
+      "selectedInCurrentBoards": false,
+      "usage": "Supplier CAD for hand-fitted mechanical switches"
+    },
+    {
+      "jlcpcb": "C173752",
+      "mpn": "S2B-PH-K-S(LF)(SN)",
+      "file": "imports/S2B_PH_K_S_LF__SN_.tsx",
+      "command": "tsci import C173752 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C173752",
+      "sha256": "5f191a232fb66ecec4b0af63185c042b295ba6dd94819e0abc3c3e4c7f8de531",
+      "selectedInCurrentBoards": true,
+      "usage": "Battery connector supplier CAD; existing audited PCB lands retained"
     }
   ]
 }

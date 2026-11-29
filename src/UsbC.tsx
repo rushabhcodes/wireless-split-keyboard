@@ -11,8 +11,8 @@ export function UsbC({half}:{half:Half}) {
  {ref:'R_USB_VBUS',kind:'R',value:'2.2',from:'VBUS',to:'VBUS_NRF',dx:3,dy:7},
  ]
  return <>
- <schematicsection name="usb" displayName="USB-C sink + ESD" sectionTitleFontSize={.18}/>
- <USB4105_GF_A name="J_USB" allowOffBoard {...pcbProps(placement(half,'J_USB',{x:-64,y:22,rotation:90,side:'top'}))}
+ <schematicsection name="usb" displayName="USB-C sink + ESD" sectionTitleFontSize={.4}/>
+ <USB4105_GF_A name="J_USB" allowOffBoard {...pcbProps(placement(half,'J_USB',{x:-64,y:22,rotation:90,side:'bottom'}))}
   schX={8} schY={-40} schSectionName="usb" schWidth={1.5} schHeight={2.826}
   connections={{VBUS1:'net.VBUS',VBUS2:'net.VBUS',GND1:'net.GND',GND2:'net.GND',CC1:'net.CC1',CC2:'net.CC2',
    DP1:'net.USB_DP',DP2:'net.USB_DP',DN1:'net.USB_DM',DN2:'net.USB_DM',

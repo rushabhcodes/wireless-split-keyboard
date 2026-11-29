@@ -1,13 +1,13 @@
 {
   "left": {
-    "minimumLandToOutlineMm": 0.27492349142362066,
+    "minimumLandToOutlineMm": 0.2219795042247635,
     "landsOutsideBoard": [],
     "landsCloserThanPoint2Mm": [],
     "nonAntennaLandsInRfReservation": [],
     "scope": "Unrouted pads only; no planes, RF traces or actual USB shell/case fit validation"
   },
   "right": {
-    "minimumLandToOutlineMm": 0.27492349142362066,
+    "minimumLandToOutlineMm": 0.21927107068731214,
     "landsOutsideBoard": [],
     "landsCloserThanPoint2Mm": [],
     "nonAntennaLandsInRfReservation": [],
