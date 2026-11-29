@@ -6,17 +6,17 @@
   "halves": {
     "left": {
       "diagnostics": 0,
-      "routedTraces": 930,
+      "routedTraces": 937,
       "geometryPassed": true,
       "gerberShortsPassed": true,
-      "circuitJsonSha256": "4bc6ed61a9035683cade1c39c98f52a03f1de1a913b9462af93c8d9413fb4542"
+      "circuitJsonSha256": "25cf11ec532fafa325edb9bff013a34e0c3808d54dd33570b75fbd5ef2271cb5"
     },
     "right": {
       "diagnostics": 0,
-      "routedTraces": 923,
+      "routedTraces": 927,
       "geometryPassed": true,
       "gerberShortsPassed": true,
-      "circuitJsonSha256": "4e4f7e9c2c01b2946edb67250447d6aafa02e0a79723ef5b6f27d20878e18f95"
+      "circuitJsonSha256": "d2c678e883df6f3a25a031aa3b313d88df70f593e5a9ffe1846c4c3c5ae912e2"
     }
   },
   "fabricationReady": false,

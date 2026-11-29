@@ -1,20 +1,18 @@
-# Custom Sofle Wireless — native tscircuit
+# Wireless Split Keyboard
 
 **Routed prototype. Hardware validation and fabrication review remain open.** This repository starts from individual components, with separate left and right PCBs. It contains no controller module, radio module, nice!view board, or charging module.
 
 The PCB outline, 29 switch stem positions, encoder shaft position, and seven mounting drill centers per half come from **Sofle Choc Wireless commit `aae7cc0ac5ca563dab8222320ae8749ed1911e56`**. Source copper, schematics, and assembled controller/display boards are not imported. The curved edge is tessellated with a maximum 0.005 mm chord error; original arc geometry is retained.
 
-![Mechanical overlay](outputs/mechanical-overlay.png)
+![Wireless Split Keyboard enclosure](outputs/left/3d.png)
 
-## Open the design
+## Open and build on tscircuit
 
-```sh
-bun install --frozen-lockfile
-bun run build
-bun test
-bun run validate
-bun run dev
-```
+[**Open Wireless Split Keyboard on tscircuit**](https://tscircuit.com/rushabhcodes/wireless-split-keyboard)
+
+Choose `left.circuit.tsx` or `right.circuit.tsx`, then open the **3D** view. Both entries assemble the routed PCB with its enclosure. Use the **Builds** page to inspect or rebuild the hosted project. Publishing source with `tsci push` queues the server build; the checked-in build configuration installs the pinned dependencies and generates the circuit, PCB, schematic and 3D outputs on tscircuit.
+
+The source includes the enclosure as native JSCAD in [KeyboardAssembly.tsx](src/KeyboardAssembly.tsx). The hosted build compiles the enclosure geometry directly from the committed plan. Python and a local `dist` upload are not required by the server build.
 
 - [Left entry](left.circuit.tsx), [right entry](right.circuit.tsx).
 - [JLCPCB imports and reviewed corrections](imports/README.md), [supplier manifest](imports/manifest.json).
@@ -25,7 +23,7 @@ bun run dev
 - [Draft assembly inventory](outputs/assembly-parts-DRAFT.csv), [left draft BOM](outputs/left/BOM-DRAFT.csv), [right draft BOM](outputs/right/BOM-DRAFT.csv).
 - [Overlay validation](outputs/mechanical-validation.json), [calculations](outputs/calculations.json), [validation](docs/validation.md).
 - Routed 3D models: [left GLB](outputs/left/keyboard-placement.glb), [right GLB](outputs/right/keyboard-placement.glb), [right 3D preview](outputs/right/__snapshots__/keyboard.circuit-3d.snap.png). Some component models are generic package representations.
-- Printable **fit-test** parts are under [outputs/mechanical](outputs/mechanical), with separate base, plate, PCB gauge, and assembly GLBs. They have not been physically fitted or checked against every cable, component body, or battery.
+- Printable enclosure STLs are under [outputs/enclosure](outputs/enclosure): base, key plate with raised display carrier, and five M3 spacers per half. The case has a battery bay, retention-strap slots, and separate USB/power-switch access pockets. [Enclosure dimensions and assembly](docs/enclosure.md). Physical fit remains untested.
 
 ## Implemented architecture
 
@@ -47,20 +45,30 @@ Final fabricator HDI/impedance and stencil review; remaining unsourced parts and
 
 The native ZMK definitions and build instructions are in [firmware/README.md](firmware/README.md). Build results, limitations and any produced development binaries are recorded in [docs/validation.md](docs/validation.md). No nice!nano bootloader or board definition is used.
 
-See [design](docs/design.md), [pinout](docs/pinout.md), [assembly](docs/assembly.md), [references](docs/references.md), and the preserved [original brief](docs/original-brief.md). No hardware has been ordered or physically tested. Public project: [GitHub](https://github.com/rushabhcodes/custom-sofle-wireless), [tscircuit](https://tscircuit.com/rushabhcodes/custom-sofle-wireless).
+See [design](docs/design.md), [pinout](docs/pinout.md), [assembly](docs/assembly.md), [references](docs/references.md), and the preserved [original brief](docs/original-brief.md). No hardware has been ordered or physically tested. Public project: [GitHub](https://github.com/rushabhcodes/wireless-split-keyboard), [tscircuit](https://tscircuit.com/rushabhcodes/wireless-split-keyboard).
 
-## Routing and exports
+## Routing and development validation
 
 Saved native routes are in `src/routing`; modifying component locations requires rerouting. Builds reject moved terminals or changed connectivity. `scripts/generate-routing-input.py` exports the exact outline and individual pads to Specctra; `scripts/import-routing-session.py` imports the newly routed session and reviewed final repairs. No reference-design copper is imported. Use a Python environment with Shapely and NumPy for the independent checker:
 
+<details>
+<summary>Optional checks for development</summary>
+
 ```sh
+bun install --frozen-lockfile
 python3 -m venv .venv
-.venv/bin/pip install shapely numpy
+.venv/bin/pip install -r requirements.txt
 bun run build
-.venv/bin/python scripts/check-routing-geometry.py left native
-.venv/bin/python scripts/check-routing-geometry.py right native
-bun run tsci check shorts outputs/left/keyboard.circuit.json
-bun run tsci check shorts outputs/right/keyboard.circuit.json
+bun scripts/collect-cli-build.ts
+bun scripts/check-routed.ts
+bun test
+bun run validate
 ```
 
+</details>
+
 [Left Gerbers](outputs/left/gerbers.zip) and [right Gerbers](outputs/right/gerbers.zip) are prototype review outputs. Confirm blind-via drill spans, stackup, exposed-pad stencil and manufacturing rules with the fabricator before ordering.
+
+## Power-switch access
+
+The PCM12 slide switch is 1 mm farther outboard. Its actuator projects approximately 0.875 mm beyond the PCB edge; all switch lands remain at least 0.535 mm inside the outline. The enclosure has an open-top 12 mm-wide access pocket, with clear space at both ends of the 1.5 mm slide travel. ON/OFF markings are visible in the pocket. The left ground return was rerouted around the moved locator holes. The original outline, key positions and mounting centers are preserved.

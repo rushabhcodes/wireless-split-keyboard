@@ -7,7 +7,7 @@ function sources(dir: string): string[] {
   })
 }
 export function inputHash() {
-  const files = [...sources('src'), ...sources('imports'), 'index.tsx', 'left.circuit.tsx', 'right.circuit.tsx', 'tsconfig.json', 'package.json', 'bun.lock'].sort()
+  const files = [...sources('src'), ...sources('imports'), 'index.tsx', 'left.circuit.tsx', 'right.circuit.tsx', 'tsconfig.json', 'tscircuit.config.json', 'package.json', 'bun.lock'].sort()
   const hash = createHash('sha256')
   for (const path of files) hash.update(path).update('\0').update(readFileSync(path)).update('\0')
   return { sha256: hash.digest('hex'), files }

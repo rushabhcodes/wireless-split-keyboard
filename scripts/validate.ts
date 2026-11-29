@@ -11,7 +11,7 @@ const halves=Object.fromEntries(['left','right'].map(half=>{
  const hash=createHash('sha256').update(readFileSync(file)).digest('hex')
  const geometry=read(`outputs/${half}/native-copper-check.json`)
  const gerber=read(`outputs/${half}/gerber-shorts-check.json`)
- const geometryPassed=geometry.circuitJsonSha256===hash&&['shorts','clearanceBelow0Point1Mm','outsideBoard','keepoutViolations','opens'].every(k=>geometry[k].length===0)&&geometry.rfReferenceGapAreaMm2<1e-5
+ const geometryPassed=geometry.circuitJsonSha256===hash&&['shorts','clearanceBelow0Point1Mm','outsideBoard','keepoutViolations','holeClearanceViolations','opens'].every(k=>geometry[k].length===0)&&geometry.rfReferenceGapAreaMm2<1e-5
  return [half,{diagnostics:json.filter((e:{type:string})=>e.type.includes('error')).length,routedTraces:json.filter((e:{type:string})=>e.type==='pcb_trace').length,geometryPassed,gerberShortsPassed:gerber.passed&&gerber.circuitJsonSha256===hash,circuitJsonSha256:hash}]
 }))
 const checksPass=fresh&&tests.status===0&&Object.values(halves).every(h=>h.diagnostics===0&&h.routedTraces>800&&h.geometryPassed&&h.gerberShortsPassed)

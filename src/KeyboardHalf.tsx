@@ -11,7 +11,7 @@ import { KeyCell } from './KeyCell'
 import { persistedRouting } from './routing'
 export function KeyboardHalf({half,routeMatrix=false,placementOnly=false}: {half:Half;routeMatrix?:boolean;placementOnly?:boolean}) {
  const g=geometryFor(half)
- return <board title={`Custom Sofle ${half} — routed prototype`} name={`custom_sofle_${half}`}
+ return <board title={`Wireless Split Keyboard — ${half}`} name={`custom_sofle_${half}`}
    outline={g.outline} layers={4} thickness={1.6} routingDisabled={placementOnly} routeRemaining={false}
    allowBlindAndBuriedVias={true} isViaInPadAllowed={true} autorouter={{local:true,allowViaInPad:true}}
    minTraceWidth={.125} minTraceToPadEdgeClearance={.1} minPadEdgeToPadEdgeClearance={.1}

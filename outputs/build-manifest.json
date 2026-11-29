@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T11:59:31.916Z",
+  "generatedAt": "2026-11-29T14:37:15.994Z",
   "builder": "tsci build --disable-parts-engine --pcb-png --svgs --glbs --3d-png --all-images",
   "inputs": {
-    "sha256": "3b7c9b411304a9f41a47561843264928dc95bfe8635a63a705d3f4f19052e745",
+    "sha256": "4129887f5f766bcf59c05f08cbc4213e71b9365b5d78f33477d6540037801256",
     "files": [
       "bun.lock",
       "imports/ABS07_32_768KHZ_9_T.tsx",
@@ -31,6 +31,7 @@
       "src/Display.tsx",
       "src/Encoder.tsx",
       "src/KeyCell.tsx",
+      "src/KeyboardAssembly.tsx",
       "src/KeyboardHalf.tsx",
       "src/LeftKeyboard.tsx",
       "src/Nrf52840.tsx",
@@ -40,6 +41,7 @@
       "src/UsbC.tsx",
       "src/componentPlacement.ts",
       "src/components.tsx",
+      "src/generated/enclosure.json",
       "src/generated/mechanical-geometry.json",
       "src/generated/nordic-config5-layout.json",
       "src/generated/nrf-pins.json",
@@ -51,20 +53,21 @@
       "src/routing/right-repairs.json",
       "src/routing/right.json",
       "src/schematicPlacement.ts",
+      "tscircuit.config.json",
       "tsconfig.json"
     ]
   },
   "results": {
     "left": {
-      "elements": 6572,
+      "elements": 6607,
       "diagnostics": 0,
-      "pcbTraces": 930,
+      "pcbTraces": 937,
       "vias": 245
     },
     "right": {
-      "elements": 6555,
+      "elements": 6587,
       "diagnostics": 0,
-      "pcbTraces": 923,
+      "pcbTraces": 927,
       "vias": 235
     }
   },

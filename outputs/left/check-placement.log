@@ -1,107 +1,109 @@
-placement summary: 1 connector-body intrusion, 1 footprint intrusion, 8 suboptimal orientations
+placement summary: 19 suboptimal orientations
 
 worst issues:
-1. J_SWD intrudes 0.6mm into J_LCD connector body. Suggested move: move J_SWD 0.6mm down.
-2. SW13 and Q_BAT_N footprint intrusion by 0.61mm. Suggested move: move Q_BAT_N 0.61mm right.
-3. L_N2 connections cross the routing path between its pads. Suggested move: rotate L_N2 180 degrees.
-4. C_X2 connections cross the routing path between its pads. Suggested move: rotate C_X2 180 degrees.
-5. Y_LF connections cross the routing path between its pads. Suggested move: rotate Y_LF 180 degrees.
+1. D1 connections cross the routing path between its pads. Suggested move: rotate D1 180 degrees.
+2. D5 connections cross the routing path between its pads. Suggested move: rotate D5 180 degrees.
+3. D7 connections cross the routing path between its pads. Suggested move: rotate D7 180 degrees.
+4. D8 connections cross the routing path between its pads. Suggested move: rotate D8 180 degrees.
+5. D11 connections cross the routing path between its pads. Suggested move: rotate D11 180 degrees.
 
 board top-layer utilization:
-- occupied: 1.577% (252.677mm^2 of 16021.618mm^2)
+- occupied: 1.507% (241.377mm^2 of 16021.618mm^2)
 - empty spaces over 5% of board area:
-  - 85.804% (13747.259mm^2); bounds=(minX=-71.685mm, maxX=51.333mm, minY=-55.875mm, maxY=55.875mm)
+  - 85.77% (13741.672mm^2); bounds=(minX=-71.685mm, maxX=51.283mm, minY=-55.875mm, maxY=55.875mm)
 
 board-edge status:
 - SW1: 13.3mm inside top edge
-- D1: 6.9mm inside top edge
+- D1: 7mm inside top edge
 - SW2: 10.8mm inside top edge
-- D2: 4.4mm inside top edge
+- D2: 4.5mm inside top edge
 - SW3: 8.3mm inside top edge
-- D3: 1.9mm inside top edge
+- D3: 2mm inside top edge
 - SW4: 10.8mm inside top edge
-- D4: 4.4mm inside top edge
+- D4: 4.5mm inside top edge
 - SW5: 15.7mm inside top edge
-- D5: 9.3mm inside top edge
+- D5: 9.4mm inside top edge
 - SW6: 3.27mm inside left edge
-- D6: 7.57mm inside left edge
+- D6: 7.385mm inside left edge
 - SW7: 28.875mm inside right edge
-- D7: 26mm inside top edge
+- D7: 26.1mm inside top edge
 - SW8: 29.85mm inside top edge
-- D8: 23.45mm inside top edge
+- D8: 23.55mm inside top edge
 - SW9: 27.35mm inside top edge
-- D9: 20.95mm inside top edge
+- D9: 21.05mm inside top edge
 - SW10: 29.85mm inside top edge
-- D10: 23.45mm inside top edge
+- D10: 23.55mm inside top edge
 - SW11: 22.32mm inside left edge
-- D11: 26.62mm inside left edge
+- D11: 26.435mm inside left edge
 - SW12: 3.27mm inside left edge
-- D12: 7.57mm inside left edge
+- D12: 7.385mm inside left edge
 - SW13: 28.875mm inside right edge
-- D13: 36.35mm inside right edge
+- D13: 36.165mm inside right edge
 - SW14: 47.925mm inside right edge
-- D14: 42.5mm inside top edge
+- D14: 42.6mm inside top edge
 - SW15: 46.4mm inside top edge
-- D15: 40mm inside top edge
+- D15: 40.1mm inside top edge
 - SW16: 41.37mm inside left edge
-- D16: 42.5mm inside top edge
+- D16: 42.6mm inside top edge
 - SW17: 22.32mm inside left edge
-- D17: 26.62mm inside left edge
+- D17: 26.435mm inside left edge
 - SW18: 3.27mm inside left edge
-- D18: 7.57mm inside left edge
+- D18: 7.385mm inside left edge
 - SW19: 28.875mm inside right edge
-- D19: 36.35mm inside right edge
+- D19: 36.165mm inside right edge
 - SW20: 34.7mm inside bottom edge
-- D20: 49mm inside bottom edge
+- D20: 49.1mm inside bottom edge
 - SW21: 37.2mm inside bottom edge
-- D21: 51.5mm inside bottom edge
+- D21: 51.6mm inside bottom edge
 - SW22: 34.7mm inside bottom edge
-- D22: 45.67mm inside left edge
+- D22: 45.485mm inside left edge
 - SW23: 22.32mm inside left edge
-- D23: 26.62mm inside left edge
+- D23: 26.435mm inside left edge
 - SW24: 3.27mm inside left edge
-- D24: 7.57mm inside left edge
-- SW26: 5.449mm inside right edge
-- D26: 16.5mm inside bottom edge
-- SW27: 10.994mm inside bottom edge
-- D27: 24.994mm inside bottom edge
+- D24: 7.385mm inside left edge
+- SW26: 5.492mm inside right edge
+- D26: 16.6mm inside bottom edge
+- SW27: 11.042mm inside bottom edge
+- D27: 25.094mm inside bottom edge
 - SW28: 15.65mm inside bottom edge
-- D28: 29.95mm inside bottom edge
+- D28: 30.05mm inside bottom edge
 - SW29: 18.15mm inside bottom edge
-- D29: 32.45mm inside bottom edge
+- D29: 32.55mm inside bottom edge
 - SW30: 15.65mm inside bottom edge
-- D30: 29.95mm inside bottom edge
-- ENC1: 10.352mm inside right edge
-- D_ENC: 22.902mm inside right edge
+- D30: 30.05mm inside bottom edge
+- ENC1: 10.452mm inside right edge
+- D_ENC: 22.717mm inside right edge
 - U1: 14.31mm inside right edge
-- C_N5: 12.405mm inside right edge
-- C_N6: 11.66mm inside right edge
-- C_N7: 21.405mm inside right edge
-- C_N8: 15.905mm inside right edge
-- C_N12: 15.905mm inside right edge
-- C_N14: 11.66mm inside right edge
-- C_N15: 11.66mm inside right edge
-- C_N16: 21.405mm inside right edge
-- C_N20: 16.46mm inside right edge
-- C_N21: 8.46mm inside right edge
-- L_N2: 9.46mm inside right edge
-- L_N3: 9.905mm inside right edge
-- C_X1: 18.055mm inside top edge
-- C_X2: 18.055mm inside top edge
-- C_XL1: 12.905mm inside right edge
-- C_XL2: 9.905mm inside right edge
-- C_DEC3: 20.555mm inside top edge
-- Y_HF: 21.475mm inside top edge
-- Y_LF: 10.235mm inside right edge
-- C_RF1: 16.755mm inside top edge
-- L_RF1: 14.355mm inside top edge
-- C_RF2: 12.055mm inside top edge
-- R_RF_T1: 12.055mm inside top edge
-- R_RF_T2: 12.055mm inside top edge
+- C_N9: 22.805mm inside right edge
+- C_N5: 11.19mm inside right edge
+- C_N6: 11.735mm inside right edge
+- C_N7: 17.665mm inside right edge
+- C_N8: 20.44mm inside right edge
+- C_N12: 17.715mm inside right edge
+- C_N14: 10.085mm inside right edge
+- C_N15: 14.235mm inside right edge
+- C_N16: 14.543mm inside right edge
+- C_N20: 13.435mm inside right edge
+- C_N21: 15.085mm inside right edge
+- L_N2: 11.61mm inside right edge
+- L_N3: 13.13mm inside right edge
+- C_X1: 16mm inside top edge
+- C_X2: 16mm inside top edge
+- C_XL1: 8.065mm inside right edge
+- C_XL2: 10.528mm inside right edge
+- C_DEC3: 18.63mm inside top edge
+- Y_HF: 15.83mm inside top edge
+- Y_LF: 9.358mm inside right edge
+- C_RF1: 20.82mm inside top edge
+- L_RF1: 21.788mm inside top edge
+- C_RF2: 20.774mm inside top edge
+- R_RF_T1: 18.095mm inside top edge
+- R_RF_T2: 14.095mm inside top edge
+- C_ANT_TUNE: 16.555mm inside top edge
 - ANT1: 4.775mm inside top edge
 - U_CHG: 17.785mm inside right edge
-- C_CH_IN: 14.66mm inside right edge
-- C_CH_BAT: 17.46mm inside right edge
+- C_CH_IN: 14.785mm inside right edge
+- C_CH_BAT: 17.585mm inside right edge
 - C_CH_SYS: 20.46mm inside right edge
 - R_ISET: 20.905mm inside right edge
 - R_ILIM: 20.905mm inside right edge
@@ -116,23 +118,23 @@ board-edge status:
 - R_FB_TOP: 7.905mm inside right edge
 - R_FB_BOTTOM: 7.905mm inside right edge
 - R_REG_EN: 7.905mm inside right edge
-- SW_PWR: 7.71mm inside right edge
+- SW_PWR: 6.71mm inside right edge
 - J_BAT: 41mm inside top edge
 - J_LCD: 15.235mm inside right edge
-- C_LCD1: 11.96mm inside right edge
-- C_LCD2: 12.405mm inside right edge
+- C_LCD1: 12.085mm inside right edge
+- C_LCD2: 12.515mm inside right edge
 - R_LCD_SCS: 23.405mm inside right edge
 - R_LCD_DISP: 26.405mm inside right edge
 - R_LCD_GATE: 19.405mm inside right edge
 - R_LCD_EN: 26.405mm inside right edge
 - Q_LCD_P: 22.385mm inside right edge
 - Q_LCD_N: 7.385mm inside right edge
-- J_USB: 9.149mm inside right edge
-- U_ESD: 17.235mm inside right edge
-- R_CC1: 19.365mm inside right edge
-- R_CC2: 19.365mm inside right edge
-- R_USB_VBUS: 19.365mm inside right edge
-- J_SWD: 14.235mm inside right edge
+- J_USB: 6.449mm inside right edge
+- U_ESD: 14.535mm inside right edge
+- R_CC1: 16.665mm inside right edge
+- R_CC2: 16.665mm inside right edge
+- R_USB_VBUS: 16.665mm inside right edge
+- J_SWD: 18.235mm inside right edge
 - SW_RESET: 9.06mm inside right edge
 - R_RST: 11.905mm inside right edge
 - R_BAT_TOP: 16.905mm inside right edge
@@ -141,68 +143,116 @@ board-edge status:
 - R_BAT_GATE: 19.905mm inside right edge
 - R_BAT_EN: 19.905mm inside right edge
 - Q_BAT_P: 18.885mm inside right edge
-- Q_BAT_N: 25.885mm inside right edge
-- TP_VBUS: 16.185mm inside right edge
-- TP_VBAT: 18.185mm inside right edge
-- TP_SYS: 20.185mm inside right edge
-- TP_VCC: 22.185mm inside right edge
-- TP_GND: 24.185mm inside right edge
+- Q_BAT_N: 23.385mm inside right edge
+- TP_VBUS: 11.185mm inside right edge
+- TP_VBAT: 13.185mm inside right edge
+- TP_SYS: 15.185mm inside right edge
+- TP_VCC: 17.185mm inside right edge
+- TP_GND: 19.185mm inside right edge
 
 flagged components:
-- SW13
+- D1
   source placement: placement_mode=none
-  resolved placement: center=(34.823mm, -0.075mm) on bottom; bounds=(minX=26.835mm, maxX=42.81mm, minY=-4.625mm, maxY=4.475mm); size=(width=15.975mm, height=9.1mm); anchor_alignment="center"
-  board edge status: 28.875mm inside right edge
+  resolved placement: center=(33.235mm, 48.375mm) on bottom; bounds=(minX=30.95mm, maxX=35.52mm, minY=47.875mm, maxY=48.875mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 7mm inside top edge
   issues:
-  - SW13 and Q_BAT_N footprint intrusion by 0.61mm. Suggested move: move Q_BAT_N 0.61mm right.
-- L_N2
+  - D1 connections cross the routing path between its pads. Suggested move: rotate D1 180 degrees.
+- D5
   source placement: placement_mode=none
-  resolved placement: center=(61mm, 36mm) on bottom; bounds=(minX=59.775mm, maxX=62.225mm, minY=35.525mm, maxY=36.475mm); size=(width=2.45mm, height=0.95mm); anchor_alignment="center"
-  board edge status: 9.46mm inside right edge
+  resolved placement: center=(-42.965mm, 45.975mm) on bottom; bounds=(minX=-45.25mm, maxX=-40.68mm, minY=45.475mm, maxY=46.475mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 9.4mm inside top edge
   issues:
-  - L_N2 connections cross the routing path between its pads. Suggested move: rotate L_N2 180 degrees.
-- C_X2
+  - D5 connections cross the routing path between its pads. Suggested move: rotate D5 180 degrees.
+- D7
   source placement: placement_mode=none
-  resolved placement: center=(45.5mm, 37.5mm) on bottom; bounds=(minX=44.72mm, maxX=46.28mm, minY=37.18mm, maxY=37.82mm); size=(width=1.56mm, height=0.64mm); anchor_alignment="center"
-  board edge status: 18.055mm inside top edge
+  resolved placement: center=(33.235mm, 29.275mm) on bottom; bounds=(minX=30.95mm, maxX=35.52mm, minY=28.775mm, maxY=29.775mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 26.1mm inside top edge
   issues:
-  - C_X2 connections cross the routing path between its pads. Suggested move: rotate C_X2 180 degrees.
-- Y_LF
+  - D7 connections cross the routing path between its pads. Suggested move: rotate D7 180 degrees.
+- D8
   source placement: placement_mode=none
-  resolved placement: center=(59.5mm, 43mm) on bottom; bounds=(minX=57.55mm, maxX=61.45mm, minY=42.1mm, maxY=43.9mm); size=(width=3.9mm, height=1.8mm); anchor_alignment="center"
-  board edge status: 10.235mm inside right edge
+  resolved placement: center=(14.185mm, 31.825mm) on bottom; bounds=(minX=11.9mm, maxX=16.47mm, minY=31.325mm, maxY=32.325mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 23.55mm inside top edge
   issues:
-  - Y_LF connections cross the routing path between its pads. Suggested move: rotate Y_LF 180 degrees.
-- R_RF_T1
+  - D8 connections cross the routing path between its pads. Suggested move: rotate D8 180 degrees.
+- D11
   source placement: placement_mode=none
-  resolved placement: center=(52.5mm, 43.5mm) on bottom; bounds=(minX=51.72mm, maxX=53.28mm, minY=43.18mm, maxY=43.82mm); size=(width=1.56mm, height=0.64mm); anchor_alignment="center"
-  board edge status: 12.055mm inside top edge
+  resolved placement: center=(-42.965mm, 26.925mm) on bottom; bounds=(minX=-45.25mm, maxX=-40.68mm, minY=26.425mm, maxY=27.425mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 26.435mm inside left edge
   issues:
-  - R_RF_T1 connections cross the routing path between its pads. Suggested move: rotate R_RF_T1 180 degrees.
-- R_RF_T2
+  - D11 connections cross the routing path between its pads. Suggested move: rotate D11 180 degrees.
+- D13
   source placement: placement_mode=none
-  resolved placement: center=(55.5mm, 43.5mm) on bottom; bounds=(minX=54.72mm, maxX=56.28mm, minY=43.18mm, maxY=43.82mm); size=(width=1.56mm, height=0.64mm); anchor_alignment="center"
-  board edge status: 12.055mm inside top edge
+  resolved placement: center=(33.235mm, 10.275mm) on bottom; bounds=(minX=30.95mm, maxX=35.52mm, minY=9.775mm, maxY=10.775mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 36.165mm inside right edge
   issues:
-  - R_RF_T2 connections cross the routing path between its pads. Suggested move: rotate R_RF_T2 180 degrees.
-- J_LCD
+  - D13 connections cross the routing path between its pads. Suggested move: rotate D13 180 degrees.
+- D17
   source placement: placement_mode=none
-  resolved placement: center=(53mm, 13mm) on bottom; bounds=(minX=49.55mm, maxX=56.45mm, minY=11.35mm, maxY=14.65mm); size=(width=6.9mm, height=3.3mm); anchor_alignment="center"
-  board edge status: 15.235mm inside right edge
+  resolved placement: center=(-42.965mm, 7.875mm) on bottom; bounds=(minX=-45.25mm, maxX=-40.68mm, minY=7.375mm, maxY=8.375mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 26.435mm inside left edge
   issues:
-  - J_SWD intrudes 0.6mm into J_LCD connector body. Suggested move: move J_SWD 0.6mm down.
-- R_CC2
+  - D17 connections cross the routing path between its pads. Suggested move: rotate D17 180 degrees.
+- D19
   source placement: placement_mode=none
-  resolved placement: center=(52mm, 23mm) on top; bounds=(minX=51.68mm, maxX=52.32mm, minY=22.22mm, maxY=23.78mm); size=(width=0.64mm, height=1.56mm); anchor_alignment="center"
-  board edge status: 19.365mm inside right edge
+  resolved placement: center=(33.235mm, -8.775mm) on bottom; bounds=(minX=30.95mm, maxX=35.52mm, minY=-9.275mm, maxY=-8.275mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 36.165mm inside right edge
   issues:
-  - R_CC2 connections cross the routing path between its pads. Suggested move: rotate R_CC2 180 degrees.
-- J_SWD
+  - D19 connections cross the routing path between its pads. Suggested move: rotate D19 180 degrees.
+- D23
   source placement: placement_mode=none
-  resolved placement: center=(55.5mm, 10.75mm) on bottom; bounds=(minX=53.55mm, maxX=57.45mm, minY=9.55mm, maxY=11.95mm); size=(width=3.9mm, height=2.4mm); anchor_alignment="center"
+  resolved placement: center=(-42.965mm, -11.175mm) on bottom; bounds=(minX=-45.25mm, maxX=-40.68mm, minY=-11.675mm, maxY=-10.675mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 26.435mm inside left edge
+  issues:
+  - D23 connections cross the routing path between its pads. Suggested move: rotate D23 180 degrees.
+- SW26
+  source placement: placement_mode=none
+  resolved placement: center=(59.809mm, -42.76mm) on bottom; bounds=(minX=53.425mm, maxX=66.193mm, minY=-50.087mm, maxY=-35.433mm); size=(width=12.768mm, height=14.654mm); anchor_alignment="center"
+  board edge status: 5.492mm inside right edge
+  issues:
+  - SW26 connections cross the routing path between its pads. Suggested move: rotate SW26 180 degrees.
+- D26
+  source placement: placement_mode=none
+  resolved placement: center=(50.58mm, -38.775mm) on bottom; bounds=(minX=48.295mm, maxX=52.865mm, minY=-39.275mm, maxY=-38.275mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 16.6mm inside bottom edge
+  issues:
+  - D26 connections cross the routing path between its pads. Suggested move: rotate D26 180 degrees.
+- D28
+  source placement: placement_mode=none
+  resolved placement: center=(14.185mm, -25.325mm) on bottom; bounds=(minX=11.9mm, maxX=16.47mm, minY=-25.825mm, maxY=-24.825mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 30.05mm inside bottom edge
+  issues:
+  - D28 connections cross the routing path between its pads. Suggested move: rotate D28 180 degrees.
+- D_ENC
+  source placement: placement_mode=none
+  resolved placement: center=(46.683mm, -24.275mm) on bottom; bounds=(minX=44.398mm, maxX=48.968mm, minY=-24.775mm, maxY=-23.775mm); size=(width=4.57mm, height=1mm); anchor_alignment="center"
+  board edge status: 22.717mm inside right edge
+  issues:
+  - D_ENC connections cross the routing path between its pads. Suggested move: rotate D_ENC 180 degrees.
+- C_N15
+  source placement: placement_mode=none
+  resolved placement: center=(56.35mm, 39.2mm) on bottom; bounds=(minX=55.25mm, maxX=57.45mm, minY=38.75mm, maxY=39.65mm); size=(width=2.2mm, height=0.9mm); anchor_alignment="center"
   board edge status: 14.235mm inside right edge
   issues:
-  - J_SWD intrudes 0.6mm into J_LCD connector body. Suggested move: move J_SWD 0.6mm down.
+  - C_N15 connections cross the routing path between its pads. Suggested move: rotate C_N15 180 degrees.
+- C_N16
+  source placement: placement_mode=none
+  resolved placement: center=(56.362mm, 37.826mm) on bottom; bounds=(minX=55.582mm, maxX=57.142mm, minY=37.506mm, maxY=38.146mm); size=(width=1.56mm, height=0.64mm); anchor_alignment="center"
+  board edge status: 14.543mm inside right edge
+  issues:
+  - C_N16 connections cross the routing path between its pads. Suggested move: rotate C_N16 180 degrees.
+- L_N2
+  source placement: placement_mode=none
+  resolved placement: center=(59.6mm, 39.8mm) on bottom; bounds=(minX=59.125mm, maxX=60.075mm, minY=38.575mm, maxY=41.025mm); size=(width=0.95mm, height=2.45mm); anchor_alignment="center"
+  board edge status: 11.61mm inside right edge
+  issues:
+  - L_N2 connections cross the routing path between its pads. Suggested move: rotate L_N2 180 degrees.
+- L_N3
+  source placement: placement_mode=none
+  resolved placement: center=(57.775mm, 40.375mm) on bottom; bounds=(minX=56.995mm, maxX=58.555mm, minY=40.055mm, maxY=40.695mm); size=(width=1.56mm, height=0.64mm); anchor_alignment="center"
+  board edge status: 13.13mm inside right edge
+  issues:
+  - L_N3 connections cross the routing path between its pads. Suggested move: rotate L_N3 180 degrees.
 - R_BAT_TOP
   source placement: placement_mode=none
   resolved placement: center=(54mm, 6mm) on bottom; bounds=(minX=53.22mm, maxX=54.78mm, minY=5.68mm, maxY=6.32mm); size=(width=1.56mm, height=0.64mm); anchor_alignment="center"
@@ -215,15 +265,8 @@ flagged components:
   board edge status: 19.905mm inside right edge
   issues:
   - R_BAT_EN connections cross the routing path between its pads. Suggested move: rotate R_BAT_EN 180 degrees.
-- Q_BAT_N
-  source placement: placement_mode=none
-  resolved placement: center=(44mm, 3mm) on bottom; bounds=(minX=42.2mm, maxX=45.8mm, minY=1.75mm, maxY=4.25mm); size=(width=3.6mm, height=2.5mm); anchor_alignment="center"
-  board edge status: 25.885mm inside right edge
-  issues:
-  - SW13 and Q_BAT_N footprint intrusion by 0.61mm. Suggested move: move Q_BAT_N 0.61mm right.
 
 placement drc:
 Errors: 0
-Warnings: 2
+Warnings: 1
 - pcb_connector_not_in_accessible_orientation_warning: J_LCD is inferred to face y+ from its cable insertion center because no explicit footprint insertionDirection is defined, but should face x+ so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection="from_above"> for a connector accessed from above the PCB (+Z).
-- pcb_connector_not_in_accessible_orientation_warning: J_SWD is inferred to face x- from its cable insertion center because no explicit footprint insertionDirection is defined, but should face x+ so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection="from_above"> for a connector accessed from above the PCB (+Z).

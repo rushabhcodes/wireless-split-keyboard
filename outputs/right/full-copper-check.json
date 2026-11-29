@@ -1,10 +1,13 @@
 {
   "half": "right",
   "scope": "full",
+  "circuitJsonSha256": "a7db8bdbc21d7be1d322721ae1372b1736c57cfdc2f85efcdbfa55b84daece86",
   "shorts": [],
   "clearanceBelow0Point1Mm": [],
   "outsideBoard": [],
   "keepoutViolations": [],
+  "holeClearanceViolations": [],
   "opens": [],
-  "objects": 1903
+  "rfReferenceGapAreaMm2": null,
+  "objects": 1887
 }

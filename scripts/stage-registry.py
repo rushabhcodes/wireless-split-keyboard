@@ -1,41 +1,46 @@
-"""Stage the two verified boards for `tsci push --include-dist`. No upload here."""
+"""Stage source for `tsci push`, allowing tscircuit's server to build it."""
 from pathlib import Path
-import json,shutil,hashlib
+import json,shutil,hashlib,subprocess
 root=Path(__file__).resolve().parents[1]
 report=json.loads((root/'outputs/validation-summary.json').read_text())
-assert report['checksPass'], 'Run complete routed validation first'
+assert report['checksPass'] and report['artifactsMatchCurrentSource'], 'Run complete validation first'
+bun=shutil.which('bun') or str(Path.home()/'.bun/bin/bun')
+current=subprocess.check_output([bun,'-e','import {inputHash} from "./scripts/input-hash";console.log(inputHash().sha256)'],cwd=root,text=True).strip()
+manifest=json.loads((root/'outputs/build-manifest.json').read_text())
+assert current==manifest['inputs']['sha256'], 'Sources changed after validation'
 for half in ['left','right']:
- data=(root/f'dist/{half}/circuit.json').read_bytes()
+ data=(root/f'outputs/{half}/keyboard.circuit.json').read_bytes()
  assert hashlib.sha256(data).hexdigest()==report['halves'][half]['circuitJsonSha256'], 'Rebuild/recheck before publishing'
-out=root/'.cache/registry-publish';out.mkdir(parents=True,exist_ok=True)
-for folder in ['src','imports','dist']:shutil.copytree(root/folder,out/folder,dirs_exist_ok=True)
-# Registry request limits are lower than the full GLBs and pretty Circuit JSON.
-# Keep the identical JSON data compact; complete GLBs remain in the GitHub repo.
-for file in (out/'dist').rglob('*.glb'):file.unlink()
-for folder in ['src','imports','dist']:
+out=root/'.cache/cloud-publish';out.mkdir(parents=True,exist_ok=True)
+for folder in ['src','imports']:shutil.copytree(root/folder,out/folder,dirs_exist_ok=True)
+# No local build artifacts are uploaded. The registry worker builds these sources.
+if (out/'dist').exists():shutil.rmtree(out/'dist')
+for folder in ['src','imports']:
  for file in (out/folder).rglob('*.json'):
   file.write_text(json.dumps(json.loads(file.read_text()),separators=(',',':'),ensure_ascii=False)+'\n')
-for file in ['package.json','tsconfig.json','tscircuit.config.json','index.tsx','left.circuit.tsx','right.circuit.tsx','LICENSE']:
+for file in ['package.json','bun.lock','tsconfig.json','tscircuit.config.json','index.tsx','left.circuit.tsx','right.circuit.tsx','LICENSE']:
  shutil.copy2(root/file,out/file)
 config=json.loads((out/'tscircuit.config.json').read_text());config['mainEntrypoint']='left.circuit.tsx'
 (out/'tscircuit.config.json').write_text(json.dumps(config,indent=2)+'\n')
-(out/'README.md').write_text('''# Custom Sofle Wireless
+(out/'README.md').write_text('''# Wireless Split Keyboard
 
-Two fully routed, individual-component tscircuit PCBs with a bare nRF52840,
-USB-C charging, battery management, raw Sharp LS011B7DH03 display interface,
-29 Choc sockets and an EC11 encoder per half. No controller or display boards.
+Open the 3D view and choose `left.circuit.tsx` or `right.circuit.tsx`.
+Both entries build the routed PCB together with its native JSCAD enclosure:
+a Sofle-shaped base, key plate, raised raw-display carrier, battery bay and
+five mounting spacers. The power switch sits at the edge with a dedicated
+access opening. The open-case explosion stage lifts the key plate.
 
-Open `left.circuit.tsx` or `right.circuit.tsx` to view each board. Both routed
-Circuit JSON files and PCB/schematic/3D previews are included in `dist`.
-Full GLBs are hosted with the GitHub project to fit registry upload limits.
+This package is published as source. tscircuit's server installs the pinned
+dependencies, compiles both assemblies, and generates PCB, schematic and 3D
+previews. No local `dist` is supplied and cloud builds are enabled.
 
-The Sofle Choc Wireless outline, key centers and mounting points are preserved.
-Independent all-layer copper continuity, shorts, clearance and keep-out checks,
-plus Gerber-derived shorts checks, pass for both halves.
+Each half uses a bare nRF52840, USB-C charging, raw Sharp panel interface,
+29 Choc sockets and an EC11 encoder. There are no controller/display boards.
+The external PCB outline and mechanical mounting points stay locked.
 
-This is a routed prototype. It requires 1+2+1 HDI with filled/capped via-in-pad.
-Final RF impedance/tuning, manufacturing, sourcing and hardware tests remain open.
+[GitHub source, firmware, Gerbers, printable STLs and validation](https://github.com/rushabhcodes/wireless-split-keyboard).
 
-[Full source, firmware, Gerbers and validation](https://github.com/rushabhcodes/custom-sofle-wireless).
+Prototype: physical case/panel/battery fit and RF/manufacturing validation
+remain open. The PCB requires 1+2+1 HDI and filled/capped via-in-pad.
 ''')
 print(out)

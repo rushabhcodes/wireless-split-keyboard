@@ -1,0 +1,14 @@
+SW_PWR.center=(63mm, 4mm) on top
+SW_PWR.bounds=(minX=61.025mm, maxX=64.975mm, minY=-0.15mm, maxY=8.15mm)
+SW_PWR.size=(width=3.95mm, height=8.3mm)
+SW_PWR.anchor_alignment="center"
+SW_PWR placement definition: placement_mode=none
+SW_PWR.pcbRightEdgeX=calc(board.maxX-6.71mm)
+SW_PWR.pcbTopEdgeY=calc(board.maxY-47.725mm)
+SW_PWR.centerX=calc(board.centerX+63mm)
+SW_PWR.padClearance=0mm [nearest=SW_RESET.pin3]
+SW_PWR.pcbLeftEdgeX=calc(R_RST.maxX+4mm)
+
+placement drc:
+Errors: 0
+Warnings: 0

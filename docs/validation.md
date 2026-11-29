@@ -5,7 +5,7 @@
 | Check | Left | Right |
 |---|---:|---:|
 | Native PCB errors | 0 | 0 |
-| PCB trace records | 930 | 923 |
+| PCB trace records | 937 | 927 |
 | Unique vias | 245 | 235 |
 | Bottom–inner2 blind vias, 0.15/0.35 mm | 21 | 26 |
 | Independent open nets | 0 | 0 |
@@ -15,11 +15,17 @@
 | Gap in checked RF reference strip | 0 mm² | 0 mm² |
 | Gerber-derived all-layer shorts | 0 | 0 |
 
-Trace-record counts include standalone vias and explicit contacts inside via-in-pad lands. Physical continuity is checked independently from pad, wire, via and pour geometry, including the component's declared internal connections. The checker uses a 0.0005 mm comparison allowance at the 0.1 mm copper-clearance threshold. Native DRC separately checks routed traces against non-plated holes.
+Trace-record counts include standalone vias and explicit contacts inside via-in-pad lands. Physical continuity is checked independently from pad, wire, via and pour geometry, including the component's declared internal connections. The checker uses a 0.0005 mm comparison allowance at the 0.1 mm copper-clearance threshold. Native DRC and the independent checker also check routed copper against non-plated holes; the current independent hole-clearance violation counts are zero.
 
 The current hashes and results are in [validation-summary.json](../outputs/validation-summary.json), [build-manifest.json](../outputs/build-manifest.json), and each half's `native-copper-check.json` and `gerber-shorts-check.json`. `bun scripts/check-routed.ts` reruns the physical checks and `tsci check shorts` in Gerber mode on all layers. `bun run validate` rejects stale reports, failed contracts, missing copper or native PCB errors.
 
-The pinned CLI builds both board entries successfully. TypeScript passes. Twenty-three contract tests pass, including locked geometry, real socket drills, all 74 MCU terminals, regulator nodes, raw LCD mapping, both USB orientations, matrix/GPIO allocation, supplier IDs, native routing, unique drills and HDI layer spans. Netlist checks report zero errors and zero warnings for both entries; schematic-placement checks report no issues.
+The pinned CLI builds both board entries successfully. TypeScript passes. Twenty-five contract tests pass, including locked geometry, real socket drills, all 74 MCU terminals, regulator nodes, raw LCD mapping, both USB orientations, matrix/GPIO allocation, supplier IDs, native routing, unique drills and HDI layer spans. Netlist checks report zero errors and zero warnings for both entries; schematic-placement checks report no issues.
+
+## Enclosure and switch access
+
+Both default entries include a native JSCAD base, key plate with raised display carrier, and five mounting spacers. All fourteen exported STL meshes are watertight with positive volume. The switch moved 1 mm outboard: its lever extends about 0.875 mm beyond the unchanged PCB outline, while copper lands remain at least 0.535 mm inside it. The 12 mm side opening clears both ends of its 1.5 mm travel. The ground return around the shifted locator holes was rerouted and checked. The display carrier clears the USB body height allocation by 0.5 mm. Exact glass/FPC, cell and printed-part fit remain untested; see [enclosure.md](enclosure.md).
+
+The CLI build renders both assembled 3D views successfully. The explosion checker reports limitations for non-closed imported switch meshes and unsupported PCB geometry; its warnings do not constitute complete mechanical collision certification.
 
 ## Routing and fabrication evidence
 
@@ -35,9 +41,9 @@ The MCU requires 1+2+1 HDI and filled/capped via-in-pad construction. The conven
 
 All 58 switch stems and 14 mounting drill centers match the pinned Sofle reference; outline arcs are tessellated within 0.005 mm. Component lands stay within the outline. CLI PCB, schematic and 3D previews and GLBs render successfully. Some CAD bodies are generic; meshes are not a physical fit test. The reset switch was moved clear of the power-switch locator holes while all external mechanical anchors stayed fixed.
 
-The full placement adviser's earlier left report had zero geometry errors, with connection-direction recommendations for mechanically locked sockets and generic access recommendations. These do not authorize rotating the real Choc stem/contact pattern. The SWD access direction was corrected to perpendicular probing. The raw FPC is intentionally internal; its cable-insertion and folded-panel clearance still need physical review. The earlier right adviser run did not complete. Current native DRC and independent routed geometry checks pass for both halves; the historical full-adviser run is not represented as a clean pass.
+Current full placement-adviser runs finish for both halves with zero placement DRC errors and one internal-FPC access warning each. Scoped SW_PWR checks have zero errors and warnings. The left adviser gives 19 orientation recommendations and the right gives five; these use connection direction rather than the verified routed copper and do not justify changing the locked socket pattern or protected RF network. Two right-side overlap recommendations use axis-aligned bounds for the rotated, stepped SW26 footprint. An [exact courtyard-polygon review](../outputs/right/placement-review.json) confirms no intersection: SW26–D26 gap 5.800 mm, SW26–C_REG_OUT1 gap 0.081 mm. The SWD access direction is perpendicular probing. The raw FPC is intentionally internal; its cable insertion and folded-panel fit remain physical review items. Current native DRC and independent routed geometry checks pass for both halves.
 
-Native source warnings remain for some pin classifications, reference naming, PCB-feature courtyards, intentionally unconnected pins and internal FPC access. They are not evidence of a sourcing-ready assembly. Seventeen individual JLCPCB definitions were imported with `tsci import`; 16 are selected in 83 of 136 component records per half. Remaining parts and PCB features are distinguished in the draft inventory.
+Native source warnings remain for some pin classifications, reference naming, PCB-feature courtyards, intentionally unconnected pins and internal FPC access. They are not evidence of a sourcing-ready assembly. Seventeen individual JLCPCB definitions were imported with `tsci import`; 16 are selected in 83 of 136 PCB component records per half. Each assembly also contains seven native JSCAD printed parts, giving 143 source component records. Remaining parts and PCB features are distinguished in the draft inventory.
 
 Both native ZMK targets compile and link: left 345,456 B flash / 66,772 B RAM; right 300,836 B flash / 48,576 B RAM. The 960 KiB application / 64 KiB settings split is enforced. Development binaries, configurations and hashes are under `outputs/firmware`; they have not been flashed. PCB placement/routing updates did not change the GPIO allocation.
 

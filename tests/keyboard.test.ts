@@ -71,6 +71,26 @@ for(const half of ['left','right'] as const) {
   expect(net('SW_RESET','pin1')).toBe('RESET');expect(net('SW_RESET','pin2')).toBe('RESET')
   expect(net('SW_RESET','pin3')).toBe('GND');expect(net('SW_RESET','pin4')).toBe('GND')
  })
+ test(`${half}: native enclosure and edge-accessible power switch are in the assembly`,()=>{
+  const sign=half==='left'?1:-1,sw=component('SW_PWR')
+  expect(sw.footprint_origin.x).toBe(sign*63)
+  const y=sw.footprint_origin.y
+  const intersections=g.outline.flatMap((a,i)=>{
+   const b=g.outline[(i+1)%g.outline.length]
+   return (a.y<=y&&b.y>y)||(b.y<=y&&a.y>y)?[a.x+(y-a.y)*(b.x-a.x)/(b.y-a.y)]:[]
+  })
+  const edge=sign>0?Math.max(...intersections):Math.min(...intersections)
+  expect(sign*(sw.footprint_origin.x+sign*3.385-edge)).toBeGreaterThan(.8)
+  const printed=json.filter(e=>e.type==='source_component'&&e.ftype==='printedpart')
+  expect(printed).toHaveLength(7)
+  for(const name of ['CASE_BASE','CASE_PLATE','SPACER_TH3','SPACER_TH7']) {
+   const part=source(name)
+   expect(json.find(e=>e.type==='cad_component'&&e.source_component_id===part.source_component_id)?.model_jscad).toBeDefined()
+  }
+  const check=JSON.parse(readFileSync('outputs/enclosure/clearance-check.json','utf8')).halves[half]
+  expect(check.switchAccess.every((p:any)=>p.caseObstructionMm2===0&&p.actuatorBeyondPcbEdgeMm>.8)).toBe(true)
+  expect(Object.values(check.parts).every((p:any)=>p.watertight&&p.volumeMm3>0)).toBe(true)
+ })
 }
 test('mirror preserves 58 source stems and seven mounting drill centers per half',()=>{
  const l=geometryFor('left'),r=geometryFor('right')

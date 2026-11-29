@@ -1,4 +1,5 @@
 Designators,Quantity,MPN,JLCPCB,Value,Type,Status
+"CASE_BASE,CASE_PLATE,SPACER_TH3,SPACER_TH4,SPACER_TH5,SPACER_TH6,SPACER_TH7",7,,,,printedpart,PRINTED PLA; outputs/enclosure
 J_SWD,1,,,,simple_chip,PCB FEATURE; no purchased part
 J_NTC,1,,,,simple_chip,UNSOURCED; not ready for ordering
 "TP_VBUS,TP_VBAT,TP_SYS,TP_VCC,TP_GND",5,,,,simple_test_point,PCB FEATURE; no purchased part
@@ -14,7 +15,7 @@ L_N2,1,,,10µH,simple_inductor,UNSOURCED; not ready for ordering
 L_N3,1,,,15nH,simple_inductor,UNSOURCED; not ready for ordering
 "R_REG_EN,R_BAT_TOP,R_BAT_BOTTOM,R_BAT_GATE",4,,,1MΩ,simple_resistor,UNSOURCED; not ready for ordering
 C_BAT_SENSE,1,,,1nF,simple_capacitor,UNSOURCED; not ready for ordering
-C_ANT_TUNE,1,,,1pF,simple_capacitor,UNSOURCED; not ready for ordering
+C_ANT_TUNE,1,,,1pF,simple_capacitor,DNP; tuning position
 R_USB_VBUS,1,,,2.2Ω,simple_resistor,UNSOURCED; not ready for ordering
 "C_REG_OUT1,C_REG_OUT2",2,,,22uF,simple_capacitor,UNSOURCED; not ready for ordering
 R_ILIM,1,,,24kΩ,simple_resistor,UNSOURCED; not ready for ordering

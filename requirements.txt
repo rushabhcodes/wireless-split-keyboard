@@ -3,3 +3,5 @@ numpy>=2,<3
 trimesh>=4,<5
 matplotlib>=3,<4
 pillow>=11,<13
+mapbox-earcut>=2,<3
+manifold3d>=3,<4

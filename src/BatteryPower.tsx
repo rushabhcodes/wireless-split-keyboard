@@ -40,9 +40,12 @@ export function BatteryPower({half}:{half:Half}) {
   schX={44.91} schY={-40} schSectionName="regulator" schWidth={1.96} schHeight={1.2}
   connections={{pin1:'net.REG_EN',pin2:'net.GND',pin3:'net.GND',pin4:'net.REG_FB',pin6:'net.VCC',pin7:'net.SW_NODE2',pin8:'net.GND',pin9:'net.SW_NODE1',pin10:'net.SYS'}}/>
  <Passives half={half} anchor="U_REG" section="regulator" specs={regulatorParts} schX={51} schY={-43}/>
- <PCM12SMTR name="SW_PWR"
+ {/* The actuator intentionally overhangs the edge; all copper stays on-board. */}
+ <PCM12SMTR name="SW_PWR" allowOffBoard
   {...pcbProps(placement(half,'SW_PWR',{x:-64,y:-3,rotation:90,side:'top'}))} schX={44} schY={-42} schSectionName="regulator"
   connections={{pin1:'net.SYS',pin2:'net.REG_EN',pin3:'net.GND',pin4:'net.GND'}}/>
+ <silkscreentext text="ON" pcbX={half==='left'?58.5:-58.5} pcbY={half==='left'?2.4:5.6} fontSize={.7} layer="top"/>
+ <silkscreentext text="OFF" pcbX={half==='left'?58.5:-58.5} pcbY={half==='left'?5.6:2.4} fontSize={.7} layer="top"/>
  <connector name="J_BAT" standard="jst_ph" pinCount={2} footprint="jst2_p2mm_ph" manufacturerPartNumber="S2B-PH-K-S(LF)(SN)"
   {...pcbProps(placement(half,'J_BAT',{x:-49,y:-7,rotation:0,side:'bottom'}))} schX={38} schY={-34} schSectionName="charger"
   connections={{pin1:'net.VBAT',pin2:'net.GND'}}/>

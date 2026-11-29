@@ -1,3 +1,3 @@
 import * as React from 'react'
-import { KeyboardHalf } from './KeyboardHalf'
-export default function RightKeyboard(){ return <KeyboardHalf half="right"/> }
+import { KeyboardAssembly } from './KeyboardAssembly'
+export default function RightKeyboard(){ return <KeyboardAssembly half="right"/> }

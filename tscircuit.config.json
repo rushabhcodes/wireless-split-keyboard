@@ -2,5 +2,8 @@
   "includeBoardFiles": ["left.circuit.tsx", "right.circuit.tsx"],
   "previewComponentPath": "left.circuit.tsx",
   "siteDefaultComponentPath": "left.circuit.tsx",
-  "ignoredFiles": [".cache/**", ".venv/**", "references/sofle/**", "checks/**", "outputs/routing-experiments/**"]
+  "alwaysUseLatestTscircuitOnCloud": false,
+  "buildCommand": "bun node_modules/tscircuit/cli.mjs build --disable-parts-engine --pcb-png --svgs --3d-png --glbs --all-images",
+  "build": {"circuitJson": true, "previewImages": true, "glbs": true},
+  "ignoredFiles": [".cache/**", ".venv/**", "references/**", "checks/**", "outputs/**", "tests/**", "scripts/**"]
 }

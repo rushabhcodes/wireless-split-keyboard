@@ -31,7 +31,7 @@ Support-component anchors are transcribed from Nordic QIAA reference layout 1.3 
 
 The FPC/header location is retained as a reference anchor; the raw panel body and folded cable were not present in the original PCB CAD. The 14 × 32 mm vertical raw-glass allocation centered at |x|=53, y=29 is **provisional**, not an exact extracted panel position. FPC bend radius/contact side, panel retention, antenna-to-panel clearance, and z-height remain open.
 
-Fit-test enclosure walls add 0.35 mm PCB clearance and 1.6 mm wall thickness outside the PCB. Thus the case envelope grows about 1.95 mm per edge relative to the PCB, while its silhouette follows the same profile. Base floor is 1.8 mm; PCB underside z=10 mm, PCB top z=11.6 mm, prototype plate underside z=14.5 mm. These are editable fit-test defaults, not a released thin enclosure. A broad USB/switch opening is intentionally a test opening. Battery retention, FPC shielding, standoff sizing, fasteners and final port cutouts need revision after physical part measurements.
+The current enclosure is included in the default tscircuit assemblies as native JSCAD. Walls add 0.35 mm PCB clearance and 1.8 mm thickness outside the fixed outline. The 1.8 mm floor sits at Z −10.8…−9 mm, PCB at Z ±0.8 mm, and 1.2 mm key plate at Z 3.7…4.9 mm. Separate USB and power-switch pockets, a battery bay with retention-strap slots, and a raised raw-panel carrier are included. Five existing mounts use separate 2.9 mm spacers. See [enclosure dimensions and assembly](enclosure.md) and the current `outputs/enclosure` STLs. The older files in `outputs/mechanical` are historical fit-test references. Physical part measurements and print trials remain open.
 
 ## Imported component provenance
 

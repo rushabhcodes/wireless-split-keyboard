@@ -3,7 +3,7 @@
 The session is generated from this project's component/netlist geometry only.
 """
 from pathlib import Path
-import sys,json,re,hashlib
+import sys,json,re,hashlib,math
 from sexpr import parse,field,fields
 from routing_model import BoardModel,LAYERS,DSN
 root=Path(__file__).resolve().parents[1]
@@ -46,7 +46,13 @@ for v in seed['vias']:via(v['net'],v['x'],v['y'],v['kind'])
 repair=root/f'src/routing/{half}-repairs.json'
 if repair.exists():
  patch=json.loads(repair.read_text())
- paths=[p for p in paths if p['net'] not in patch['removeNets']]+patch['paths']
+ def removed(path):
+  for signature in patch.get('removeRoutes',[]):
+   route=path['route']
+   if path['net']!=signature['net'] or len(route)!=len(signature['points']):continue
+   if all(p['route_type']=='wire' and p['layer']==signature['layer'] and math.hypot(p['x']-xy[0],p['y']-xy[1])<.001 for p,xy in zip(route,signature['points'])):return True
+  return False
+ paths=[p for p in paths if p['net'] not in patch['removeNets'] and not removed(p)]+patch['paths']
 out=root/f'src/routing/{half}.json';out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps({'format':1,'engine':'Freerouting 2.6.0','sessionSha256':hashlib.sha256(raw.encode()).hexdigest(),
  'netIds':{n['name']:n['source_net_id'] for n in m.bytype['source_net']},

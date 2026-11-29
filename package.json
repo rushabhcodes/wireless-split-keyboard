@@ -1,12 +1,13 @@
 {
-  "name": "custom-sofle-wireless",
-  "version": "0.1.0",
+  "name": "wireless-split-keyboard",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Native tscircuit wireless split keyboard based on locked Sofle Choc Wireless geometry",
+  "description": "Wireless Split Keyboard: routed bare-nRF52840 PCBs and a printable Sofle-shaped enclosure",
   "scripts": {
     "geometry": "python3 scripts/extract_geometry.py",
-    "build": "bun scripts/build.ts",
+    "build": "bun node_modules/tscircuit/cli.mjs build --disable-parts-engine --pcb-png --svgs --3d-png --glbs --all-images",
+    "build:pcb": "bun scripts/build.ts",
     "test": "bun test",
     "typecheck": "tsc --noEmit",
     "dev": "bun node_modules/tscircuit/cli.mjs dev left.circuit.tsx",

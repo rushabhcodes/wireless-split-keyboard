@@ -10,7 +10,7 @@ const base:Record<string,Placement> = {
  J_USB:{x:-61.7,y:20,rotation:270,side:'top'},
  J_LCD:{x:-53,y:13,rotation:0,side:'bottom'},
  J_BAT:{x:-24,y:14,rotation:0,side:'bottom'},
- SW_PWR:{x:-62,y:4,rotation:270,side:'top'},
+ SW_PWR:{x:-63,y:4,rotation:270,side:'top'},
  SW_RESET:{x:-60,y:7,rotation:0,side:'bottom'},
 }
 export const placementOverrides:Record<Half,Record<string,Partial<Placement>>>={left:{},right:{J_NTC:{x:-46,y:22},J_BAT:{x:-27},C_REG_OUT1:{x:-60.25}}}

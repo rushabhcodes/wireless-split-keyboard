@@ -7,7 +7,8 @@ from shapely.strtree import STRtree
 from shapely.ops import unary_union
 from routing_model import BoardModel,LAYERS
 root=Path(__file__).resolve().parents[1];half=sys.argv[1] if len(sys.argv)>1 else 'left'
-m=BoardModel(root/f'outputs/{half}/keyboard.circuit.json')
+input_path=Path(sys.argv[3]) if len(sys.argv)>3 else root/f'outputs/{half}/keyboard.circuit.json'
+m=BoardModel(input_path)
 mode=sys.argv[2] if len(sys.argv)>2 else 'seed'
 objects=[];planes=[]
 def add(net,g,layers,label):objects.append({'net':net,'shape':g,'layers':layers,'label':label,'id':len(objects)})
@@ -56,7 +57,7 @@ else:
    for k,geom in enumerate(g.geoms if hasattr(g,'geoms') else [g]):
     net=m.idnet.get(p.get('source_net_id'));add(net,geom,[p['layer']],f'pour_{i}_{k}')
     if p['layer']=='inner2' and net=='GND':planes.append(geom)
-shorts=[];near=[];outside=[];keepouts=[]
+shorts=[];near=[];outside=[];keepouts=[];hole_clearances=[]
 parent=list(range(len(objects)))
 def find(i):
  while parent[i]!=i:parent[i]=parent[parent[i]];i=parent[i]
@@ -94,14 +95,24 @@ groups=defaultdict(lambda:defaultdict(list))
 for i,pad in enumerate(m.pads):
  if pad['net']:groups[pad['net']][find(i)].append({'ref':pad['ref'],'selector':pad['selector'],'x':pad['x'],'y':pad['y'],'layers':pad['layers']})
 opens=[{'net':net,'components':list(parts.values())} for net,parts in groups.items() if len(parts)>1]
+holes=[(h,Point(h['x'],h['y']).buffer(h['hole_diameter']/2,quad_segs=32)) for h in m.bytype['pcb_hole']]
+for i,o in enumerate(objects):
+ if o['label'].startswith('pour_'):continue
+ for h,g in holes:
+  if i<len(m.pads) and m.pads[i]['element'].get('pcb_component_id')==h.get('pcb_component_id'):continue
+  required=.1 if i<len(m.pads) else .2
+  distance=o['shape'].distance(g)
+  if distance<required-.0005:hole_clearances.append({'label':o['label'],'net':o['net'],'hole':{'x':h['x'],'y':h['y']},'clearance':round(distance,6),'required':required})
 reference_gap=None
 if mode=='native':
  start=m.netpin('R_RF_T2','RF_FEED');end=m.netpin('ANT1','RF_FEED')
  reference=LineString([(start['x'],35.8),(start['x'],44),(end['x'],45),(end['x'],45.5)]).buffer(.1)
  reference_gap=reference.difference(unary_union(planes)).area
-report={'half':half,'scope':mode,'circuitJsonSha256':hashlib.sha256((root/f'outputs/{half}/keyboard.circuit.json').read_bytes()).hexdigest(),'shorts':shorts,'clearanceBelow0Point1Mm':near,'outsideBoard':outside,'keepoutViolations':keepouts,'opens':opens,'rfReferenceGapAreaMm2':reference_gap,'objects':len(objects)}
+report={'half':half,'scope':mode,'circuitJsonSha256':hashlib.sha256(input_path.read_bytes()).hexdigest(),'shorts':shorts,'clearanceBelow0Point1Mm':near,'outsideBoard':outside,'keepoutViolations':keepouts,'holeClearanceViolations':hole_clearances,'opens':opens,'rfReferenceGapAreaMm2':reference_gap,'objects':len(objects)}
 p=root/f'outputs/{half}/{mode}-copper-check.json';p.write_text(json.dumps(report,indent=2)+'\n')
 print(half,mode,'shorts',len(shorts),'clearances',len(near),'outside',len(outside),'keepouts',len(keepouts),'open nets',len(opens))
 for e in (shorts+near)[:16]:print(e)
+print('NPTH clearance violations',len(hole_clearances))
+for e in hole_clearances[:12]:print(e)
 if reference_gap is not None:print('RF reference gap',round(reference_gap,8),'mm2')
-if shorts or near or outside or keepouts or (mode!='seed' and opens) or (reference_gap is not None and reference_gap>1e-5):sys.exit(1)
+if shorts or near or outside or keepouts or hole_clearances or (mode!='seed' and opens) or (reference_gap is not None and reference_gap>1e-5):sys.exit(1)

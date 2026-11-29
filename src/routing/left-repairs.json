@@ -90,6 +90,182 @@
           "layer": "bottom"
         }
       ]
+    },
+    {
+      "net": "SYS",
+      "connection": ".C_CH_SYS > .pin1",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 61.77507865,
+          "y": 1.7500680000000002,
+          "width": 0.145,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 60.77507865,
+          "y": 1.7500680000000002,
+          "width": 0.145,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "REG_EN",
+      "connection": ".R_REG_EN > .pin1",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 61.77507865,
+          "y": 4.750062,
+          "width": 0.145,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 60.77507865,
+          "y": 4.750062,
+          "width": 0.145,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U1 > .pin13",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 61.77507865,
+          "y": 6.249931999999999,
+          "width": 0.145,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 60.77507865,
+          "y": 6.249931999999999,
+          "width": 0.145,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U1 > .pin13",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.57492465,
+          "y": 7.649979999999999,
+          "width": 0.145,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 61.57492465,
+          "y": 7.649979999999999,
+          "width": 0.145,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U1 > .pin13",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.57492465,
+          "y": 0.3500200000000002,
+          "width": 0.145,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 61.57492465,
+          "y": 0.3500200000000002,
+          "width": 0.145,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U1 > .pin13",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 64.5749,
+          "y": 0.35,
+          "width": 0.145,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 64.5749,
+          "y": 7.65,
+          "width": 0.145,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U1 > .pin13",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.57492465,
+          "y": 0.3500200000000002,
+          "width": 0.145,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 64.57492065,
+          "y": 0.3500200000000002,
+          "width": 0.145,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U1 > .pin13",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.57492465,
+          "y": 7.649979999999999,
+          "width": 0.145,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 64.57492065,
+          "y": 7.649979999999999,
+          "width": 0.145,
+          "layer": "top"
+        }
+      ]
+    }
+  ],
+  "removeRoutes": [
+    {
+      "net": "GND",
+      "layer": "top",
+      "points": [
+        [
+          63.5749,
+          0.35
+        ],
+        [
+          63.5749,
+          7.65
+        ]
+      ]
     }
   ]
 }
