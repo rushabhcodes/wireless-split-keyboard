@@ -27,6 +27,10 @@ Both default entries include a native JSCAD base, key plate with raised display 
 
 The CLI build renders both assembled 3D views successfully. The explosion checker reports limitations for non-closed imported switch meshes and unsupported PCB geometry; its warnings do not constitute complete mechanical collision certification.
 
+## Hosted build verification
+
+The CLI source publication `0.2.0` completed on tscircuit's cloud at 2026-11-29 14:45:33 UTC, build `734fd5c2-c38c-485e-9434-08c9fa322157`. No local `dist` was uploaded. Both server-generated PCB element sets and native JSCAD enclosure records match the independently verified local output exactly, with zero native errors. Both halves' GLBs, 3D PNGs, PCB previews and schematic SVGs are present. The [publication record](../outputs/publication.json) contains release/build IDs and fetched artifact hashes. Linked GitHub pushes also trigger hosted builds; later synchronization releases are tracked on the project's Builds page.
+
 ## Routing and fabrication evidence
 
 Only this project's own netlist, individual pads and exact locked outlines were sent to Freerouting 2.6.0. The initial routing inputs and sessions are preserved under `references/routing`. Protected surface RF traces, MCU blind escapes and final reviewed repairs are persisted in `src/routing`. The final charger/regulator/status connections and reset clearances were checked after repair. Merging protected input vias with session vias initially produced duplicate records; these were removed before publication, and a contract checks unique via centers.
