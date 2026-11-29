@@ -1,0 +1,5 @@
+name: custom-sofle
+build:
+  cmake: zephyr
+  settings:
+    board_root: .

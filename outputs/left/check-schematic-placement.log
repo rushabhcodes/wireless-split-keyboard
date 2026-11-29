@@ -1,0 +1,129 @@
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="ENC1" positionAnchor="center" schX="5" schY="-29" width="3" height="3" />
+<SchematicBoxPlacement componentName="U1" positionAnchor="center" schX="50" schY="-5" width="12" height="22" />
+<SchematicBoxPlacement componentName="C_N5" positionAnchor="center" schX="62" schY="5" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N6" positionAnchor="center" schX="66" schY="5" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N7" positionAnchor="center" schX="70" schY="5" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N8" positionAnchor="center" schX="74" schY="5" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N12" positionAnchor="center" schX="62" schY="1" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N14" positionAnchor="center" schX="66" schY="1" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N15" positionAnchor="center" schX="70" schY="1" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N16" positionAnchor="center" schX="74" schY="1" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N20" positionAnchor="center" schX="62" schY="-3" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_N21" positionAnchor="center" schX="66" schY="-3" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_X1" positionAnchor="center" schX="62" schY="-7" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_X2" positionAnchor="center" schX="66" schY="-7" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_XL1" positionAnchor="center" schX="70" schY="-7" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_XL2" positionAnchor="center" schX="74" schY="-7" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_DEC3" positionAnchor="center" schX="62" schY="-11" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="Y_HF" positionAnchor="center" schX="63" schY="-16" width="2" height="2" />
+<SchematicBoxPlacement componentName="Y_LF" positionAnchor="center" schX="68" schY="-16" width="1.1" height="0.85" />
+<SchematicBoxPlacement componentName="C_RF1" positionAnchor="center" schX="82" schY="8" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_RF2" positionAnchor="center" schX="90" schY="8" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="U_CHG" positionAnchor="center" schX="45" schY="-34" width="5" height="6" />
+<SchematicBoxPlacement componentName="C_CH_IN" positionAnchor="center" schX="51" schY="-30" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_CH_BAT" positionAnchor="center" schX="55" schY="-30" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_CH_SYS" positionAnchor="center" schX="59" schY="-30" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_ISET" positionAnchor="center" schX="63" schY="-30" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_ILIM" positionAnchor="center" schX="51" schY="-34" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_STAT1" positionAnchor="center" schX="55" schY="-34" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_STAT2" positionAnchor="center" schX="59" schY="-34" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="J_NTC" positionAnchor="center" schX="53" schY="-38" width="1.4" height="0.4" />
+<SchematicBoxPlacement componentName="U_REG" positionAnchor="center" schX="45" schY="-47" width="5" height="6" />
+<SchematicBoxPlacement componentName="C_REG_IN" positionAnchor="center" schX="51" schY="-43" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_REG_OUT1" positionAnchor="center" schX="55" schY="-43" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_REG_OUT2" positionAnchor="center" schX="59" schY="-43" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="L_BUCK" positionAnchor="center" schX="63" schY="-43" width="1.056" height="0.46" />
+<SchematicBoxPlacement componentName="R_FB_TOP" positionAnchor="center" schX="51" schY="-47" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_FB_BOTTOM" positionAnchor="center" schX="55" schY="-47" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_REG_EN" positionAnchor="center" schX="59" schY="-47" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="J_LCD" positionAnchor="center" schX="84" schY="-16" width="5" height="7" />
+<SchematicBoxPlacement componentName="C_LCD1" positionAnchor="center" schX="91" schY="-13" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_LCD2" positionAnchor="center" schX="95" schY="-13" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_LCD_SCS" positionAnchor="center" schX="99" schY="-13" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_LCD_DISP" positionAnchor="center" schX="103" schY="-13" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_LCD_GATE" positionAnchor="center" schX="91" schY="-17" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_LCD_EN" positionAnchor="center" schX="95" schY="-17" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="J_USB" positionAnchor="center" schX="8" schY="-40" width="5" height="8" />
+<SchematicBoxPlacement componentName="R_CC1" positionAnchor="center" schX="15" schY="-43" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_CC2" positionAnchor="center" schX="19" schY="-43" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_RST" positionAnchor="center" schX="91" schY="-30" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_BAT_TOP" positionAnchor="center" schX="95" schY="-30" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_BAT_BOTTOM" positionAnchor="center" schX="99" schY="-30" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="C_BAT_SENSE" positionAnchor="center" schX="103" schY="-30" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_BAT_GATE" positionAnchor="center" schX="91" schY="-34" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_BAT_EN" positionAnchor="center" schX="95" schY="-34" width="0.6" height="0.65" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<GenericSchematicBoxTooWide message="Shrink schematic box width" componentName="ENC1" currentSchWidth="3" measuredInnerLabelHorizontalEmptySpace="2.515" maxAllowedInnerLabelHorizontalEmptySpace="1" suggestedSchWidth="1.485" />
+<GenericSchematicBoxTooWide message="Shrink schematic box width" componentName="U1" currentSchWidth="12" measuredInnerLabelHorizontalEmptySpace="11.04" maxAllowedInnerLabelHorizontalEmptySpace="1" suggestedSchWidth="1.96" />
+<GenericSchematicBoxTooWide message="Shrink schematic box width" componentName="Y_HF" currentSchWidth="2" measuredInnerLabelHorizontalEmptySpace="1.04" maxAllowedInnerLabelHorizontalEmptySpace="1" suggestedSchWidth="1.96" />
+<GenericSchematicBoxTooWide message="Shrink schematic box width" componentName="U_CHG" currentSchWidth="5" measuredInnerLabelHorizontalEmptySpace="3.85" maxAllowedInnerLabelHorizontalEmptySpace="1" suggestedSchWidth="2.15" />
+<GenericSchematicBoxTooWide message="Shrink schematic box width" componentName="U_REG" currentSchWidth="5" measuredInnerLabelHorizontalEmptySpace="4.04" maxAllowedInnerLabelHorizontalEmptySpace="1" suggestedSchWidth="1.96" />
+<GenericSchematicBoxTooWide message="Shrink schematic box width" componentName="J_USB" currentSchWidth="5" measuredInnerLabelHorizontalEmptySpace="4.425" maxAllowedInnerLabelHorizontalEmptySpace="1" suggestedSchWidth="3.969" />
+<SchematicPinPaddingToEdgeTooLarge message="Move schematic pins closer to the box edge or change the schematic box height" componentName="ENC1" pinSides="left,right" edgeSides="top,bottom" suggestedSchHeight="0.8" />
+<SchematicPinPaddingToEdgeTooLarge message="Move schematic pins closer to the box edge or change the schematic box height" componentName="U1" pinSides="left,right" edgeSides="top,bottom" suggestedSchHeight="7.6" />
+<SchematicPinPaddingToEdgeTooLarge message="Move schematic pins closer to the box edge or change the schematic box height" componentName="Y_HF" pinSides="left,right" edgeSides="top,bottom" suggestedSchHeight="0.6" />
+<SchematicPinPaddingToEdgeTooLarge message="Move schematic pins closer to the box edge or change the schematic box height" componentName="U_CHG" pinSides="left,right" edgeSides="top,bottom" suggestedSchHeight="1.4" />
+<SchematicPinPaddingToEdgeTooLarge message="Move schematic pins closer to the box edge or change the schematic box height" componentName="U_REG" pinSides="left,right" edgeSides="top,bottom" suggestedSchHeight="1.2" />
+<SchematicPinPaddingToEdgeTooLarge message="Move schematic pins closer to the box edge or change the schematic box height" componentName="J_LCD" pinSides="left,right" edgeSides="top,bottom" suggestedSchHeight="1.4" />
+<SchematicPinPaddingToEdgeTooLarge message="Move schematic pins closer to the box edge or change the schematic box height" componentName="J_USB" pinSides="right" edgeSides="top,bottom" suggestedSchHeight="2.826" />
+<CrystalNotCenteredOverLoadCapacitors crystalName="Y_LF" firstLoadCapacitorName="C_XL1" secondLoadCapacitorName="C_XL2" newSchX="71.7" newSchY="-7" deltaSchX="+3.7" deltaSchY="+9" message="move Y_LF to schX=71.7, schY=-7 so it is centered between C_XL1 and C_XL2 and aligned with their load-side pins" />
+<TwoPinComponentShouldBeVertical componentName="C_N5" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_N5 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N6" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_N6 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N7" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_N7 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N8" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_N8 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N12" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_N12 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N14" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_N14 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N15" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_N15 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N16" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_N16 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N20" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_N20 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_N21" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_N21 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_X1" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_X1 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_X2" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_X2 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_XL1" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_XL1 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_XL2" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_XL2 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_DEC3" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_DEC3 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_RF1" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_RF1 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_RF2" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_RF2 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_CH_IN" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_CH_IN by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_CH_BAT" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_CH_BAT by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_CH_SYS" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_CH_SYS by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_ISET" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_ISET by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_ILIM" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_ILIM by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_STAT1" railPin="pin2" railType="power" deltaSchRotation="90" suggestedRailFacingDirection="up" message="rotate R_STAT1 by 90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_STAT2" railPin="pin2" railType="power" deltaSchRotation="90" suggestedRailFacingDirection="up" message="rotate R_STAT2 by 90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="J_NTC" railPin="GND" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate J_NTC by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_REG_IN" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_REG_IN by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_REG_OUT1" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_REG_OUT1 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_REG_OUT2" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_REG_OUT2 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_FB_TOP" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate R_FB_TOP by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_FB_BOTTOM" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_FB_BOTTOM by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_REG_EN" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_REG_EN by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_LCD1" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_LCD1 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_LCD2" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate C_LCD2 by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_LCD_SCS" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_LCD_SCS by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_LCD_DISP" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_LCD_DISP by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_LCD_GATE" railPin="pin2" railType="power" deltaSchRotation="90" suggestedRailFacingDirection="up" message="rotate R_LCD_GATE by 90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_LCD_EN" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_LCD_EN by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_CC1" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_CC1 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_CC2" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_CC2 by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_RST" railPin="pin2" railType="power" deltaSchRotation="90" suggestedRailFacingDirection="up" message="rotate R_RST by 90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_BAT_TOP" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate R_BAT_TOP by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_BAT_BOTTOM" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_BAT_BOTTOM by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="C_BAT_SENSE" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate C_BAT_SENSE by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_BAT_GATE" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate R_BAT_GATE by -90° so its power-connected pin faces up and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_BAT_EN" railPin="pin2" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate R_BAT_EN by -90° so its ground-connected pin faces down and the component is vertical" />
+<DecouplingCapacitorsNotCloseTogether rail="VCC" ground="GND" capacitorNames="C_N7, C_N8, C_N12, C_N14, C_N20, C_REG_OUT1, C_REG_OUT2" maxBodyGap="39.423" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between VCC and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="SYS" ground="GND" capacitorNames="C_CH_SYS, C_REG_IN" maxBodyGap="14.397" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between SYS and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="LCD_VDD" ground="GND" capacitorNames="C_LCD1, C_LCD2" maxBodyGap="3.4" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between LCD_VDD and GND closer together in this schematic block. Preserve their net connections." />
+<CapacitorSeparatedFromChipPins hostComponentName="U1" capacitorName="C_N5" maxPinDistance="21.18" maxRecommendedPinDistance="4" message="Place C_N5 beside its connected pin on the left side of U1, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+<CapacitorSeparatedFromChipPins hostComponentName="U1" capacitorName="C_DEC3" maxPinDistance="20.304" maxRecommendedPinDistance="4" message="Place C_DEC3 beside its connected pin on the left side of U1, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+<RailPathTooSpreadOut hostName="U1" pinName="B7" railType="ground" pathSpan="8.9" pathLength="11.5" message="Visible path from U1.B7 to ground spans 8.90 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U1" pinName="F23" railType="ground" pathSpan="10.64" pathLength="18.922" message="Visible path from U1.F23 to ground spans 10.64 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="Y_HF" pinName="XC1" railType="ground" pathSpan="8.9" pathLength="11.412" message="Visible path from Y_HF.XC1 to ground spans 8.90 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="Y_HF" pinName="XC2" railType="ground" pathSpan="9.2" pathLength="12.15" message="Visible path from Y_HF.XC2 to ground spans 9.20 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U_REG" pinName="FB" railType="power" pathSpan="9.68" pathLength="18.235" message="Visible path from U_REG.FB to power spans 9.68 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<InductorSeparatedFromChipPins hostComponentName="U_REG" inductorName="L_BUCK" maxPinDistance="16.182" maxRecommendedPinDistance="3" message="Place L_BUCK beside its two connected pins on the right side of U_REG so the connections can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<ResistorDividerSeparatedFromChip hostComponentName="U_REG" supplyResistorName="R_FB_TOP" groundResistorName="R_FB_BOTTOM" message="Place the divider R_FB_TOP / R_FB_BOTTOM beside its connected pin on the left side of U_REG. Both resistors are beyond the opposite chip edge. Keep supply above ground and make the tap connection direct, preserving values, symbols and all pin connections. Leave room for labels and reroute affected traces." />
+</SchematicPlacementIssues>

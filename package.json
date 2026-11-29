@@ -1,0 +1,25 @@
+{
+  "name": "custom-sofle-wireless",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Native tscircuit wireless split keyboard based on locked Sofle Choc Wireless geometry",
+  "scripts": {
+    "geometry": "python3 scripts/extract_geometry.py",
+    "build": "bun scripts/build.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "dev": "bun node_modules/tscircuit/cli.mjs dev left.circuit.tsx",
+    "validate": "bun scripts/validate.ts",
+    "tsci": "bun node_modules/tscircuit/cli.mjs",
+    "inventory": "python3 scripts/export-inventory.py"
+  },
+  "dependencies": {
+    "tscircuit": "0.0.3301"
+  },
+  "devDependencies": {
+    "@tscircuit/cli": "0.1.2491",
+    "@types/bun": "latest",
+    "typescript": "^5.9.3"
+  }
+}

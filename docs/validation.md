@@ -1,0 +1,48 @@
+# Validation record — 2026-11-29
+
+**Routed prototype. Manufacturing and hardware validation remain open.** The left and right default entries include the complete PCB copper. No board has been ordered or physically tested.
+
+| Check | Left | Right |
+|---|---:|---:|
+| Native PCB errors | 0 | 0 |
+| PCB trace records | 930 | 923 |
+| Unique vias | 245 | 235 |
+| Bottom–inner2 blind vias, 0.15/0.35 mm | 21 | 26 |
+| Independent open nets | 0 | 0 |
+| Independent copper shorts | 0 | 0 |
+| Copper clearances below 0.1 mm | 0 | 0 |
+| Copper outside board / keep-out intrusions | 0 | 0 |
+| Gap in checked RF reference strip | 0 mm² | 0 mm² |
+| Gerber-derived all-layer shorts | 0 | 0 |
+
+Trace-record counts include standalone vias and explicit contacts inside via-in-pad lands. Physical continuity is checked independently from pad, wire, via and pour geometry, including the component's declared internal connections. The checker uses a 0.0005 mm comparison allowance at the 0.1 mm copper-clearance threshold. Native DRC separately checks routed traces against non-plated holes.
+
+The current hashes and results are in [validation-summary.json](../outputs/validation-summary.json), [build-manifest.json](../outputs/build-manifest.json), and each half's `native-copper-check.json` and `gerber-shorts-check.json`. `bun scripts/check-routed.ts` reruns the physical checks and `tsci check shorts` in Gerber mode on all layers. `bun run validate` rejects stale reports, failed contracts, missing copper or native PCB errors.
+
+The pinned CLI builds both board entries successfully. TypeScript passes. Twenty-three contract tests pass, including locked geometry, real socket drills, all 74 MCU terminals, regulator nodes, raw LCD mapping, both USB orientations, matrix/GPIO allocation, supplier IDs, native routing, unique drills and HDI layer spans. Netlist checks report zero errors and zero warnings for both entries; schematic-placement checks report no issues.
+
+## Routing and fabrication evidence
+
+Only this project's own netlist, individual pads and exact locked outlines were sent to Freerouting 2.6.0. The initial routing inputs and sessions are preserved under `references/routing`. Protected surface RF traces, MCU blind escapes and final reviewed repairs are persisted in `src/routing`. The final charger/regulator/status connections and reset clearances were checked after repair. Merging protected input vias with session vias initially produced duplicate records; these were removed before publication, and a contract checks unique via centers.
+
+The default native router adapter rejects changed terminal positions or connection identities. Its independent all-layer check validates complete copper connectivity. Standalone via records avoid fictitious outer-layer wire tails. Explicit contacts remain inside existing pad/via copper. The current complete-saved-phase cache cannot save standalone via-only routes; its cache warning does not remove copper from the generated circuit.
+
+Gerber ZIPs contain all four copper layers, solder mask/paste/silkscreen, outline, separate `drill-L1-L4.drl`, `drill-L3-L4.drl`, and non-plated drills. The blind-drill hit counts match the unique native blind vias. The automatic BOM/PnP files inside these ZIPs still have unverified rotations and unsourced parts; they are review outputs, not assembly order files.
+
+The MCU requires 1+2+1 HDI and filled/capped via-in-pad construction. The conventional through-hole-only stackup considered earlier was superseded. The 0.20 mm RF feed and illustrative 0.103 mm outer dielectric require a fabricator field-solver result and stackup approval. Both inner pours exclude the antenna reservation and Nordic matching-network clearance. The checked 0.2 mm-wide strip beneath the RF feed has continuous inner2 ground.
+
+## Mechanical, schematic and firmware limits
+
+All 58 switch stems and 14 mounting drill centers match the pinned Sofle reference; outline arcs are tessellated within 0.005 mm. Component lands stay within the outline. CLI PCB, schematic and 3D previews and GLBs render successfully. Some CAD bodies are generic; meshes are not a physical fit test. The reset switch was moved clear of the power-switch locator holes while all external mechanical anchors stayed fixed.
+
+The full placement adviser's earlier left report had zero geometry errors, with connection-direction recommendations for mechanically locked sockets and generic access recommendations. These do not authorize rotating the real Choc stem/contact pattern. The SWD access direction was corrected to perpendicular probing. The raw FPC is intentionally internal; its cable-insertion and folded-panel clearance still need physical review. The earlier right adviser run did not complete. Current native DRC and independent routed geometry checks pass for both halves; the historical full-adviser run is not represented as a clean pass.
+
+Native source warnings remain for some pin classifications, reference naming, PCB-feature courtyards, intentionally unconnected pins and internal FPC access. They are not evidence of a sourcing-ready assembly. Seventeen individual JLCPCB definitions were imported with `tsci import`; 16 are selected in 83 of 136 component records per half. Remaining parts and PCB features are distinguished in the draft inventory.
+
+Both native ZMK targets compile and link: left 345,456 B flash / 66,772 B RAM; right 300,836 B flash / 48,576 B RAM. The 960 KiB application / 64 KiB settings split is enforced. Development binaries, configurations and hashes are under `outputs/firmware`; they have not been flashed. PCB placement/routing updates did not change the GPIO allocation.
+
+## Before manufacturing
+
+Obtain fabricator approval of the HDI stackup, RF impedance, filled/capped vias, mask webs and exposed-pad stencil. Complete the remaining MPN/rating/footprint and availability audit. Validate battery polarity/retention/NTC, raw FPC contact side and bend radius, panel/case clearances and component heights. Implement USB suspend-current behavior and panel shutdown/wake sequencing before enabling deep sleep. Bring up current-limited prototypes, measure rails/charging/current/VCOM, test firmware, and tune RF in the final enclosure.
+
+`bun run validate -- --fabrication` intentionally fails until those release tasks are complete.

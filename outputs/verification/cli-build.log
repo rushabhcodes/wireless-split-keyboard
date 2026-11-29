@@ -1,0 +1,134 @@
+Building 2 file(s)...
+Building left.circuit.tsx...
+Generating circuit JSON...
+Could not save autorouting paths for subcircuit_source_group_0: Only port-anchored wire/via routes can be saved
+Circuit JSON written to dist/left/circuit.json
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+SW1 has no pin with requires_power=true
+SW1 has no pin with requires_ground=true
+All pins on SW1 are underspecified (no pinAttributes set)
+SW2 has no pin with requires_power=true
+SW2 has no pin with requires_ground=true
+All pins on SW2 are underspecified (no pinAttributes set)
+SW3 has no pin with requires_power=true
+SW3 has no pin with requires_ground=true
+All pins on SW3 are underspecified (no pinAttributes set)
+SW4 has no pin with requires_power=true
+SW4 has no pin with requires_ground=true
+All pins on SW4 are underspecified (no pinAttributes set)
+SW5 has no pin with requires_power=true
+SW5 has no pin with requires_ground=true
+All pins on SW5 are underspecified (no pinAttributes set)
+SW6 has no pin with requires_power=true
+SW6 has no pin with requires_ground=true
+All pins on SW6 are underspecified (no pinAttributes set)
+SW7 has no pin with requires_power=true
+SW7 has no pin with requires_ground=true
+All pins on SW7 are underspecified (no pinAttributes set)
+SW8 has no pin with requires_power=true
+SW8 has no pin with requires_ground=true
+All pins on SW8 are underspecified (no pinAttributes set)
+SW9 has no pin with requires_power=true
+SW9 has no pin with requires_ground=true
+All pins on SW9 are underspecified (no pinAttributes set)
+SW10 has no pin with requires_power=true
+SW10 has no pin with requires_ground=true
+All pins on SW10 are underspecified (no pinAttributes set)
+Port SBU1 on J_USB is missing a trace
+Port SBU2 on J_USB is missing a trace
+No <schematicsheet> was found. Add a <schematicsheet> to define the schematic drawing area.
+J_LCD is inferred to face y+ from its cable insertion center because no explicit footprint insertionDirection is defined, but should face x+ so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection="from_above"> for a connector accessed from above the PCB (+Z).
+<chip#637(.custom_sofle_left>.J_NTC) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#926(.custom_sofle_left>.J_SWD) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#1059(.custom_sofle_left>.TP_VBUS) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#1061(.custom_sofle_left>.TP_VBAT) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#1063(.custom_sofle_left>.TP_SYS) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#1065(.custom_sofle_left>.TP_VCC) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#1067(.custom_sofle_left>.TP_GND) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+ENC1 has no courtyard
+ANT1 has no courtyard
+L_BUCK has no courtyard
+J_SWD has no courtyard
+… 27 more source_refdes_convention_warning not shown
+… 31 more source_no_power_pin_defined_warning not shown
+… 30 more source_no_ground_pin_defined_warning not shown
+… 29 more source_component_pins_underspecified_warning not shown
+Building right.circuit.tsx...
+Generating circuit JSON...
+Could not save autorouting paths for subcircuit_source_group_0: Only port-anchored wire/via routes can be saved
+Circuit JSON written to dist/right/circuit.json
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+The "S" prefix is being used with a <chip />, try using it with a <switch /> or <pushbutton />
+SW1 has no pin with requires_power=true
+SW1 has no pin with requires_ground=true
+All pins on SW1 are underspecified (no pinAttributes set)
+SW2 has no pin with requires_power=true
+SW2 has no pin with requires_ground=true
+All pins on SW2 are underspecified (no pinAttributes set)
+SW3 has no pin with requires_power=true
+SW3 has no pin with requires_ground=true
+All pins on SW3 are underspecified (no pinAttributes set)
+SW4 has no pin with requires_power=true
+SW4 has no pin with requires_ground=true
+All pins on SW4 are underspecified (no pinAttributes set)
+SW5 has no pin with requires_power=true
+SW5 has no pin with requires_ground=true
+All pins on SW5 are underspecified (no pinAttributes set)
+SW6 has no pin with requires_power=true
+SW6 has no pin with requires_ground=true
+All pins on SW6 are underspecified (no pinAttributes set)
+SW7 has no pin with requires_power=true
+SW7 has no pin with requires_ground=true
+All pins on SW7 are underspecified (no pinAttributes set)
+SW8 has no pin with requires_power=true
+SW8 has no pin with requires_ground=true
+All pins on SW8 are underspecified (no pinAttributes set)
+SW9 has no pin with requires_power=true
+SW9 has no pin with requires_ground=true
+All pins on SW9 are underspecified (no pinAttributes set)
+SW10 has no pin with requires_power=true
+SW10 has no pin with requires_ground=true
+All pins on SW10 are underspecified (no pinAttributes set)
+Port SBU1 on J_USB is missing a trace
+Port SBU2 on J_USB is missing a trace
+No <schematicsheet> was found. Add a <schematicsheet> to define the schematic drawing area.
+J_LCD is inferred to face y+ from its cable insertion center because no explicit footprint insertionDirection is defined, but should face x- so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection="from_above"> for a connector accessed from above the PCB (+Z).
+<chip#5700(.custom_sofle_right>.J_NTC) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#5989(.custom_sofle_right>.J_SWD) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#6122(.custom_sofle_right>.TP_VBUS) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#6124(.custom_sofle_right>.TP_VBAT) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#6126(.custom_sofle_right>.TP_SYS) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#6128(.custom_sofle_right>.TP_VCC) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<testpoint#6130(.custom_sofle_right>.TP_GND) /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+ENC1 has no courtyard
+ANT1 has no courtyard
+L_BUCK has no courtyard
+J_SWD has no courtyard
+… 27 more source_refdes_convention_warning not shown
+… 31 more source_no_power_pin_defined_warning not shown
+… 30 more source_no_ground_pin_defined_warning not shown
+… 29 more source_component_pins_underspecified_warning not shown
+
+Build complete
+  Circuits  2 passed
+  Output    dist
+
+✓ Done
+Build exiting with code 0: build finished successfully

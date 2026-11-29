@@ -1,0 +1,9 @@
+boards:
+  - name: custom_sofle_left
+    vendor: custom
+    socs:
+      - name: nrf52840
+  - name: custom_sofle_right
+    vendor: custom
+    socs:
+      - name: nrf52840

@@ -1,0 +1,95 @@
+{
+  "removeNets": [],
+  "description": "Ground reset contact through the inner ground plane.",
+  "paths": [
+    {
+      "net": "RESET",
+      "connection": ".SW_RESET > .pin1",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.1,
+          "y": 9.575,
+          "width": 0.145,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 62.1,
+          "y": 8.075,
+          "width": 0.145,
+          "layer": "bottom"
+        }
+      ]
+    },
+    {
+      "net": "RESET",
+      "connection": ".SW_RESET > .pin2",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 57.9,
+          "y": 9.575,
+          "width": 0.145,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 57.9,
+          "y": 8.075,
+          "width": 0.145,
+          "layer": "bottom"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".SW_RESET > .pin3",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.1,
+          "y": 7.425,
+          "width": 0.145,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": 62.1,
+          "y": 7.425,
+          "from_layer": "bottom",
+          "to_layer": "inner2",
+          "via_diameter": 0.35,
+          "via_hole_diameter": 0.15
+        },
+        {
+          "route_type": "wire",
+          "x": 62.1,
+          "y": 7.425,
+          "width": 0.145,
+          "layer": "inner2"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".SW_RESET > .pin4",
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 57.9,
+          "y": 7.425,
+          "width": 0.145,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 57.9,
+          "y": 5.925,
+          "width": 0.145,
+          "layer": "bottom"
+        }
+      ]
+    }
+  ]
+}

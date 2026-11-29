@@ -1,0 +1,30 @@
+{
+  "status": "ROUTED PROTOTYPE — hardware validation pending",
+  "checksPass": true,
+  "artifactsMatchCurrentSource": true,
+  "contractTestsPassed": true,
+  "halves": {
+    "left": {
+      "diagnostics": 0,
+      "routedTraces": 930,
+      "geometryPassed": true,
+      "gerberShortsPassed": true,
+      "circuitJsonSha256": "4bc6ed61a9035683cade1c39c98f52a03f1de1a913b9462af93c8d9413fb4542"
+    },
+    "right": {
+      "diagnostics": 0,
+      "routedTraces": 923,
+      "geometryPassed": true,
+      "gerberShortsPassed": true,
+      "circuitJsonSha256": "4e4f7e9c2c01b2946edb67250447d6aafa02e0a79723ef5b6f27d20878e18f95"
+    }
+  },
+  "fabricationReady": false,
+  "manufacturingBlockers": [
+    "Fabricator approval of 1+2+1 HDI stackup, filled/capped via-in-pad process and RF impedance",
+    "Final part, footprint, solder mask, stencil and availability audit",
+    "Battery/NTC, panel/FPC and enclosure fit validation",
+    "USB suspend-current handling and panel sleep sequencing",
+    "Prototype RF tuning, power, charge, sleep and firmware hardware tests"
+  ]
+}

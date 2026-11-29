@@ -1,0 +1,4 @@
+#include "custom_sofle.dtsi"
+/ { model = "Custom Sofle right"; };
+&default_transform { col-offset = <6>; };
+&encoder_right { status = "okay"; };

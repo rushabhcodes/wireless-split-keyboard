@@ -1,0 +1,3 @@
+include:
+  - board: custom_sofle_left/nrf52840
+  - board: custom_sofle_right/nrf52840

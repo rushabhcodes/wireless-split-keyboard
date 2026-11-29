@@ -1,0 +1,6 @@
+{
+  "includeBoardFiles": ["left.circuit.tsx", "right.circuit.tsx"],
+  "previewComponentPath": "left.circuit.tsx",
+  "siteDefaultComponentPath": "left.circuit.tsx",
+  "ignoredFiles": [".cache/**", ".venv/**", "references/sofle/**", "checks/**", "outputs/routing-experiments/**"]
+}

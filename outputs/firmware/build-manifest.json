@@ -1,0 +1,66 @@
+{
+  "status": "COMPILE-TESTED DEVELOPMENT ONLY; not flashed or hardware-tested",
+  "zmk": "4de313367288aad5aeaa1243890e40dc813f7008",
+  "zephyr": "10ba6d0cb38bc3d258775d27982f707599320085",
+  "sdk": "zephyr-sdk-0.17.4",
+  "targets": {
+    "left": {
+      "target": "custom_sofle_left/nrf52840",
+      "flashBytes": 345456,
+      "ramBytes": 66772,
+      "applicationPartitionBytes": 983040,
+      "settingsOffset": 983040,
+      "files": {
+        "custom_sofle_left-DEVELOPMENT.hex": {
+          "sha256": "b83f48ac5b11c7b2855740b4f19e62708d168af14c1a4c630da1d9058b6fad33",
+          "bytes": 971844
+        },
+        "custom_sofle_left-DEVELOPMENT.bin": {
+          "sha256": "a4dbbd35046c6f991d61bf86a2f8d161e3b87acf5e7b596a6c9a515f6d577e38",
+          "bytes": 345456
+        }
+      }
+    },
+    "right": {
+      "target": "custom_sofle_right/nrf52840",
+      "flashBytes": 300836,
+      "ramBytes": 48576,
+      "applicationPartitionBytes": 983040,
+      "settingsOffset": 983040,
+      "files": {
+        "custom_sofle_right-DEVELOPMENT.hex": {
+          "sha256": "5291bb5e4e3d61332b4885b371e13bbaa98bb5c5aa0b60c7374ff87c9200035b",
+          "bytes": 846327
+        },
+        "custom_sofle_right-DEVELOPMENT.bin": {
+          "sha256": "9764614387238e44fecea2cde9711af69d717f8a0e10710ea91657b13031bafb",
+          "bytes": 300836
+        }
+      }
+    }
+  },
+  "sourceSha256": {
+    "boards/custom/custom_sofle/Kconfig.custom_sofle_left": "61ba220aded084d4f40df73ee7fcba613c956c640293df2d04c5bde92050d96d",
+    "boards/custom/custom_sofle/Kconfig.custom_sofle_right": "c58f7a79259af8188cccedb5c87532c12deb0a087c9c259cee2e9f4f060b5d8c",
+    "boards/custom/custom_sofle/Kconfig.defconfig": "2a052a7310fe898ace2e291761a06b88357eb1cee0808113e065ebe67239c064",
+    "boards/custom/custom_sofle/board.cmake": "ec235a97df4673aeda2c20fe79e9c917dcda770ee9255b3aa1853f69fbfaca3b",
+    "boards/custom/custom_sofle/board.yml": "56f9259f002228d381452a989a052a51f509e39d4050ea23bb511731e07acf1d",
+    "boards/custom/custom_sofle/custom_sofle.dtsi": "bd0f7ea46acde110eacd101d821d37b53b9ef7bb64d1e0f3ecfc3e990094fd52",
+    "boards/custom/custom_sofle/custom_sofle.keymap": "ba40fb55abb6107125bee2ece012ba703973927921ce3a74e8e408c5589d8c4b",
+    "boards/custom/custom_sofle/custom_sofle_left.yaml": "e687879e3018d0430f1b0966367c2d2f0a0aa77bda5853911209b1baf6eb0264",
+    "boards/custom/custom_sofle/custom_sofle_left_nrf52840.dts": "804ab2f454f059c275ee77b701f145afeaa877303a7f2b92e4afd43e36de5d55",
+    "boards/custom/custom_sofle/custom_sofle_left_nrf52840_defconfig": "0157836c4d75024d733204f327b0c8e4a58fe7699091e45529d7d08ddc92f707",
+    "boards/custom/custom_sofle/custom_sofle_right.yaml": "c9c2ebbb758b42dc8baa00f6f4fea32c99036bd966a73987baebd01882c700f5",
+    "boards/custom/custom_sofle/custom_sofle_right_nrf52840.dts": "98420ce825241a88d6a93b5743bc87b5fd16a3bfacb3913f83b6af4d5d45f915",
+    "boards/custom/custom_sofle/custom_sofle_right_nrf52840_defconfig": "56c5b83d340ccac63dec88549776485e819ec849404672570e961df93d0051f9",
+    "build.yaml": "13f2a212c8066e2b74320f561734751679a733817d039c2d4398ae1ce427bdf3",
+    "config/custom_sofle.keymap": "ba40fb55abb6107125bee2ece012ba703973927921ce3a74e8e408c5589d8c4b",
+    "config/west.yml": "4280763151a5fe82136c634a02736d1ea592f24b7bcd2dda138d664a4882c6de",
+    "physical-layout.json": "11dacd069dc9d6f34d8dd598f544e25b114b1987addd713d6c5661bb66cb001c",
+    "src/display_power.c": "e33111cbbee97820773ecc06d6a50a752827ebacd13000e007ed67a850c79850",
+    "zephyr/CMakeLists.txt": "cf445a140015d4b48f3198ae4a14f220e67c7b0885c319239daf3a6c9c7b8d24",
+    "zephyr/module.yml": "00c8f6a1a558342398481cf108f77fe68cd0459f102e980572e905d541480871"
+  },
+  "generatorSha256": "f0e067e05d39066185f887599259db32781ed60b8202f04e6e531ed79649456f",
+  "pinoutSha256": "a1974969b214b414cc41772426f9837e0f9e9d09be42f4680a3761f171d634e4"
+}

@@ -1,0 +1,57 @@
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U1" positionAnchor="center" schX="50" schY="-5" width="1.96" height="7.6" />
+<SchematicBoxPlacement componentName="C_N5" positionAnchor="center" schX="62" schY="5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_N7" positionAnchor="center" schX="66" schY="5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_N8" positionAnchor="center" schX="68" schY="5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_N12" positionAnchor="center" schX="62" schY="2" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_N14" positionAnchor="center" schX="64" schY="2" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_N20" positionAnchor="center" schX="62" schY="-1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_X2" positionAnchor="center" schX="64" schY="-4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_XL1" positionAnchor="center" schX="66" schY="-4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_XL2" positionAnchor="center" schX="68" schY="-4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_DEC3" positionAnchor="center" schX="62" schY="-7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="Y_LF" positionAnchor="center" schX="68" schY="-16" width="1.1" height="0.85" />
+<SchematicBoxPlacement componentName="U_CHG" positionAnchor="center" schX="45" schY="-34" width="2.15" height="1.4" />
+<SchematicBoxPlacement componentName="C_CH_SYS" positionAnchor="center" schX="55" schY="-30" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="J_NTC" positionAnchor="center" schX="53" schY="-38" width="1.4" height="0.4" />
+<SchematicBoxPlacement componentName="U_REG" positionAnchor="center" schX="45" schY="-47" width="1.96" height="1.2" />
+<SchematicBoxPlacement componentName="C_REG_IN" positionAnchor="center" schX="51" schY="-43" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_REG_OUT1" positionAnchor="center" schX="53" schY="-43" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_REG_OUT2" positionAnchor="center" schX="55" schY="-43" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="L_BUCK" positionAnchor="center" schX="57" schY="-43" width="1.056" height="0.46" />
+<SchematicBoxPlacement componentName="R_FB_TOP" positionAnchor="center" schX="51" schY="-46" width="0.6" height="0.65" />
+<SchematicBoxPlacement componentName="R_FB_BOTTOM" positionAnchor="center" schX="53" schY="-46" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="SW_PWR" positionAnchor="center" schX="44" schY="-55" width="1.5" height="0.6" />
+<SchematicBoxPlacement componentName="C_LCD1" positionAnchor="center" schX="91" schY="-13" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C_LCD2" positionAnchor="center" schX="93" schY="-13" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="J_USB" positionAnchor="center" schX="8" schY="-40" width="3.969" height="2.826" />
+<SchematicBoxPlacement componentName="J_SWD" positionAnchor="center" schX="84" schY="-32" width="1.9" height="0.8" />
+<SchematicBoxPlacement componentName="SW_RESET" positionAnchor="center" schX="84" schY="-39" width="0.94" height="0.719" />
+<SchematicBoxPlacement componentName="R_RST" positionAnchor="center" schX="91" schY="-30" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<GenericSchematicBoxTooWide message="Shrink schematic box width" componentName="J_USB" currentSchWidth="3.969" measuredInnerLabelHorizontalEmptySpace="3.394" maxAllowedInnerLabelHorizontalEmptySpace="1" suggestedSchWidth="2.37" />
+<CrystalNotCenteredOverLoadCapacitors crystalName="Y_LF" firstLoadCapacitorName="C_XL1" secondLoadCapacitorName="C_XL2" newSchX="67" newSchY="-3.7" deltaSchX="-1" deltaSchY="+12.3" message="move Y_LF to schX=67, schY=-3.7 so it is centered between C_XL1 and C_XL2 and aligned with their load-side pins" />
+<TwoPinComponentShouldBeVertical componentName="J_NTC" railPin="GND" railType="ground" deltaSchRotation="-90" suggestedRailFacingDirection="down" message="rotate J_NTC by -90° so its ground-connected pin faces down and the component is vertical" />
+<TwoPinComponentShouldBeVertical componentName="R_FB_TOP" railPin="pin1" railType="power" deltaSchRotation="-90" suggestedRailFacingDirection="up" message="rotate R_FB_TOP by -90° so its power-connected pin faces up and the component is vertical" />
+<ComponentNetLabelCollision pair1="C_REG_OUT2/L_BUCK">
+  <SuggestedFix note="Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.">
+    <Move componentName="C_REG_OUT2" newSchX="54.87" newSchY="-43" />
+    <Move componentName="L_BUCK" newSchX="57.13" newSchY="-43" />
+  </SuggestedFix>
+</ComponentNetLabelCollision>
+<DecouplingCapacitorsNotCloseTogether rail="VCC" ground="GND" capacitorNames="C_N7, C_N8, C_N12, C_N14, C_N20, C_REG_OUT1, C_REG_OUT2" maxBodyGap="41.847" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between VCC and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="SYS" ground="GND" capacitorNames="C_CH_SYS, C_REG_IN" maxBodyGap="12.782" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between SYS and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="LCD_VDD" ground="GND" capacitorNames="C_LCD1, C_LCD2" maxBodyGap="1.1" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between LCD_VDD and GND closer together in this schematic block. Preserve their net connections." />
+<CapacitorSeparatedFromChipPins hostComponentName="U1" capacitorName="C_N5" maxPinDistance="17.513" maxRecommendedPinDistance="4" message="Place C_N5 beside its connected pin on the left side of U1, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+<CapacitorSeparatedFromChipPins hostComponentName="U1" capacitorName="C_DEC3" maxPinDistance="14.249" maxRecommendedPinDistance="4" message="Place C_DEC3 beside its connected pin on the left side of U1, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+<RailPathTooSpreadOut hostName="U1" pinName="B7" railType="ground" pathSpan="10.62" pathLength="11" message="Visible path from U1.B7 to ground spans 10.62 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U1" pinName="A23" railType="ground" pathSpan="12.62" pathLength="16.122" message="Visible path from U1.A23 to ground spans 12.62 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U_CHG" pinName="SYS" railType="ground" pathSpan="11.675" pathLength="20.357" message="Visible path from U_CHG.SYS to ground spans 11.68 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="SW_PWR" pinName="pin1" railType="ground" pathSpan="12.48" pathLength="24.19" message="Visible path from SW_PWR.pin1 to ground spans 12.48 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="J_SWD" pinName="VCC_0" railType="power" pathSpan="8.55" pathLength="11.05" message="Visible path from J_SWD.VCC_0 to power spans 8.55 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="SW_RESET" pinName="pin1" railType="power" pathSpan="9.5" pathLength="17.37" message="Visible path from SW_RESET.pin1 to power spans 9.50 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="SW_RESET" pinName="pin2" railType="ground" pathSpan="8.53" pathLength="11.53" message="Visible path from SW_RESET.pin2 to ground spans 8.53 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<InductorSeparatedFromChipPins hostComponentName="U_REG" inductorName="L_BUCK" maxPinDistance="11.912" maxRecommendedPinDistance="3" message="Place L_BUCK beside its two connected pins on the right side of U_REG so the connections can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<ResistorDividerSeparatedFromChip hostComponentName="U_REG" supplyResistorName="R_FB_TOP" groundResistorName="R_FB_BOTTOM" message="Place the divider R_FB_TOP / R_FB_BOTTOM beside its connected pin on the left side of U_REG. Both resistors are beyond the opposite chip edge. Keep supply above ground and make the tap connection direct, preserving values, symbols and all pin connections. Leave room for labels and reroute affected traces." />
+</SchematicPlacementIssues>

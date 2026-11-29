@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-11-29T11:59:31.916Z",
+  "builder": "tsci build --disable-parts-engine --pcb-png --svgs --glbs --3d-png --all-images",
+  "inputs": {
+    "sha256": "3b7c9b411304a9f41a47561843264928dc95bfe8635a63a705d3f4f19052e745",
+    "files": [
+      "bun.lock",
+      "imports/ABS07_32_768KHZ_9_T.tsx",
+      "imports/A_1N4148W.tsx",
+      "imports/BQ25185DLHR.tsx",
+      "imports/CL05A105KA5NQNC.tsx",
+      "imports/CL05B104KO5NNNC.tsx",
+      "imports/CL10A105KB8NNNC.tsx",
+      "imports/CL10A475KO8NNNC.tsx",
+      "imports/CPG135001S30.tsx",
+      "imports/EC11E15244B2.tsx",
+      "imports/FH34SRJ_10S_0_5SH_50_.tsx",
+      "imports/NRF52840_QIAA_R.tsx",
+      "imports/PCM12SMTR.tsx",
+      "imports/Q22FA12800025.tsx",
+      "imports/SKRPACE010.tsx",
+      "imports/TPD2EUSB30ADRTR.tsx",
+      "imports/TPS63802DLAR.tsx",
+      "imports/USB4105_GF_A.tsx",
+      "imports/manifest.json",
+      "index.tsx",
+      "left.circuit.tsx",
+      "package.json",
+      "right.circuit.tsx",
+      "src/BatteryPower.tsx",
+      "src/Display.tsx",
+      "src/Encoder.tsx",
+      "src/KeyCell.tsx",
+      "src/KeyboardHalf.tsx",
+      "src/LeftKeyboard.tsx",
+      "src/Nrf52840.tsx",
+      "src/Programming.tsx",
+      "src/RadioFrontend.tsx",
+      "src/RightKeyboard.tsx",
+      "src/UsbC.tsx",
+      "src/componentPlacement.ts",
+      "src/components.tsx",
+      "src/generated/mechanical-geometry.json",
+      "src/generated/nordic-config5-layout.json",
+      "src/generated/nrf-pins.json",
+      "src/mechanicalGeometry.ts",
+      "src/pinout.ts",
+      "src/routing/index.ts",
+      "src/routing/left-repairs.json",
+      "src/routing/left.json",
+      "src/routing/right-repairs.json",
+      "src/routing/right.json",
+      "src/schematicPlacement.ts",
+      "tsconfig.json"
+    ]
+  },
+  "results": {
+    "left": {
+      "elements": 6572,
+      "diagnostics": 0,
+      "pcbTraces": 930,
+      "vias": 245
+    },
+    "right": {
+      "elements": 6555,
+      "diagnostics": 0,
+      "pcbTraces": 923,
+      "vias": 235
+    }
+  },
+  "status": "ROUTED PROTOTYPE — hardware validation pending"
+}

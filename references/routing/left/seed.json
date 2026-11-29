@@ -1,0 +1,521 @@
+{
+  "traces": [
+    {
+      "net": "RF_ANT",
+      "layer": "bottom",
+      "width": 0.145,
+      "points": [
+        {
+          "x": 51.249942,
+          "y": 33.999998
+        },
+        {
+          "x": 50.9,
+          "y": 34.1
+        },
+        {
+          "x": 50.35,
+          "y": 34.1
+        },
+        {
+          "x": 49.95,
+          "y": 33.7653848
+        },
+        {
+          "x": 49.4484216,
+          "y": 33.7653848
+        },
+        {
+          "x": 48.5360216,
+          "y": 33.7673848
+        }
+      ],
+      "name": null
+    },
+    {
+      "net": "RF_50",
+      "layer": "bottom",
+      "width": 0.2,
+      "points": [
+        {
+          "x": 47.5160216,
+          "y": 33.7673848
+        },
+        {
+          "x": 46.5934362,
+          "y": 33.8108
+        },
+        {
+          "x": 46,
+          "y": 33.8108
+        },
+        {
+          "x": 46,
+          "y": 36.49
+        }
+      ],
+      "name": null
+    },
+    {
+      "net": "RF_TUNE",
+      "layer": "bottom",
+      "width": 0.2,
+      "points": [
+        {
+          "x": 46,
+          "y": 37.51
+        },
+        {
+          "x": 46,
+          "y": 40.49
+        }
+      ],
+      "name": null
+    },
+    {
+      "net": "RF_TUNE",
+      "layer": "bottom",
+      "width": 0.2,
+      "points": [
+        {
+          "x": 46,
+          "y": 39
+        },
+        {
+          "x": 45.51,
+          "y": 39
+        }
+      ],
+      "name": null
+    },
+    {
+      "net": "RF_FEED",
+      "layer": "bottom",
+      "width": 0.2,
+      "points": [
+        {
+          "x": 46,
+          "y": 41.51
+        },
+        {
+          "x": 46,
+          "y": 44
+        },
+        {
+          "x": 47,
+          "y": 45
+        },
+        {
+          "x": 47,
+          "y": 47.3
+        }
+      ],
+      "name": "T_ANT_FEED"
+    },
+    {
+      "net": "GND",
+      "layer": "bottom",
+      "width": 0.145,
+      "points": [
+        {
+          "x": 51.249942,
+          "y": 34.49987
+        },
+        {
+          "x": 50.9,
+          "y": 34.4
+        },
+        {
+          "x": 50.35,
+          "y": 34.4
+        },
+        {
+          "x": 49.965,
+          "y": 34.7853848
+        },
+        {
+          "x": 49.4484216,
+          "y": 34.785384799999996
+        },
+        {
+          "x": 46.5934362,
+          "y": 34.830799999999996
+        }
+      ],
+      "name": null
+    },
+    {
+      "net": "GND",
+      "layer": "bottom",
+      "width": 0.145,
+      "points": [
+        {
+          "x": 46.5934362,
+          "y": 34.830799999999996
+        },
+        {
+          "x": 46.5934362,
+          "y": 35.95
+        }
+      ],
+      "name": null
+    }
+  ],
+  "vias": [
+    {
+      "net": "GND",
+      "x": 46.5934362,
+      "y": 35.95,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.5,
+      "hole": 0.25,
+      "kind": "Through_500_250"
+    },
+    {
+      "net": "DCC",
+      "x": 56.499868,
+      "y": 35.750058,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "DEC4_6",
+      "x": 55.999996,
+      "y": 35.750058,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "GND",
+      "x": 55.49987,
+      "y": 35.750058,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "batterySenseEnable",
+      "x": 53.000002,
+      "y": 35.750058,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "displayPower",
+      "x": 52.499876,
+      "y": 35.750058,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "XL1",
+      "x": 56.750058,
+      "y": 34.999996,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "DEC3",
+      "x": 51.249942,
+      "y": 34.999996,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "XL2",
+      "x": 56.750058,
+      "y": 34.49987,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "displayMosi",
+      "x": 56.750058,
+      "y": 33.999998,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "displayCs",
+      "x": 56.750058,
+      "y": 32.499874,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "ROW0",
+      "x": 56.750058,
+      "y": 32.000002,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "VCC",
+      "x": 56.750058,
+      "y": 31.000004,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "VCC",
+      "x": 56.750058,
+      "y": 30.499878,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "DECUSB",
+      "x": 55.999996,
+      "y": 30.249942,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "ROW3",
+      "x": 54.999998,
+      "y": 30.249942,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "COL0",
+      "x": 54.499871999999996,
+      "y": 30.249942,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "RESET",
+      "x": 54,
+      "y": 30.249942,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "COL2",
+      "x": 53.499874,
+      "y": 30.249942,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "COL4",
+      "x": 53.000002,
+      "y": 30.249942,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "encoderA",
+      "x": 52.499876,
+      "y": 30.249942,
+      "from_layer": "bottom",
+      "to_layer": "inner2",
+      "diameter": 0.35,
+      "hole": 0.15,
+      "kind": "Micro_B_L3"
+    },
+    {
+      "net": "GND",
+      "x": 52.8,
+      "y": 31.8,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    },
+    {
+      "net": "GND",
+      "x": 52.8,
+      "y": 33,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    },
+    {
+      "net": "GND",
+      "x": 52.8,
+      "y": 34.2,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    },
+    {
+      "net": "GND",
+      "x": 54,
+      "y": 31.8,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    },
+    {
+      "net": "GND",
+      "x": 54,
+      "y": 33,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    },
+    {
+      "net": "GND",
+      "x": 54,
+      "y": 34.2,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    },
+    {
+      "net": "GND",
+      "x": 55.2,
+      "y": 31.8,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    },
+    {
+      "net": "GND",
+      "x": 55.2,
+      "y": 33,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    },
+    {
+      "net": "GND",
+      "x": 55.2,
+      "y": 34.2,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "diameter": 0.6,
+      "hole": 0.3,
+      "kind": "Thermal_600_300"
+    }
+  ],
+  "referenceZone": [
+    [
+      45.35,
+      44.0
+    ],
+    [
+      45.353118830315985,
+      44.06359836718217
+    ],
+    [
+      45.36244539171766,
+      44.12658641893168
+    ],
+    [
+      45.37789018278212,
+      44.18835969664748
+    ],
+    [
+      45.399304989101374,
+      44.24832539918724
+    ],
+    [
+      45.426484305607254,
+      44.3059080716248
+    ],
+    [
+      45.4591673086804,
+      44.3605551275464
+    ],
+    [
+      46.4591673086804,
+      45.8605551275464
+    ],
+    [
+      47.5408326913196,
+      45.1394448724536
+    ],
+    [
+      46.65,
+      43.8031958354742
+    ],
+    [
+      46.65,
+      35.8
+    ],
+    [
+      45.35,
+      35.8
+    ],
+    [
+      45.35,
+      44.0
+    ]
+  ],
+  "stackup": "4-layer 1+2+1 HDI, 0.15/0.35 mm copper-filled/capped B-L3 microvias"
+}

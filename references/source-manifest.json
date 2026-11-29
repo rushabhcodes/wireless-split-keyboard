@@ -1,0 +1,64 @@
+{
+  "checkedOn": "2026-11-28",
+  "mechanical": {
+    "repository": "db-ok/SofleChocWireless",
+    "commit": "aae7cc0ac5ca563dab8222320ae8749ed1911e56",
+    "license": "MIT",
+    "use": "Outline, switch and encoder anchors, mounting drills only. No controller/display boards or copper imported."
+  },
+  "researchOnly": [
+    {
+      "repository": "curbol/temporal",
+      "commit": "4d35d518220b0a712757711708d3797d40151d52",
+      "license": "CERN-OHL-P-2.0",
+      "copiedFiles": false
+    },
+    {
+      "repository": "cupcake08/Rift",
+      "commit": "2ac97be22a432acaa47238d5dd636600ae5f6372",
+      "license": "CERN-OHL-S-2.0",
+      "copiedFiles": false
+    },
+    {
+      "repository": "dnlbauer/corax-keyboard",
+      "commit": "7e01724621f12f1c1099f78c978bcb6aca19b795",
+      "license": "MIT",
+      "copiedFiles": false
+    }
+  ],
+  "firmware": {
+    "repository": "zmkfirmware/zmk",
+    "commit": "4de313367288aad5aeaa1243890e40dc813f7008",
+    "license": "MIT",
+    "use": "Target runtime, custom board definitions authored here"
+  },
+  "footprints": [
+    {
+      "source": "https://github.com/KiCad/kicad-footprints/blob/master/Package_DFN_QFN.pretty/Nordic_AQFN-73-1EP_7x7mm_P0.5mm.kicad_mod",
+      "file": "nrf-qiaa.kicad_mod",
+      "license": "CC-BY-SA-4.0 with KiCad library exception",
+      "use": "Independent physical terminal position audit; runtime MCU is imported from JLCPCB C190794",
+      "sha256": "57e82bfefc150818be6f53b2d2fb94aa2637c65198ab02a65c1337955b598ebf"
+    },
+    {
+      "source": "https://github.com/KiCad/kicad-symbols/blob/master/MCU_Nordic.lib",
+      "file": "nrf-symbol.lib",
+      "license": "CC-BY-SA-4.0 with KiCad library exception",
+      "use": "Physical pin identifiers only",
+      "sha256": "16f898f39f93b6361b409a421e23a0fe01384c82f6253e7a2d989cd5c9841b75"
+    },
+    {
+      "source": "JLCPCB/EasyEDA through tsci import C<number> --lcsc",
+      "files": "imports/*.tsx",
+      "use": "Individual components, with catalog IDs and reviewed corrections in imports/README.md and imports/manifest.json; never assembled boards"
+    }
+  ],
+  "manufacturerLayout": {
+    "source": "https://nsscprodmedia.blob.core.windows.net/prod/software-and-other-downloads/reference-layouts/nrf52840/nrf52840-qiaa-reference-layout-1_3.zip",
+    "version": "1.3",
+    "configuration": 5,
+    "placementRevision": 15907,
+    "use": "Individual support-part anchors only, subsequently adjusted for imported courtyard clearances; no board import",
+    "zipSha256": "e1dab5548c08e59537d615bc2dfd64a11a20d55f97cb839699b70c6d54faa370"
+  }
+}

@@ -1,0 +1,14 @@
+Item,Quantity per complete keyboard,Selection,Status
+Left PCB,1,Custom tscircuit left board,Unrouted engineering draft
+Right PCB,1,Custom tscircuit right board,Unrouted engineering draft
+Raw memory LCD panel,2,Sharp LS011B7DH03,Raw glass/FPC only; stock and cable/retention fit unconfirmed
+Protected LiPo cell,2,Adafruit 1578 500mAh sizing candidate,Final supplier/polarity/fit not selected
+Battery thermistor,2,10k ohm B25/85 3435K NTC,Must be physically attached to cell; exact part not selected
+Key switches,58,Kailh Choc V1 compatible,Exact force/variant not selected
+Keycaps,58,Choc V1 compatible,Profile/size/legends not selected
+Encoder knobs,2,6mm D-shaft compatible,Height and fit not validated
+Case base,2,Generated FIT-TEST STL,Unprinted; not a released enclosure
+Switch plate,2,Generated FIT-TEST STL,Unprinted; retention and stack height not validated
+Display supports and FPC retention,2,To be designed,Not released
+Fasteners and inserts,1 set,To be selected after fit testing,Mounting centers fixed; actual hardware/retention not validated
+PCB-mounted components,2 half-board sets,See each BOM-DRAFT.csv,Do not double-count encoders and sockets already in PCB BOM

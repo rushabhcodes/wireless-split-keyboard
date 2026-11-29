@@ -1,0 +1,36 @@
+{
+  "source": {
+    "repository": "https://github.com/db-ok/SofleChocWireless",
+    "commit": "aae7cc0ac5ca563dab8222320ae8749ed1911e56",
+    "path": "references/sofle/SofleChocWireless/PCB/SofleKeyboard.kicad_pcb",
+    "sha256": "964f6b59aea47d0e176df85e988f49b1aaf0e979d4355a30294ad7e566d54799",
+    "license": "MIT",
+    "originKiCadMm": [
+      153.7850905,
+      90.875
+    ],
+    "axes": "right: x=X-originX,y=originY-Y; left: mirror x. tscircuit rotations are CCW.",
+    "arcChordToleranceMm": 0.005
+  },
+  "halves": {
+    "left": {
+      "switchStemCount": 29,
+      "mountingHoleCount": 7,
+      "maxAnchorErrorMm": 2.5121479338940403e-15,
+      "outlineVerticesEqual": true,
+      "pcbMeshWatertight": true,
+      "plateMeshWatertight": true,
+      "baseMeshWatertight": true
+    },
+    "right": {
+      "switchStemCount": 29,
+      "mountingHoleCount": 7,
+      "maxAnchorErrorMm": 2.5121479338940403e-15,
+      "outlineVerticesEqual": true,
+      "pcbMeshWatertight": true,
+      "plateMeshWatertight": true,
+      "baseMeshWatertight": true
+    }
+  },
+  "enclosureStatus": "FIT TEST ONLY \u2014 component/battery/FPC clearance not released"
+}

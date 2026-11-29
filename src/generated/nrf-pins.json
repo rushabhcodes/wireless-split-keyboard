@@ -1,0 +1,298 @@
+{
+  "A8": {
+    "pin": 1,
+    "name": "AIN7/P0.31"
+  },
+  "A10": {
+    "pin": 2,
+    "name": "AIN5/P0.29"
+  },
+  "A12": {
+    "pin": 3,
+    "name": "AIN0/P0.02"
+  },
+  "A14": {
+    "pin": 4,
+    "name": "P1.15"
+  },
+  "A16": {
+    "pin": 5,
+    "name": "P1.13"
+  },
+  "A18": {
+    "pin": 6,
+    "name": "DEC2"
+  },
+  "A20": {
+    "pin": 7,
+    "name": "P1.10"
+  },
+  "A22": {
+    "pin": 8,
+    "name": "VDD"
+  },
+  "A23": {
+    "pin": 9,
+    "name": "XC2"
+  },
+  "B1": {
+    "pin": 10,
+    "name": "VDD"
+  },
+  "B3": {
+    "pin": 11,
+    "name": "DCC"
+  },
+  "B5": {
+    "pin": 12,
+    "name": "DEC4"
+  },
+  "B7": {
+    "pin": 13,
+    "name": "VSS"
+  },
+  "B9": {
+    "pin": 14,
+    "name": "AIN6/P0.30"
+  },
+  "B11": {
+    "pin": 15,
+    "name": "AIN4/P0.28"
+  },
+  "B13": {
+    "pin": 16,
+    "name": "AIN1/P0.03"
+  },
+  "B15": {
+    "pin": 17,
+    "name": "P1.14"
+  },
+  "B17": {
+    "pin": 18,
+    "name": "P1.12"
+  },
+  "B19": {
+    "pin": 19,
+    "name": "P1.11"
+  },
+  "B24": {
+    "pin": 20,
+    "name": "XC1"
+  },
+  "C1": {
+    "pin": 21,
+    "name": "DEC1"
+  },
+  "D2": {
+    "pin": 22,
+    "name": "XL1/P0.00"
+  },
+  "D23": {
+    "pin": 23,
+    "name": "DEC3"
+  },
+  "E24": {
+    "pin": 24,
+    "name": "DEC6"
+  },
+  "F2": {
+    "pin": 25,
+    "name": "XL2/P0.01"
+  },
+  "F23": {
+    "pin": 26,
+    "name": "VSS_PA"
+  },
+  "G1": {
+    "pin": 27,
+    "name": "P0.26"
+  },
+  "H2": {
+    "pin": 28,
+    "name": "P0.27"
+  },
+  "H23": {
+    "pin": 29,
+    "name": "ANT"
+  },
+  "J1": {
+    "pin": 30,
+    "name": "AIN2/P0.04"
+  },
+  "J24": {
+    "pin": 31,
+    "name": "NFC2/P0.10"
+  },
+  "K2": {
+    "pin": 32,
+    "name": "AIN3/P0.05"
+  },
+  "L1": {
+    "pin": 33,
+    "name": "P0.06"
+  },
+  "L24": {
+    "pin": 34,
+    "name": "NFC1/P0.09"
+  },
+  "M2": {
+    "pin": 35,
+    "name": "TRACECLK/P0.07"
+  },
+  "N1": {
+    "pin": 36,
+    "name": "P0.08"
+  },
+  "N24": {
+    "pin": 37,
+    "name": "DEC5"
+  },
+  "P2": {
+    "pin": 38,
+    "name": "P1.08"
+  },
+  "P23": {
+    "pin": 39,
+    "name": "P1.07"
+  },
+  "R1": {
+    "pin": 40,
+    "name": "TRACEDATA3/P1.09"
+  },
+  "R24": {
+    "pin": 41,
+    "name": "P1.06"
+  },
+  "T2": {
+    "pin": 42,
+    "name": "TRACEDATA2/P0.11"
+  },
+  "T23": {
+    "pin": 43,
+    "name": "P1.05"
+  },
+  "U1": {
+    "pin": 44,
+    "name": "TRACEDATA1/P0.12"
+  },
+  "U24": {
+    "pin": 45,
+    "name": "P1.04"
+  },
+  "V23": {
+    "pin": 46,
+    "name": "P1.03"
+  },
+  "W1": {
+    "pin": 47,
+    "name": "VDD"
+  },
+  "W24": {
+    "pin": 48,
+    "name": "P1.02"
+  },
+  "Y2": {
+    "pin": 49,
+    "name": "VDDH"
+  },
+  "Y23": {
+    "pin": 50,
+    "name": "P1.01"
+  },
+  "AA24": {
+    "pin": 51,
+    "name": "SWDCLK"
+  },
+  "AB2": {
+    "pin": 52,
+    "name": "DCCH"
+  },
+  "AC5": {
+    "pin": 53,
+    "name": "DECUSB"
+  },
+  "AC9": {
+    "pin": 54,
+    "name": "P0.14"
+  },
+  "AC11": {
+    "pin": 55,
+    "name": "P0.16"
+  },
+  "AC13": {
+    "pin": 56,
+    "name": "P0.18/~RESET"
+  },
+  "AC15": {
+    "pin": 57,
+    "name": "P0.19"
+  },
+  "AC17": {
+    "pin": 58,
+    "name": "P0.21"
+  },
+  "AC19": {
+    "pin": 59,
+    "name": "P0.23"
+  },
+  "AC21": {
+    "pin": 60,
+    "name": "P0.25"
+  },
+  "AD2": {
+    "pin": 61,
+    "name": "VBUS"
+  },
+  "AD4": {
+    "pin": 62,
+    "name": "D-"
+  },
+  "AD6": {
+    "pin": 63,
+    "name": "D+"
+  },
+  "AD8": {
+    "pin": 64,
+    "name": "P0.13"
+  },
+  "AD10": {
+    "pin": 65,
+    "name": "P0.15"
+  },
+  "AD12": {
+    "pin": 66,
+    "name": "P0.17"
+  },
+  "AD14": {
+    "pin": 67,
+    "name": "VDD"
+  },
+  "AD16": {
+    "pin": 68,
+    "name": "P0.20"
+  },
+  "AD18": {
+    "pin": 69,
+    "name": "P0.22"
+  },
+  "AD20": {
+    "pin": 70,
+    "name": "P0.24"
+  },
+  "AD22": {
+    "pin": 71,
+    "name": "TRACEDATA0/P1.00"
+  },
+  "AD23": {
+    "pin": 72,
+    "name": "VDD"
+  },
+  "EP": {
+    "pin": 73,
+    "name": "VSS"
+  },
+  "AC24": {
+    "pin": 74,
+    "name": "SWDIO"
+  }
+}

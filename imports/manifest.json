@@ -1,0 +1,159 @@
+{
+  "tool": "@tscircuit/cli 0.1.2491",
+  "date": "2026-11-29",
+  "parts": [
+    {
+      "jlcpcb": "C179635",
+      "mpn": "ABS07-32.768KHZ-9-T",
+      "file": "imports/ABS07_32_768KHZ_9_T.tsx",
+      "command": "tsci import C179635 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C179635",
+      "sha256": "466ad64f2780a46cc909b386cb42f9bef14bf90fdbd8278ef4b28e207385bd28",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C81598",
+      "mpn": "1N4148W",
+      "file": "imports/A_1N4148W.tsx",
+      "command": "tsci import C81598 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C81598",
+      "sha256": "0e3eb8642a46d20bbce42f8ac83ffaa6d0435932b88b9f028c1f103dfc248b11",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C19725033",
+      "mpn": "BQ25185DLHR",
+      "file": "imports/BQ25185DLHR.tsx",
+      "command": "tsci import C19725033 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C19725033",
+      "sha256": "25c45d9b2b37fa7547d1f132af03bf004408bbaa83cffa673ba571a07a128888",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C52923",
+      "mpn": "CL05A105KA5NQNC",
+      "file": "imports/CL05A105KA5NQNC.tsx",
+      "command": "tsci import C52923 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C52923",
+      "sha256": "78054566fa224869ca2e00b814c5220f9dc4089eb56a245fd9667c93dc6992ad",
+      "selectedInCurrentBoards": false
+    },
+    {
+      "jlcpcb": "C1525",
+      "mpn": "CL05B104KO5NNNC",
+      "file": "imports/CL05B104KO5NNNC.tsx",
+      "command": "tsci import C1525 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C1525",
+      "sha256": "d385471607820e1900a640893041e3febdb2c19206b3eef02c670909c1521148",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "file": "imports/CL10A105KB8NNNC.tsx",
+      "command": "tsci import C15849 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C15849",
+      "sha256": "d160dee951caf81a134702fb17d45986800ef8f2d0f5b489e6abc43c4be88152",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C19666",
+      "mpn": "CL10A475KO8NNNC",
+      "file": "imports/CL10A475KO8NNNC.tsx",
+      "command": "tsci import C19666 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C19666",
+      "sha256": "bfb5342b9f261913c4133709096b24633af4e54210070cc911a5b2e3792e6605",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C5333465",
+      "mpn": "CPG135001S30",
+      "file": "imports/CPG135001S30.tsx",
+      "command": "tsci import C5333465 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C5333465",
+      "sha256": "ba34fd1677d6deb18c2a07fedaa9b7465ae677ede9419692040228228a1475ef",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C470754",
+      "mpn": "EC11E15244B2",
+      "file": "imports/EC11E15244B2.tsx",
+      "command": "tsci import C470754 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C470754",
+      "sha256": "fe9d1b1b9679cb21513e21d70ce38e7159a0b8153d8b7b6947ab662dfd7b6b63",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C324723",
+      "mpn": "FH34SRJ-10S-0.5SH(50)",
+      "file": "imports/FH34SRJ_10S_0_5SH_50_.tsx",
+      "command": "tsci import C324723 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C324723",
+      "sha256": "11629a2ea9193e87cc64531738665ab1552726cdaab5782a3c2eab498d8bac21",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C190794",
+      "mpn": "NRF52840-QIAA-R",
+      "file": "imports/NRF52840_QIAA_R.tsx",
+      "command": "tsci import C190794 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C190794",
+      "sha256": "e41a2fb3fb8d0824c2991c20142b0ddfd690b0befa85d0935517fc42ef57334e",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C221841",
+      "mpn": "PCM12SMTR",
+      "file": "imports/PCM12SMTR.tsx",
+      "command": "tsci import C221841 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C221841",
+      "sha256": "096340f2b70b315a9737533cbf7db40aaaec5288c70c70fc85e84cbb8f0ff77d",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C187794",
+      "mpn": "Q22FA12800025",
+      "file": "imports/Q22FA12800025.tsx",
+      "command": "tsci import C187794 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C187794",
+      "sha256": "df8e2ee4a88bb67d87145490e80c38ed4abb29a9ae3b702239dc1fb67f5ace30",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C139797",
+      "mpn": "SKRPACE010",
+      "file": "imports/SKRPACE010.tsx",
+      "command": "tsci import C139797 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C139797",
+      "sha256": "72db6818ac24e0cb5a15e9d8657bad6ff4ca686c46bbd169c8d72622ad04f884",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C94934",
+      "mpn": "TPD2EUSB30ADRTR",
+      "file": "imports/TPD2EUSB30ADRTR.tsx",
+      "command": "tsci import C94934 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C94934",
+      "sha256": "826deecfac9fc5963112e4c60b0f1536f89cbce7c988c1031e159410c6694f21",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C2845237",
+      "mpn": "TPS63802DLAR",
+      "file": "imports/TPS63802DLAR.tsx",
+      "command": "tsci import C2845237 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C2845237",
+      "sha256": "4831bc44e5fa7ca3c3657af8f7bbe0f411ce3a89b2a14cfa30b8011413cf66d5",
+      "selectedInCurrentBoards": true
+    },
+    {
+      "jlcpcb": "C3020560",
+      "mpn": "USB4105-GF-A",
+      "file": "imports/USB4105_GF_A.tsx",
+      "command": "tsci import C3020560 --lcsc",
+      "catalog": "https://jlcpcb.com/partdetail/C3020560",
+      "sha256": "ca6028a752ff5dca7a54cfe70e26da95c660f4d604a55c920a8979aa77b3d11d",
+      "selectedInCurrentBoards": true
+    }
+  ]
+}

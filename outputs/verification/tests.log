@@ -1,0 +1,31 @@
+bun test v1.3.3 (274e01c7)
+
+tests/keyboard.test.ts:
+(pass) left: 29 sockets, 30 diodes and one bare MCU [23.00ms]
+(pass) left: actual switch drills match locked source anchors [6.00ms]
+(pass) left: all thirty matrix positions have COL → switch → diode → ROW [26.00ms]
+(pass) left: QIAA power configuration protects internal regulator nodes [12.00ms]
+(pass) left: raw ten-contact LCD pinout and two USB orientations [48.00ms]
+(pass) left: source compiles without unsupported properties or disconnected selectors [1.00ms]
+(pass) left: default output is routed with HDI escapes and ground planes [15.00ms]
+(pass) right: 29 sockets, 30 diodes and one bare MCU [1.00ms]
+(pass) right: actual switch drills match locked source anchors [4.00ms]
+(pass) right: all thirty matrix positions have COL → switch → diode → ROW [18.00ms]
+(pass) right: QIAA power configuration protects internal regulator nodes [12.00ms]
+(pass) right: raw ten-contact LCD pinout and two USB orientations [47.00ms]
+(pass) right: source compiles without unsupported properties or disconnected selectors [1.00ms]
+(pass) right: default output is routed with HDI escapes and ground planes [15.00ms]
+(pass) mirror preserves 58 source stems and seven mounting drill centers per half
+(pass) GPIOs are unique and do not consume crystal, reset or NFC pins
+(pass) left: imported MCU places every physical terminal in the audited bottom-side frame [12.00ms]
+(pass) left: imported socket contact holes align with Kailh's switch-centered pattern [9.00ms]
+(pass) left: compiled components retain JLCPCB IDs and crystal loading
+(pass) right: imported MCU places every physical terminal in the audited bottom-side frame [10.00ms]
+(pass) right: imported socket contact holes align with Kailh's switch-centered pattern [7.00ms]
+(pass) right: compiled components retain JLCPCB IDs and crystal loading
+(pass) selected supplier manifest matches the component IDs emitted for both boards [54.00ms]
+
+ 23 pass
+ 0 fail
+ 1477 expect() calls
+Ran 23 tests across 1 file. [509.00ms]

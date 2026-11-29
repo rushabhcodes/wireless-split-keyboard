@@ -1,0 +1,8 @@
+if BOARD_CUSTOM_SOFLE_LEFT || BOARD_CUSTOM_SOFLE_RIGHT
+config ZMK_KEYBOARD_NAME
+    default "Custom Sofle"
+config ZMK_SPLIT
+    default y
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y if BOARD_CUSTOM_SOFLE_LEFT
+endif

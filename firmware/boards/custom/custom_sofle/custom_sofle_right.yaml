@@ -1,0 +1,14 @@
+identifier: custom_sofle_right/nrf52840
+name: Custom Sofle right
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+ram: 256
+flash: 1024
+supported:
+  - gpio
+  - spi
+  - adc
+  - usb_device
+  - ble

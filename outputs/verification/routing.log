@@ -1,0 +1,10 @@
+left native shorts 0 clearances 0 outside 0 keepouts 0 open nets 0
+RF reference gap 0.0 mm2
+Checking left Gerber copper
+No shorts detected in keyboard.circuit.json
+
+right native shorts 0 clearances 0 outside 0 keepouts 0 open nets 0
+RF reference gap 0.0 mm2
+Checking right Gerber copper
+No shorts detected in keyboard.circuit.json
+
