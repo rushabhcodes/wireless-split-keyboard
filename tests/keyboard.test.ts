@@ -168,7 +168,7 @@ for(const half of ['left','right'] as const) {
  test(`${half}: compiled components retain JLCPCB IDs and crystal loading`,()=>{
   expect(source('U1').supplier_part_numbers.jlcpcb).toEqual(['C190794'])
   expect(source('SW1').supplier_part_numbers.jlcpcb).toEqual(['C5333465'])
-  expect(source('ENC1').supplier_part_numbers.jlcpcb).toEqual(['C470754'])
+  expect(source('ENC1').supplier_part_numbers.jlcpcb).toEqual(['C18164806'])
   expect(source('D1').supplier_part_numbers.jlcpcb).toEqual(['C81598'])
   expect(source('Y_HF').supplier_part_numbers.jlcpcb).toEqual(['C187794'])
   expect(source('Y_LF').supplier_part_numbers.jlcpcb).toEqual(['C179635'])
