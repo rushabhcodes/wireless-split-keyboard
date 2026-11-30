@@ -2,7 +2,9 @@
 import { jscadPlanner as cad, type Color, type Vector3D } from 'jscad-planner'
 
 export const mechanical = {
-  keycap: { width:17.5, depth:16.5, height:3.8, centerZ:10, maximumTravel:3.5 },
+  // KLP's underside seating land is Z=2.7; Choc plunger top is Z=8.8.
+  // Include 0.02 mm visual contact allowance for the reduced mesh.
+  keycap: { width:17.5, depth:16.5, modelOffsetZ:6.12, bodyBottomZ:7.42, nominalTravel:3, maximumTravel:3.5 },
   encoder: { bodyHeight:6.5, shaftLength:15, shaftDiameter:6, maximumPush:.8 },
   knob: { radius:7, height:10, centerZ:19, boreRadius:3.1, boreDepth:9 },
   battery: { width:29, depth:36, height:4.75, centerZ:-6.625 },

@@ -15,7 +15,7 @@ if (await cli.exited !== 0) throw new Error('tsci build failed')
 for (const half of ['left', 'right']) {
   const folder = `dist/${half}`
   const json = JSON.parse(await readFile(`${folder}/circuit.json`, 'utf8'))
-  const errors = json.filter((element: { type: string }) => element.type.includes('error'))
+  const errors = json.filter((element: { type: string }) => /error|warning/.test(element.type))
   if (errors.length) throw new Error(`${half}: ${errors.length} native diagnostics`)
   console.log(`${half}: generating 4096px board textures`)
   const glb = new Uint8Array(await convertCircuitJsonToGltf(json, {

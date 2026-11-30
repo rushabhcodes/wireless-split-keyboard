@@ -20,7 +20,7 @@ const regulatorParts:PassiveSpec[]=[
  {ref:'C_REG_IN',kind:'C',value:'10uF',from:'SYS',to:'GND',dx:0,dy:3,footprint:'0603'},
  {ref:'C_REG_OUT1',kind:'C',value:'22uF',from:'VCC',to:'GND',dx:0,dy:-3,footprint:'0805'},
  {ref:'C_REG_OUT2',kind:'C',value:'22uF',from:'VCC',to:'GND',dx:-4,dy:-5.5,footprint:'0805'},
- {ref:'L_BUCK',kind:'L',value:'0.47uH',from:'SW_NODE1',to:'SW_NODE2',dx:3.5,dy:0,footprint:<footprint><smtpad shape="rect" pcbX={-1.55} pcbY={0} width={1.2} height={3.8} portHints={['pin1']}/><smtpad shape="rect" pcbX={1.55} pcbY={0} width={1.2} height={3.8} portHints={['pin2']}/></footprint>,mpn:'XFL4015-471MEC'},
+ {ref:'L_BUCK',kind:'L',value:'0.47uH',from:'SW_NODE1',to:'SW_NODE2',dx:3.5,dy:0,footprint:<footprint><smtpad shape="rect" pcbX={-1.55} pcbY={0} width={1.2} height={3.8} portHints={['pin1']}/><smtpad shape="rect" pcbX={1.55} pcbY={0} width={1.2} height={3.8} portHints={['pin2']}/><courtyardrect width={4.4} height={4.0}/></footprint>,mpn:'XFL4015-471MEC'},
  {ref:'R_FB_TOP',kind:'R',value:'453k',from:'VCC',to:'REG_FB',dx:-3,dy:1},
  {ref:'R_FB_BOTTOM',kind:'R',value:'91k',from:'REG_FB',to:'GND',dx:-3,dy:-1},
  {ref:'R_REG_EN',kind:'R',value:'1M',from:'REG_EN',to:'GND',dx:-3,dy:-3},
@@ -43,7 +43,7 @@ export function BatteryPower({half}:{half:Half}) {
   schX={45} schY={-34} schSectionName="charger" schWidth={2.15} schHeight={1.4}
   connections={{pin1:'net.SYS',pin2:'net.VBAT',pin3:'net.CH_STAT2',pin4:'net.GND',pin5:'net.GND',pin6:'net.BAT_NTC',pin7:'net.CH_ILIM',pin8:'net.CH_ISET',pin9:'net.CH_STAT1',pin10:'net.VBUS',pin11:'net.GND'}}/>
  <Passives half={half} anchor="U_CHG" section="charger" specs={chargerParts} schX={51} schY={-30}/>
- <chip name="J_NTC" cadModel={{jscad:ntcWireCadModel}} footprint="pinrow2_p2.54mm" pinLabels={{pin1:'TS',pin2:'GND'}} schPinArrangement={{topSide:[1],bottomSide:[2]}}
+ <connector name="J_NTC" pinCount={2} doNotPlace cadModel={{jscad:ntcWireCadModel}} footprint="pinrow2_p2.54mm" pinLabels={{pin1:'TS',pin2:'GND'}} schPinArrangement={{topSide:[1],bottomSide:[2]}}
   {...pcbProps(offsetPlacement(half,'J_NTC','U_CHG',8,2))} schX={53} schY={-38} schSectionName="charger"
   connections={{TS:'net.BAT_NTC',GND:'net.GND'}} />
  <TPS63802DLAR name="U_REG" {...pcbProps(placement(half,'U_REG',{x:-47,y:1,rotation:0,side:'bottom'}))}

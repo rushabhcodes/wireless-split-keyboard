@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "repository": "https://github.com/braindefender/KLP-Lame-Keycaps",
+      "revision": "8e4b89b484cafe3bcaced6b459a4e29660991a40",
+      "path": "STL/Choc Stem + Choc Size/Choc_Stem_Choc_Size_Normal.stl",
+      "url": "https://raw.githubusercontent.com/braindefender/KLP-Lame-Keycaps/8e4b89b484cafe3bcaced6b459a4e29660991a40/STL/Choc%20Stem%20%2B%20Choc%20Size/Choc_Stem_Choc_Size_Normal.stl",
+      "sha256": "2e4110f314d848bbacc23585e3002b648e5eb094501d98d206db821867381a53",
+      "license": "CC-BY-SA-4.0",
+      "author": "Nikita Shirokov (braindefender)",
+      "reducedTriangles": 6000,
+      "maximumVertexSurfaceErrorMm": 0.015667
+    },
+    {
+      "repository": "https://github.com/braindefender/KLP-Lame-Keycaps",
+      "revision": "8e4b89b484cafe3bcaced6b459a4e29660991a40",
+      "path": "STL/Choc Stem + Choc Size/Choc_Stem_Choc_Size_Normal_Homing.stl",
+      "url": "https://raw.githubusercontent.com/braindefender/KLP-Lame-Keycaps/8e4b89b484cafe3bcaced6b459a4e29660991a40/STL/Choc%20Stem%20%2B%20Choc%20Size/Choc_Stem_Choc_Size_Normal_Homing.stl",
+      "sha256": "ef7c5c9940daf78d8a8fd95efc2a9772a37394e26b74d56319f4b5b7609ea441",
+      "license": "CC-BY-SA-4.0",
+      "author": "Nikita Shirokov (braindefender)",
+      "reducedTriangles": 6000,
+      "maximumVertexSurfaceErrorMm": 0.014908
+    },
+    {
+      "repository": "https://github.com/braindefender/KLP-Lame-Keycaps",
+      "revision": "8e4b89b484cafe3bcaced6b459a4e29660991a40",
+      "path": "STL/Choc Stem + Choc Size/Choc_Stem_Choc_Size_Thumb.stl",
+      "url": "https://raw.githubusercontent.com/braindefender/KLP-Lame-Keycaps/8e4b89b484cafe3bcaced6b459a4e29660991a40/STL/Choc%20Stem%20%2B%20Choc%20Size/Choc_Stem_Choc_Size_Thumb.stl",
+      "sha256": "20e8239ce4836e22906220a39ae17a55e584107240a0b00571f4132b9e26054c",
+      "license": "CC-BY-SA-4.0",
+      "author": "Nikita Shirokov (braindefender)",
+      "reducedTriangles": 6000,
+      "maximumVertexSurfaceErrorMm": 0.014908
+    },
+    {
+      "repository": "https://github.com/karnadii/sharp_memory_display_breakout",
+      "revision": "029079672132b775a24bccd19b4fac88c1fcdd0f",
+      "path": "lib/3d/memory display v1.step",
+      "url": "https://raw.githubusercontent.com/karnadii/sharp_memory_display_breakout/029079672132b775a24bccd19b4fac88c1fcdd0f/lib/3d/memory%20display%20v1.step",
+      "sha256": "29906e0e82b64b2708af2f56d64e7a602bf60c53ff36f6e025675f24daa12c8a",
+      "license": "CERN-OHL-P-2.0",
+      "author": "karnadii",
+      "changes": "Raw panel only, portrait orientation, corrected active-area and aperture datum, display materials; no PCB included. Original 5.5 mm tip retained; finished thickness corrected to 0.30 mm and gently bent into the top connector."
+    },
+    {
+      "repository": "https://github.com/braindefender/KLP-Lame-Keycaps",
+      "revision": "8e4b89b484cafe3bcaced6b459a4e29660991a40",
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/braindefender/KLP-Lame-Keycaps/8e4b89b484cafe3bcaced6b459a4e29660991a40/LICENSE",
+      "sha256": "e3654317996996f183465da38d33f0d797f41e12fbb541b9974d138ae5504da8"
+    },
+    {
+      "repository": "https://github.com/karnadii/sharp_memory_display_breakout",
+      "revision": "029079672132b775a24bccd19b4fac88c1fcdd0f",
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/karnadii/sharp_memory_display_breakout/029079672132b775a24bccd19b4fac88c1fcdd0f/LICENSE",
+      "sha256": "b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805"
+    }
+  ],
+  "changes": "Keycaps tessellated to 6000 triangles, recolored, no scaling. Embedded GLB vertices use millimeters."
+}

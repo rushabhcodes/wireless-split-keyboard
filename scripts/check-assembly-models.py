@@ -12,22 +12,32 @@ folder = root / f'outputs/{half}'
 model = GlbGeometry(folder / 'keyboard-placement.glb')
 board = BoardModel(folder / 'keyboard.circuit.json')
 keys = json.loads((root / 'src/generated/mechanical-geometry.json').read_text())['halves'][half]['keys']
+catalog = json.loads((root / 'src/models/catalog.json').read_text())
 measurements = []
 caps = []
 for key in keys:
     switch = model.vertices(key['reference'] + '_KEY')
     cap = model.vertices(key['reference'] + '_CAP')
     centers = [(vertices.min(axis=0) + vertices.max(axis=0))[:2] / 2 for vertices in [switch, cap]]
-    error = max(np.linalg.norm(center - [key['x'], key['y']]) for center in centers)
+    error = np.linalg.norm(centers[0] - [key['x'], key['y']])
     assert error < .002, (key['reference'], error)
+    assert np.linalg.norm(centers[1]-[key['x'],key['y']]) < .02
     assert abs(switch[:, 2].min() + 2.2) < .002
     assert abs(switch[:, 2].max() - 8.8) < .002
     flange = switch[abs(switch[:, 2] - 3.0) < .002, :2] - [key['x'], key['y']]
     angle = (key['rotation'] + 180) * np.pi / 180
     local = flange @ np.array([[np.cos(angle),-np.sin(angle)],[np.sin(angle),np.cos(angle)]])
     assert np.allclose(local.max(axis=0)-local.min(axis=0), [15,15], atol=.003)
-    assert abs(cap[:, 2].min() - 8.1) < .002
-    assert abs(cap[:, 2].max() - 11.9) < .002
+    profile = 'thumb' if key['row']==4 else 'homing' if key['row']==2 and key['column']==3 else 'normal'
+    color = 'blue' if key['row']==4 else 'ivory'
+    bounds = np.array(catalog[f'keycap-{profile}-{color}']['bounds'])
+    assert np.allclose([cap[:,2].min(),cap[:,2].max()],bounds[:,2]+6.12,atol=.002)
+    angle = key['rotation']*np.pi/180
+    stems = cap[cap[:,2]<7.37,:2]-[key['x'],key['y']]
+    stems = stems @ np.array([[np.cos(angle),-np.sin(angle)],[np.sin(angle),np.cos(angle)]])
+    for sign in [-1,1]:
+        prong = stems[stems[:,0]*sign>0]
+        assert np.allclose((prong.min(0)+prong.max(0))/2,[sign*2.85,0],atol=.03)
     caps.append(MultiPoint(cap[:, :2]).convex_hull)
     measurements.append({'ref': key['reference'], 'stemCenterErrorMm': round(float(error), 6)})
 minimum_gap = min(a.distance(b) for i, a in enumerate(caps) for b in caps[i+1:])
@@ -36,7 +46,7 @@ plate = model.vertices('CASE_PLATE')
 assert np.any(abs(plate[:, 2] - 3.0) < .002)
 glass = model.vertices('LCD_GLASS')
 assert np.allclose(glass.max(axis=0) - glass.min(axis=0), [14, 32, .745], atol=.002)
-for name in ['LCD_ACTIVE', 'LCD_FLEX', 'ENC1_KNOB', 'BATTERY_CELL', 'J_USB', 'J_LCD', 'J_NTC', 'SW_PWR', 'SW_RESET']:
+for name in ['LCD_ACTIVE', 'LCD_FLEX', 'ENC1_KNOB', 'BATTERY_CELL', 'J_USB', 'J_LCD', 'J_NTC_WIRES', 'SW_PWR', 'SW_RESET']:
     model.vertices(name)
 connector = model.vertices('J_BAT')
 tips = connector[connector[:, 2] > connector[:, 2].max() - .001, :2]
@@ -54,6 +64,7 @@ report = {'passed': True, 'topSwitches': measurements, 'keycaps': len(caps),
           'rawGlassEnvelopeMm': [14, 32, .745],
           'glbSha256': hashlib.sha256(model.raw).hexdigest(),
           'circuitJsonSha256': hashlib.sha256((folder / 'keyboard.circuit.json').read_bytes()).hexdigest(),
-          'limitations': 'Nominal keycap, knob, cell, encoder and panel envelopes; stem tolerances, FPC mating and printed fit need physical validation.'}
+          'keycapSource':'KLP Lame Choc stem / Choc size, 6000 triangles, no scaling',
+          'limitations': 'Sourced keycap/panel CAD and supplier switch/connector meshes; knob, cell and encoder remain nominal. Stem tolerances, FPC mating and printed fit need physical validation.'}
 (folder / 'assembly-model-check.json').write_text(json.dumps(report, indent=2) + '\n')
 print(half, 'assembly models passed:', len(keys), 'switches/caps, minimum cap gap', round(minimum_gap, 3), 'mm')

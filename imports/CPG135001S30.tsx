@@ -1,15 +1,15 @@
 import * as React from 'react'
-import type { ChipProps } from "@tscircuit/props"
+import type { PushButtonProps } from "@tscircuit/props"
 
 const pinLabels = {
   pin1: ["pin1","COL"],
   pin2: ["pin2","OUT"]
 } as const
 
-export const CPG135001S30 = (props: ChipProps<typeof pinLabels> & { compactOuterLand?: boolean }) => {
+export const CPG135001S30 = (props: PushButtonProps<typeof pinLabels> & { compactOuterLand?: boolean }) => {
   const { compactOuterLand = false, ...chipProps } = props
   return (
-    <chip
+    <pushbutton
       pinLabels={pinLabels}
       supplierPartNumbers={{
   "jlcpcb": [

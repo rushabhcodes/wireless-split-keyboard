@@ -27,5 +27,8 @@
     "@tscircuit/cli": "0.1.2491",
     "@types/bun": "latest",
     "typescript": "^5.9.3"
+  },
+  "patchedDependencies": {
+    "@tscircuit/checks@0.0.283": "patches/@tscircuit%2Fchecks@0.0.283.patch"
   }
 }

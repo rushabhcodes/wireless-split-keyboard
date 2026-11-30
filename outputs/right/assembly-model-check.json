@@ -3,7 +3,7 @@
   "topSwitches": [
     {
       "ref": "SW1",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW2",
@@ -19,39 +19,39 @@
     },
     {
       "ref": "SW5",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW6",
-      "stemCenterErrorMm": 2e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW7",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW8",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW9",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW10",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW11",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW12",
-      "stemCenterErrorMm": 2e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW13",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW14",
@@ -67,15 +67,15 @@
     },
     {
       "ref": "SW17",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW18",
-      "stemCenterErrorMm": 2e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW19",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW20",
@@ -91,35 +91,35 @@
     },
     {
       "ref": "SW23",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW24",
-      "stemCenterErrorMm": 2e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW26",
-      "stemCenterErrorMm": 2e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW27",
-      "stemCenterErrorMm": 2e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW28",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW29",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     },
     {
       "ref": "SW30",
-      "stemCenterErrorMm": 1e-06
+      "stemCenterErrorMm": 0.0
     }
   ],
   "keycaps": 29,
-  "minimumKeycapGapMm": 1.549999,
+  "minimumKeycapGapMm": 1.563471,
   "switchFlangeUndersideAndPlateTopZ": 3.0,
   "batteryConnectorMaximumLeadErrorMm": 0.0,
   "rawGlassEnvelopeMm": [
@@ -127,7 +127,8 @@
     32,
     0.745
   ],
-  "glbSha256": "de80dff25c57cba4466dd9920e4592b619310964420ac6c1556b0f00a0b91dba",
-  "circuitJsonSha256": "87a6447ed819a9f9059b32620a0b4ac1a9ba4d695a4f3334047cb2c58ebd4256",
-  "limitations": "Nominal keycap, knob, cell, encoder and panel envelopes; stem tolerances, FPC mating and printed fit need physical validation."
+  "glbSha256": "13d95c34faf4d2de5a481bb71ca501a6f7e748761e17f9944d1a76ca80e03570",
+  "circuitJsonSha256": "b81b611c441228132dadd95d40cabbc2bca371e0f697a87bb708aeacba520573",
+  "keycapSource": "KLP Lame Choc stem / Choc size, 6000 triangles, no scaling",
+  "limitations": "Sourced keycap/panel CAD and supplier switch/connector meshes; knob, cell and encoder remain nominal. Stem tolerances, FPC mating and printed fit need physical validation."
 }

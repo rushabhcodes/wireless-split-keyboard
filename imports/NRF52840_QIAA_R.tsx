@@ -78,7 +78,7 @@ const pinLabels = {
   pin74: ["SWDIO","AC24"]
 } as const
 
-export const NRF52840_QIAA_R = (props: ChipProps<typeof pinLabels>) => {
+export const NRF52840_QIAA_R = (props: Omit<ChipProps<typeof pinLabels>, 'pinAttributes'> & Pick<ChipProps, 'pinAttributes'>) => {
   return (
     <chip
       pinLabels={pinLabels}

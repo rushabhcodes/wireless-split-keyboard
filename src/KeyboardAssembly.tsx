@@ -3,7 +3,7 @@ import { assembly, jscad } from 'tscircuit'
 import { KeyboardModels } from './KeyboardModels'
 import { KeyboardHalf } from './KeyboardHalf'
 import { placement } from './componentPlacement'
-import { geometryFor, type Half } from './mechanicalGeometry'
+import type { Half } from './mechanicalGeometry'
 import enclosure from './generated/enclosure.json'
 
 type PolygonPlan = { outer: number[][]; holes: number[][][] }
@@ -39,16 +39,5 @@ export function KeyboardAssembly({half}:{half:Half}) {
         jscad={<PrintedSolid solids={part.solids}/>}/>
     </React.Fragment>)}
     <KeyboardModels half={half}/>
-    <assembly.explosion.stage name="open-case">
-      <assembly.explosion.move targetRefs={geometryFor(half).keys.flatMap(key=>[`${key.reference}_KEY`,`${key.reference}_CAP`])} offZ={26}/>
-      <assembly.explosion.move targetRefs={geometryFor(half).mountingHoles.slice(2).map(h=>`MOUNT_SCREW_${h.reference}`)} offZ={18}/>
-      <assembly.explosion.move targetRefs={geometryFor(half).mountingHoles.slice(2).map(h=>`MOUNT_SCREW_${h.reference}`)} offX={half==='left'?-160:160}/>
-      <assembly.explosion.move targetRefs={['CASE_PLATE','LCD_GLASS','LCD_ACTIVE']} offZ={18}/>
-      <assembly.explosion.move targetRefs={plan.parts.filter(p=>p.name.startsWith('SPACER_')).map(p=>p.name)} offZ={8}/>
-    </assembly.explosion.stage>
-    <assembly.explosion.stage name="battery-access">
-      <assembly.explosion.move targetRefs={['CASE_BASE']} offZ={-20}/>
-      <assembly.explosion.move targetRefs={['BATTERY_CELL','BATTERY_LABEL']} offZ={-10}/>
-    </assembly.explosion.stage>
   </assembly.device>
 }

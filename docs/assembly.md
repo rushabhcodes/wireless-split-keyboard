@@ -16,4 +16,4 @@ Factory SMT candidates: SoC, crystals, passives, charger, regulator, FETs, ESD I
 
 Fit-test STL geometry has not been tried on hardware. Use a fit gauge before a complete print. Do not use mesh watertightness as evidence of battery clearance, fastener fit, switch retention or a safe assembled keyboard.
 
-The external assembly inventory is `outputs/assembly-parts-DRAFT.csv`: two raw panels, two protected cell candidates, two cell thermistors, 58 Choc V1 switches/keycaps, two knobs, and fit-test mechanics. It is separate from the per-PCB draft BOM. Exact switch/keycap variants, cell sourcing, retention and fasteners remain unselected.
+The external assembly inventory is `outputs/assembly-parts-DRAFT.csv`: two raw panels, two protected cell candidates, two cell thermistors, 58 Choc V1 switches/keycaps, two knobs, and fit-test mechanics. It is separate from the per-PCB draft BOM. The modeled cap profile is KLP Lamé, Choc stem / Choc size. Cell sourcing and physical fit remain to be confirmed; see the README shopping list for the selected screw and retention dimensions.

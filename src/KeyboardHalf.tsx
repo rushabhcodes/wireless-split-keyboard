@@ -20,16 +20,19 @@ export function KeyboardHalf({half,routeMatrix=false,placementOnly=false}: {half
    {g.mountingHoles.map(h=><React.Fragment key={h.reference}>{h.plated
       ? <platedhole name={h.reference} pcbX={h.x} pcbY={h.y} shape="circle" holeDiameter={h.diameter} outerDiameter={h.padDiameter} />
       : <hole name={h.reference} pcbX={h.x} pcbY={h.y} diameter={h.diameter} />}</React.Fragment>)}
-   <schematicsheet name="matrix" displayName="01 · Key matrix and encoder" sheetIndex={0} sheetSize="ANSI_B">
+   <schematicsheet name="matrix" displayName="01 · Key matrix and encoder" sheetIndex={0}>
    <schematicsection name="matrix" displayName="Choc matrix / COL2ROW" sectionTitleFontSize={.4}/>
    {g.keys.map(k=><KeyCell key={k.reference} position={k} half={half}/>)}
  {routeMatrix&&<autoroutingphase name="matrix-cell-only" autorouter="auto-local" connections={[...g.keys.map(k=>`.${k.reference} > .OUT`),'.ENC1 > .S2']}/>}
  {!placementOnly&&!routeMatrix&&<autoroutingphase name="complete-verified-routing" algorithmFn={persistedRouting(half)}/>}
  <Encoder half={half}/>
  </schematicsheet>
- <schematicsheet name="processor" displayName="02 · nRF52840, clocks and RF" sheetIndex={1} sheetSize="ANSI_B">
+ <schematicsheet name="processor" displayName="02 · nRF52840 and clocks" sheetIndex={1}>
    <schematicsection name="rail_decoupling" displayName="3V decoupling" sectionTitleFontSize={.4}/>
-   <Nrf52840 half={half}/><RadioFrontend half={half}/>
+   <Nrf52840 half={half}/>
+ </schematicsheet>
+ <schematicsheet name="radio" displayName="07 · RF matching and antenna" sheetIndex={6}>
+   <RadioFrontend half={half}/>
  </schematicsheet>
  <schematicsheet name="power" displayName="03 · Li-ion charging and 3V supply" sheetIndex={2}>
    <BatteryPower half={half}/>

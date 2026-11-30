@@ -54,7 +54,7 @@ export const TPS63802DLAR = (props: ChipProps<typeof pinLabels>) => {
 <silkscreenpath route={[{"x":1.0680255500000158,"y":1.5240000000001146},{"x":-1.0909744500000897,"y":1.5240000000001146},{"x":-1.0909744500000897,"y":1.330121800000029}]} />
 <silkscreencircle pcbX="-1.39712065mm" pcbY="1.524mm" radius="0.100076mm" />
 <silkscreentext text="{NAME}" pcbX="-0.14972665mm" pcbY="2.63576mm" anchorAlignment="center" fontSize="1mm" />
-<courtyardoutline outline={[{"x":-1.4500420500000928,"y":1.7499970000000076},{"x":1.4500420500000928,"y":1.7499970000000076},{"x":1.4500420500000928,"y":-1.7499969999998939},{"x":-1.4500420500000928,"y":-1.7499969999998939},{"x":-1.4500420500000928,"y":1.7499970000000076}]} />
+<courtyardoutline outline={[{"x":-1.29,"y":1.7499970000000076},{"x":1.29,"y":1.7499970000000076},{"x":1.29,"y":-1.7499969999998939},{"x":-1.29,"y":-1.7499969999998939},{"x":-1.29,"y":1.7499970000000076}]} />
       </footprint>}
       cadModel={{
         objUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C2845237.obj?uuid=aaec7da25c23451ca65c9907eea57d42",

@@ -1,9 +1,9 @@
 import * as React from 'react'
-import type { ChipProps } from "@tscircuit/props"
+import type { SwitchProps } from "@tscircuit/props"
 
 const pinLabels = {
   pin1: ["pin1"],
-  pin2: ["pin2"],
+  pin2: ["pin2", "COM"],
   pin3: ["pin3"],
   pin4: ["pin4"]
 } as const
@@ -12,13 +12,26 @@ const pinAttributes = {
   pin1: {isPassive: true},
   pin2: {isPassive: true},
   pin3: {isPassive: true}
-} satisfies NonNullable<ChipProps["pinAttributes"]>
+} satisfies NonNullable<SwitchProps["pinAttributes"]>
 
-export const PCM12SMTR = (props: ChipProps<typeof pinLabels>) => {
+export const PCM12SMTR = (props: SwitchProps) => {
   return (
-    <chip
+    <switch type="spdt"
       pinLabels={pinLabels}
       pinAttributes={pinAttributes}
+      // The generic SPDT symbol uses pin 1 as common; PCM12's common is pin 2.
+      symbol={<symbol>
+        <schematictext text="{NAME}" schX={0} schY={.7} fontSize={.2} anchor="bottom_center"/>
+        <port name="pin1" pinNumber={1} direction="right" schX={.7} schY={.35}/>
+        <port name="pin2" pinNumber={2} aliases={['COM']} direction="left" schX={-.7} schY={0}/>
+        <port name="pin3" pinNumber={3} direction="right" schX={.7} schY={-.35}/>
+        <port name="pin4" pinNumber={4} direction="down" schX={0} schY={-.8}/>
+        <schematicpath points={[{x:-.7,y:0},{x:-.2,y:0},{x:.3,y:.28}]}/>
+        <schematicpath points={[{x:.45,y:.35},{x:.7,y:.35}]}/>
+        <schematicpath points={[{x:.45,y:-.35},{x:.7,y:-.35}]}/>
+        <schematicrect schX={0} schY={-.6} width={.22} height={.08}/>
+        <schematicpath points={[{x:0,y:-.64},{x:0,y:-.8}]}/>
+      </symbol>}
       supplierPartNumbers={{
   "jlcpcb": [
     "C221841"

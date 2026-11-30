@@ -31,7 +31,7 @@ const pinAttributes = {
   pin4: {isPassive: true}
 } satisfies NonNullable<ChipProps["pinAttributes"]>
 
-export const USB4105_GF_A = (props: ChipProps<typeof pinLabels>) => {
+export const USB4105_GF_A = (props: Omit<ChipProps<typeof pinLabels>, 'pinAttributes'> & Pick<ChipProps, 'pinAttributes'>) => {
   return (
     <connector standard="usb_c"
       pinLabels={pinLabels}

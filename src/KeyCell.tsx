@@ -13,12 +13,12 @@ export function KeyCell({position,half}: {position:KeyPosition;half:Half}) {
   return <>
     <CPG135001S30 name={`SW${n}`} compactOuterLand={[6,12,18,24].includes(n)}
       pcbX={socketX} pcbY={socketY} pcbRotation={position.rotation} layer="bottom"
-      schX={position.column*6} schY={-position.row*5}
+      schX={position.column*5} schY={-position.row*3.5}
       schSectionName="matrix" schWidth={1.4} schHeight={1.2}
       connections={{pin1:`net.COL${position.column}`,pin2:`net.KEY${n}`}} />
     <A_1N4148W name={`D${n}`} layer="bottom"
       pcbX={diodeX+(n===26&&half==='right'?1.5:0)} pcbY={diodeY} pcbRotation={0}
-      schX={position.column*6+2.5} schY={-position.row*5} schSectionName="matrix"
+      schX={position.column*5+2.5} schY={-position.row*3.5} schSectionName="matrix"
       connections={{anode:`net.KEY${n}`,cathode:`net.ROW${position.row}`}} />
   </>
 }

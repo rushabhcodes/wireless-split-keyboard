@@ -9,3 +9,6 @@ reportlab>=4,<5
 pypdf>=6,<7
 scipy>=1.16,<2
 networkx>=3,<4
+rtree>=1.4,<2
+python-fcl>=0.7,<0.8
+fast-simplification>=0.2,<0.3

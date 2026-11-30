@@ -39,6 +39,11 @@ export function Nrf52840({half}:{half:Half}) {
  return <>
  <schematicsection name="mcu" displayName="Bare nRF52840" sectionTitleFontSize={.4}/>
  <NRF52840_QIAA_R name="U1"
+  pinAttributes={Object.fromEntries(Object.values(packagePins).map(({pin,name})=>[`pin${pin}`,{
+   requiresPower:['VDD','VDDH','DCCH','VBUS'].includes(name),
+   requiresGround:['VSS','VSS_PA','EP'].includes(name),
+   doNotConnect:!connections[`pin${pin}`],
+  }]))}
   schX={50} schY={-5} schWidth={1.96} schHeight={7.6} schSectionName="mcu"
   {...pcbProps(placement(half,'U1',{x:-54,y:33,rotation:0,side:'bottom'}))} pcbRotation={(placement(half,'U1',{x:-54,y:33,rotation:0,side:'bottom'}).rotation+90)%360} connections={connections}/>
  <Passives half={half} anchor="U1" section="mcu" specs={caps} schX={62} schY={5}/>
@@ -46,7 +51,7 @@ export function Nrf52840({half}:{half:Half}) {
    {...pcbProps(offsetPlacement(half,'Y_HF','U1',nordic.X1.dx,nordic.X1.dy,nordic.X1.rotation))} schX={65} schY={-11} schSectionName="mcu"
    connections={{pin1:'net.XC1',pin3:'net.XC2',pin2:'net.GND',pin4:'net.GND'}}/>
  <ABS07_32_768KHZ_9_T name="Y_LF" loadCapacitance="9pF"
-   {...pcbProps(offsetPlacement(half,'Y_LF','U1',nordic.X2.dx,nordic.X2.dy,nordic.X2.rotation))} schX={65} schY={-18} schSectionName="mcu"
+   {...pcbProps(offsetPlacement(half,'Y_LF','U1',nordic.X2.dx,nordic.X2.dy,nordic.X2.rotation))} schX={65} schY={-14.7} schSectionName="mcu"
    connections={{pin1:'net.XL1',pin2:'net.XL2'}}/>
  </>
 }

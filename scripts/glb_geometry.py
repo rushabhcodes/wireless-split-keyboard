@@ -46,13 +46,15 @@ class GlbGeometry:
             raise ValueError(f'Missing native model: {name}')
         return np.concatenate(arrays)
 
-    def mesh(self, name):
+    def mesh(self, name, material_filter=None):
         """Triangle mesh, preserving world placement and disconnected surfaces."""
         import trimesh
         meshes=[]
         for index,node in enumerate(self.document['nodes']):
             if node.get('name')!=name or index not in self.world or 'mesh' not in node:continue
             for primitive in self.document['meshes'][node['mesh']]['primitives']:
+                if material_filter is not None and not material_filter(self.document['materials'][primitive['material']]):
+                    continue
                 def values(accessor_index,columns):
                     a=self.document['accessors'][accessor_index];v=self.document['bufferViews'][a['bufferView']]
                     dtype={5121:'<u1',5123:'<u2',5125:'<u4',5126:'<f4'}[a['componentType']]

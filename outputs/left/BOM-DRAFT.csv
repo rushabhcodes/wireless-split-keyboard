@@ -1,8 +1,8 @@
 Designators,Quantity,MPN,JLCPCB,Value,Type,Status
 "CASE_BASE,CASE_PLATE,SPACER_TH3,SPACER_TH4,SPACER_TH5,SPACER_TH6,SPACER_TH7",7,,,,printedpart,PRINTED PLA; outputs/enclosure
-"J_NTC,J_SWD",2,,,,simple_chip,PCB FEATURE; no purchased part
+"J_NTC,J_SWD",2,,,,simple_connector,PCB FEATURE; no purchased part
 "TP_VBUS,TP_VBAT,TP_SYS,TP_VCC,TP_GND",5,,,,simple_test_point,PCB FEATURE; no purchased part
-"SW1_KEY,SW1_CAP,SW2_KEY,SW2_CAP,SW3_KEY,SW3_CAP,SW4_KEY,SW4_CAP,SW5_KEY,SW5_CAP,SW6_KEY,SW6_CAP,SW7_KEY,SW7_CAP,SW8_KEY,SW8_CAP,SW9_KEY,SW9_CAP,SW10_KEY,SW10_CAP,SW11_KEY,SW11_CAP,SW12_KEY,SW12_CAP,SW13_KEY,SW13_CAP,SW14_KEY,SW14_CAP,SW15_KEY,SW15_CAP,SW16_KEY,SW16_CAP,SW17_KEY,SW17_CAP,SW18_KEY,SW18_CAP,SW19_KEY,SW19_CAP,SW20_KEY,SW20_CAP,SW21_KEY,SW21_CAP,SW22_KEY,SW22_CAP,SW23_KEY,SW23_CAP,SW24_KEY,SW24_CAP,SW26_KEY,SW26_CAP,SW27_KEY,SW27_CAP,SW28_KEY,SW28_CAP,SW29_KEY,SW29_CAP,SW30_KEY,SW30_CAP,MOUNT_SCREW_TH3,MOUNT_SCREW_TH4,MOUNT_SCREW_TH5,MOUNT_SCREW_TH6,MOUNT_SCREW_TH7,LCD_GLASS,LCD_ACTIVE,LCD_FLEX,BATTERY_CELL,BATTERY_LABEL,ENC1_KNOB",69,,,,subassembly,MECHANICAL MODEL; see display name and assembly documentation
+"SW1_KEY,SW1_CAP,SW2_KEY,SW2_CAP,SW3_KEY,SW3_CAP,SW4_KEY,SW4_CAP,SW5_KEY,SW5_CAP,SW6_KEY,SW6_CAP,SW7_KEY,SW7_CAP,SW8_KEY,SW8_CAP,SW9_KEY,SW9_CAP,SW10_KEY,SW10_CAP,SW11_KEY,SW11_CAP,SW12_KEY,SW12_CAP,SW13_KEY,SW13_CAP,SW14_KEY,SW14_CAP,SW15_KEY,SW15_CAP,SW16_KEY,SW16_CAP,SW17_KEY,SW17_CAP,SW18_KEY,SW18_CAP,SW19_KEY,SW19_CAP,SW20_KEY,SW20_CAP,SW21_KEY,SW21_CAP,SW22_KEY,SW22_CAP,SW23_KEY,SW23_CAP,SW24_KEY,SW24_CAP,SW26_KEY,SW26_CAP,SW27_KEY,SW27_CAP,SW28_KEY,SW28_CAP,SW29_KEY,SW29_CAP,SW30_KEY,SW30_CAP,MOUNT_SCREW_TH3,MOUNT_SCREW_TH4,MOUNT_SCREW_TH5,MOUNT_SCREW_TH6,MOUNT_SCREW_TH7,LCD_GLASS,LCD_ACTIVE,LCD_FLEX,BATTERY_CELL,J_NTC_WIRES,BATTERY_LABEL,ENC1_KNOB",70,,,,subassembly,MECHANICAL MODEL; see display name and assembly documentation
 C_RF2,1,,,0.5pF,simple_capacitor,UNSOURCED; not ready for ordering
 C_RF1,1,,,0.8pF,simple_capacitor,UNSOURCED; not ready for ordering
 "R_RF_T1,R_RF_T2",2,,,0Ω,simple_resistor,UNSOURCED; not ready for ordering
@@ -28,17 +28,17 @@ C_N9,1,,,820pF,simple_capacitor,UNSOURCED; not ready for ordering
 R_FB_BOTTOM,1,,,91kΩ,simple_resistor,UNSOURCED; not ready for ordering
 "D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15,D16,D17,D18,D19,D20,D21,D22,D23,D24,D26,D27,D28,D29,D30,D_ENC",30,1N4148W,C81598,,simple_diode,DRAFT; availability/ratings/footprint audit pending
 ANT1,1,2450AT18A0100002E,,,simple_chip,UNSOURCED; not ready for ordering
-"Q_LCD_N,Q_BAT_N",2,2N7002,,,simple_chip,UNSOURCED; not ready for ordering
+"Q_LCD_N,Q_BAT_N",2,2N7002,,,simple_mosfet,UNSOURCED; not ready for ordering
 Y_LF,1,ABS07-32.768KHZ-9-T,C179635,32.8kHz,simple_crystal,DRAFT; availability/ratings/footprint audit pending
-"Q_LCD_P,Q_BAT_P",2,AO3401A,,,simple_chip,UNSOURCED; not ready for ordering
+"Q_LCD_P,Q_BAT_P",2,AO3401A,,,simple_mosfet,UNSOURCED; not ready for ordering
 U_CHG,1,BQ25185DLHR,C19725033,,simple_chip,DRAFT; availability/ratings/footprint audit pending
 "C_N5,C_N7,C_N8,C_N12,C_LCD2",5,CL05B104KO5NNNC,C1525,100nF,simple_capacitor,DRAFT; availability/ratings/footprint audit pending
 "C_N14,C_N15,C_CH_IN,C_CH_BAT,C_LCD1",5,CL10A105KB8NNNC,C15849,1uF,simple_capacitor,DRAFT; availability/ratings/footprint audit pending
 "C_N6,C_N20,C_N21",3,CL10A475KO8NNNC,C19666,4.7uF,simple_capacitor,DRAFT; availability/ratings/footprint audit pending
-"SW1,SW2,SW3,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW19,SW20,SW21,SW22,SW23,SW24,SW26,SW27,SW28,SW29,SW30",29,CPG135001S30,C5333465,,simple_chip,DRAFT; availability/ratings/footprint audit pending
-J_LCD,1,FH34SRJ-10S-0.5SH(50),C324723,,simple_chip,DRAFT; availability/ratings/footprint audit pending
+"SW1,SW2,SW3,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW19,SW20,SW21,SW22,SW23,SW24,SW26,SW27,SW28,SW29,SW30",29,CPG135001S30,C5333465,,simple_push_button,DRAFT; availability/ratings/footprint audit pending
+J_LCD,1,FH34SRJ-10S-0.5SH(50),C324723,,simple_connector,DRAFT; availability/ratings/footprint audit pending
 U1,1,NRF52840-QIAA-R,C190794,,simple_chip,DRAFT; availability/ratings/footprint audit pending
-SW_PWR,1,PCM12SMTR,C221841,,simple_chip,DRAFT; availability/ratings/footprint audit pending
+SW_PWR,1,PCM12SMTR,C221841,,simple_switch,DRAFT; availability/ratings/footprint audit pending
 ENC1,1,PEC11R-4215K-S0012,C18164806,,simple_chip,DRAFT; availability/ratings/footprint audit pending
 Y_HF,1,Q22FA12800025,C187794,32MHz,simple_crystal,DRAFT; availability/ratings/footprint audit pending
 J_BAT,1,S2B-PH-K-S(LF)(SN),C173752,,simple_connector,DRAFT; availability/ratings/footprint audit pending

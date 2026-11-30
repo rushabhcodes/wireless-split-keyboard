@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { geometryFor, mechanicalGeometry } from '../src/mechanicalGeometry'
 import { pinout } from '../src/pinout'
 import pins from '../src/generated/nrf-pins.json'
+import { checkConnectorAccessibleOrientation } from '@tscircuit/checks'
 for(const half of ['left','right'] as const) {
  const g=geometryFor(half)
  const json=JSON.parse(readFileSync(`outputs/${half}/keyboard.circuit.json`,'utf8')) as any[]
@@ -59,6 +60,7 @@ for(const half of ['left','right'] as const) {
  })
  test(`${half}: source compiles without unsupported properties or disconnected selectors`,()=>{
   expect(json.filter(e=>/invalid_component_property|missing_footprint|trace_not_connected|external_footprint_load/.test(e.type))).toEqual([])
+  expect(json.filter(e=>/warning|error/.test(e.type))).toEqual([])
  })
  test(`${half}: default output is routed with HDI escapes and ground planes`,()=>{
   expect(json.filter(e=>e.type.includes('error'))).toEqual([])
@@ -159,11 +161,24 @@ for(const half of ['left','right'] as const) {
    expect(courtyards.every(e=>e.layer==='bottom')).toBe(true)
   }
  })
- test(`${half}: six native schematic sheets separate the functional blocks`,()=>{
-  const sheets=json.filter(e=>e.type==='schematic_sheet')
+ test(`${half}: seven A4 schematic sheets separate the functional blocks`,()=>{
+  const sheets=json.filter(e=>e.type==='schematic_sheet').sort((a,b)=>a.sheet_index-b.sheet_index)
   expect(json.filter(e=>e.type==='schematic_element_outside_sheet_warning')).toEqual([])
-  expect(sheets.map(e=>e.name)).toEqual(['matrix','processor','power','display','usb','debug'])
+  expect(sheets.map(e=>e.name)).toEqual(['matrix','processor','power','display','usb','debug','radio'])
+  expect(sheets.every(e=>e.sheet_size==='a4')).toBe(true)
   expect(json.filter(e=>e.type==='schematic_component').every(e=>e.schematic_sheet_id)).toBe(true)
+ })
+ test(`${half}: internal FPC access is explicit and external connector checks stay active`,()=>{
+  expect(component('J_LCD').metadata.kicad_footprint.properties.ConnectorAccess.value).toBe('internal')
+  expect(component('J_LCD').insertion_direction).toBe('from_top')
+  // Keep the real board/connector geometry without parsing unrelated CAD assets.
+  const selected=new Set(['J_LCD','J_USB'].flatMap(name=>[source(name),component(name)]))
+  const connectors=json.filter(e=>e.type==='pcb_board'||selected.has(e))
+  expect(checkConnectorAccessibleOrientation(connectors)).toEqual([])
+  const withoutRole=connectors.map(e=>e===component('J_LCD')?{...e,metadata:undefined}:e)
+  expect(checkConnectorAccessibleOrientation(withoutRole).some(e=>e.pcb_component_id===component('J_LCD').pcb_component_id)).toBe(true)
+  const turnedUsb=connectors.map(e=>e===component('J_USB')?{...e,insertion_direction:half==='left'?'from_left':'from_right'}:e)
+  expect(checkConnectorAccessibleOrientation(turnedUsb).some(e=>e.pcb_component_id===component('J_USB').pcb_component_id)).toBe(true)
  })
  test(`${half}: compiled components retain JLCPCB IDs and crystal loading`,()=>{
   expect(source('U1').supplier_part_numbers.jlcpcb).toEqual(['C190794'])

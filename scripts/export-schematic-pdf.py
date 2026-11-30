@@ -17,15 +17,16 @@ page.setFont('Helvetica', 13)
 page.drawString(48, 752, 'Native vector schematics - left and right PCBs')
 page.setFont('Helvetica', 11)
 for index, text in enumerate([
-    'Each half has six sheets:',
+    'Each half has seven A4 sheets:',
     '01  Key matrix and rotary encoder',
-    '02  Bare nRF52840, clocks, decoupling and RF',
+    '02  Bare nRF52840, clocks and decoupling',
     '03  Li-ion charger, power path and 3 V regulator',
     '04  Raw memory LCD interface and switched supply',
     '05  USB-C sink, configuration resistors and ESD protection',
     '06  SWD, reset and switched battery measurement',
+    '07  RF matching and antenna',
     '',
-    'Sheets retain their native ANSI B or A4 size. Vector detail stays sharp.',
+    'All sheets use native A4 size. Vector detail stays sharp.',
     'Matching named nets connect the sheets. GPIOs are shared by both halves.',
     'USB-C, power switch and hot-swap sockets are mounted on the bottom.',
     'Physical outline, switch stems and mounting centers are locked.',

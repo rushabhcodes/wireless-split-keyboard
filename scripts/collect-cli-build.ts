@@ -7,7 +7,7 @@ for(const half of ['left','right']) {
   const folder=`dist/${half}`
   const raw=await readFile(`${folder}/circuit.json`,'utf8')
   const json=JSON.parse(raw)
-  const errors=json.filter((e:{type:string})=>e.type.includes('error'))
+  const errors=json.filter((e:{type:string})=>/error|warning/.test(e.type))
   if(errors.length)throw new Error(`${half}: ${errors.length} native diagnostics`)
   await mkdir(`outputs/${half}`,{recursive:true})
   await writeFile(`outputs/${half}/keyboard.circuit.json`,raw)
@@ -29,7 +29,7 @@ for(const half of ['left','right']) {
   await cleanSvgFiles(`outputs/${half}`)
   results[half]={elements:json.length,diagnostics:errors.length,pcbTraces:json.filter((e:{type:string})=>e.type==='pcb_trace').length,vias:json.filter((e:{type:string})=>e.type==='pcb_via').length}
 }
-await writeFile('outputs/build-manifest.json',JSON.stringify({generatedAt:new Date().toISOString(),builder:'tsci build + native 4096px GLB textures and six schematic sheets via src/build-project.ts',inputs:inputHash(),results,status:'ROUTED PROTOTYPE — hardware validation pending'},null,2)+'\n')
+await writeFile('outputs/build-manifest.json',JSON.stringify({generatedAt:new Date().toISOString(),builder:'tsci build + native 4096px GLB textures and seven A4 schematic sheets via src/build-project.ts',inputs:inputHash(),results,status:'ROUTED PROTOTYPE — hardware validation pending'},null,2)+'\n')
 console.log(results)
 
 async function cleanSvgFiles(folder:string) {

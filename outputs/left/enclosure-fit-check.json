@@ -2,18 +2,19 @@
   "passed": true,
   "method": "Native GLB triangles; matching watertight case STLs for booleans; conservative clipped-slab envelopes for open vendor switch shells and convex solids for other open vendor shells; full key travel",
   "maximumKeyTravelMm": 3.5,
+  "fixedHousingNominalStrokeMm": 3.0,
   "encoderTipZMm": 22.3,
   "knobTopZMm": 24,
   "previousKnobTopZMm": 28,
   "knobBottomZMm": 14,
   "knobNeckClearanceAtFullPushMm": 0.9,
   "keycapAtRestZMm": [
-    8.1,
-    11.9
+    5.6197,
+    11.7907
   ],
   "keycapAtFullPressZMm": [
-    4.6,
-    8.4
+    2.1197,
+    8.2907
   ],
   "batteryNominalMm": [
     29,
@@ -21,7 +22,7 @@
     4.75
   ],
   "caseFastener": "M2 x 12, head <=3.5 mm OD / <=1.3 mm high",
-  "screwHeadToFullPressCapMm": 0.3,
+  "keycapProfile": "KLP Lame Choc size",
   "bottomPartsEnteringBatteryBounds": [],
   "checks": [
     {
@@ -181,8 +182,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW1 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW1 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW2 fixed switch / base",
@@ -341,8 +343,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW2 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW2 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW3 fixed switch / base",
@@ -501,8 +504,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW3 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW3 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW4 fixed switch / base",
@@ -661,8 +665,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW4 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW4 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW5 fixed switch / base",
@@ -821,8 +826,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW5 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW5 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW6 fixed switch / base",
@@ -981,8 +987,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW6 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW6 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW7 fixed switch / base",
@@ -1141,8 +1148,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW7 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW7 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW8 fixed switch / base",
@@ -1301,8 +1309,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW8 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW8 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW9 fixed switch / base",
@@ -1461,8 +1470,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW9 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW9 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW10 fixed switch / base",
@@ -1621,8 +1631,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW10 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW10 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW11 fixed switch / base",
@@ -1781,8 +1792,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW11 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW11 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW12 fixed switch / base",
@@ -1941,8 +1953,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW12 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW12 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW13 fixed switch / base",
@@ -2101,8 +2114,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW13 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW13 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW14 fixed switch / base",
@@ -2261,8 +2275,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW14 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW14 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW15 fixed switch / base",
@@ -2421,8 +2436,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW15 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW15 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW16 fixed switch / base",
@@ -2581,8 +2597,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW16 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW16 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW17 fixed switch / base",
@@ -2741,8 +2758,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW17 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW17 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW18 fixed switch / base",
@@ -2901,8 +2919,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW18 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW18 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW19 fixed switch / base",
@@ -3061,8 +3080,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW19 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW19 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW20 fixed switch / base",
@@ -3221,8 +3241,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW20 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW20 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW21 fixed switch / base",
@@ -3381,8 +3402,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW21 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW21 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW22 fixed switch / base",
@@ -3541,8 +3563,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW22 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW22 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW23 fixed switch / base",
@@ -3701,8 +3724,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW23 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW23 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW24 fixed switch / base",
@@ -3861,8 +3885,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW24 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW24 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW26 fixed switch / base",
@@ -4021,8 +4046,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW26 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW26 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW27 fixed switch / base",
@@ -4181,8 +4207,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW27 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW27 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW28 fixed switch / base",
@@ -4341,8 +4368,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW28 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW28 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW29 fixed switch / base",
@@ -4501,8 +4529,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW29 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW29 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "SW30 fixed switch / base",
@@ -4661,8 +4690,9 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "SW30 full-press cap / fixed housing",
-      "intersectionMm3": 0.0
+      "pair": "SW30 nominal 3.0 mm press / fixed housing surfaces",
+      "surfaceCollision": false,
+      "gapMm": 0.07338
     },
     {
       "pair": "LCD_GLASS / base",
@@ -4734,6 +4764,14 @@
     },
     {
       "pair": "BATTERY_LABEL / plate",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_NTC_WIRES / base",
+      "intersectionMm3": 0.0
+    },
+    {
+      "pair": "J_NTC_WIRES / plate",
       "intersectionMm3": 0.0
     },
     {
@@ -5109,10 +5147,6 @@
       "intersectionMm3": 0.0
     },
     {
-      "pair": "J_NTC / base",
-      "intersectionMm3": 0.0
-    },
-    {
       "pair": "U_REG / base",
       "intersectionMm3": 0.0
     },
@@ -5301,8 +5335,8 @@
       "intersectionMm3": 0.0
     }
   ],
-  "glbSha256": "3b17f953779f98a11dcc5eacee414ec74cab847582d914704ec556a5080e090c",
-  "circuitJsonSha256": "991ac8e2451e84ed3d7596d8abf4216941ccc97fcbc9bf0d21360159562f9022",
+  "glbSha256": "21d49e363edff3a18c1102ae1a458b6dac3a67127b84763c367c0d8ace5756af",
+  "circuitJsonSha256": "15301b27c1e4e5e28a843f4fd27de362731568122cbc4ae0aeb2c06d2ba7112c",
   "physicalFitTested": false,
-  "limitations": "Nominal CAD dimensions, illustrative keycaps and battery; FPC pin-1, contact engagement, actual stem fit, printing tolerances and stability need a physical prototype."
+  "limitations": "Sourced KLP keycap and raw-panel CAD, supplier switch and connector models; nominal cell and encoder dimensions; FPC pin-1/contact engagement, stem tolerances, the actual switch travel tolerance endpoint, printing tolerances and stability need a physical prototype."
 }

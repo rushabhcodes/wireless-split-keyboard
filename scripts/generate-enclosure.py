@@ -78,8 +78,9 @@ for half in ['left','right']:
  px=PARAMS['panelCenterX']*sign;py=29
  panel_pocket=box(px-7.2,py-16.2,px+7.2,py+16.2)
  panel_window=box(px-5.75,30.173-13,px+5.75,30.173+13)
- # Flat 13.63 mm tail reaches the top-side receptacle; no PCB penetration.
- flex_channel=box(px-3.9,-2,px+3.9,14)
+ # The detailed panel model has a 9.47 mm-wide root before narrowing to its
+ # 5.5 mm finished tail. Clear the entire FPC, including the shoulder at the glass.
+ flex_channel=box(px-4.95,-2,px+4.95,14)
  common=unary_union(keys+[encoder_cut,clear,flex_channel])
  bezel=box(px-8,py-17,px+8,py+17)
  bezel_ring=bezel.difference(panel_pocket).difference(flex_channel)
@@ -123,7 +124,7 @@ for half in ['left','right']:
  for name,mesh in models.items():scene.add_geometry(mesh,node_name=name)
  scene.export(OUT/f'{half}-enclosure.glb')
  plan['halves'][half]={'switch':sw,'usb':usb,'batteryCenter':[bx,by],'parts':parts}
- qa['halves'][half]={'pcbEdgeClearanceMm':.35,'primaryMounts':5,'switchAccess':access_checks,'batteryNominalMm':[29,36,4.75],'batteryTopZ':-4.25,'panelFit':'14 x 32 x 0.745 mm glass on 0.2 mm adhesive, straight 13.63 mm FPC to top connector','panelBottomZ':1.8,'panelSupportZ':1.6,'panelAdhesiveThicknessMm':.2,'panelXYClearancePerSideMm':.2,'panelUpperLipClearanceMm':.255,'panelSupportAreaMm2':round(support.intersection(box(px-7,13,px+7,45)).area,3),'panelWindowActiveClearanceMm':[.378,.36],'flexChannelWidthMm':7.8,'flexMaximumNeckWidthMm':7.3,'flexStiffenerWidthMm':6.5,'keycapFullTravelMm':3.5,'keycapRimToPlateAtFullTravelMm':1.6,'keycapCavityToHousingAtFullTravelMm':.3,'usbBodyBottomAllocationZ':-4.1,'portWindowZ':[-6,1.8],'usbPlugEnvelopeMm':[11,7],'usbAccessObstructionMm2':round(usb_obstruction,8),'resetAccessObstructionMm2':round(reset_obstruction,8),'resetAccessDiameterMm':3,'resetAccessCenter':[reset['x'],reset['y']], 'panelToUsbVerticalClearanceMm':1.6,'parts':part_qa}
+ qa['halves'][half]={'pcbEdgeClearanceMm':.35,'primaryMounts':5,'switchAccess':access_checks,'batteryNominalMm':[29,36,4.75],'batteryTopZ':-4.25,'panelFit':'14 x 32 x 0.745 mm glass on 0.2 mm adhesive, gently curved 13.63 mm FPC to top connector','panelBottomZ':1.8,'panelSupportZ':1.6,'panelAdhesiveThicknessMm':.2,'panelXYClearancePerSideMm':.2,'panelUpperLipClearanceMm':.255,'panelSupportAreaMm2':round(support.intersection(box(px-7,13,px+7,45)).area,3),'panelWindowActiveClearanceMm':[.378,.36],'flexChannelWidthMm':9.9,'flexMaximumNeckWidthMm':9.47,'flexStiffenerWidthMm':5.5,'keycapFullTravelMm':3.5,'keycapProfile':'KLP Lame Choc stem / Choc size, unscaled upstream CAD','usbBodyBottomAllocationZ':-4.1,'portWindowZ':[-6,1.8],'usbPlugEnvelopeMm':[11,7],'usbAccessObstructionMm2':round(usb_obstruction,8),'resetAccessObstructionMm2':round(reset_obstruction,8),'resetAccessDiameterMm':3,'resetAccessCenter':[reset['x'],reset['y']], 'panelToUsbVerticalClearanceMm':1.6,'parts':part_qa}
 
 (ROOT/'src/generated/enclosure.json').write_text(json.dumps(plan,separators=(',',':'))+'\n')
 (OUT/'clearance-check.json').write_text(json.dumps(qa,indent=2)+'\n')

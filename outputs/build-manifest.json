@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T19:53:47.814Z",
-  "builder": "tsci build + native 4096px GLB textures and six schematic sheets via src/build-project.ts",
+  "generatedAt": "2026-11-30T13:35:01.207Z",
+  "builder": "tsci build + native 4096px GLB textures and seven A4 schematic sheets via src/build-project.ts",
   "inputs": {
-    "sha256": "909919b977061835ef6219f531659b4c5ed650f01862c235077ca5afa13dc461",
+    "sha256": "1ab0673e3cfa594d62b0b25649ef09cb3c7179260bcd12ff4e6c2b4ac427b020",
     "files": [
       "bun.lock",
       "imports/ABS07_32_768KHZ_9_T.tsx",
@@ -29,6 +29,7 @@
       "index.tsx",
       "left.circuit.tsx",
       "package.json",
+      "patches/@tscircuit%2Fchecks@0.0.283.patch",
       "right.circuit.tsx",
       "src/BatteryPower.tsx",
       "src/Display.tsx",
@@ -55,6 +56,8 @@
       "src/mechanicalGeometry.ts",
       "src/mechanicalModels.ts",
       "src/mechanicalReferences.tsx",
+      "src/models/catalog.json",
+      "src/models/sources.json",
       "src/pinout.ts",
       "src/routing/index.ts",
       "src/routing/left-repairs.json",
@@ -69,13 +72,13 @@
   },
   "results": {
     "left": {
-      "elements": 7042,
+      "elements": 6765,
       "diagnostics": 0,
       "pcbTraces": 1139,
       "vias": 242
     },
     "right": {
-      "elements": 7211,
+      "elements": 6934,
       "diagnostics": 0,
       "pcbTraces": 1277,
       "vias": 273

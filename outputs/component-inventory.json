@@ -1,7 +1,7 @@
 {
   "left": {
-    "circuitJsonSha256": "991ac8e2451e84ed3d7596d8abf4216941ccc97fcbc9bf0d21360159562f9022",
-    "components": 212,
+    "circuitJsonSha256": "609577362b760e088786ba5588d175140e3a7ce6a13e2ec7a8195fed954f5826",
+    "components": 213,
     "pcbComponents": 136,
     "printedParts": 7,
     "jlcpcbComponents": 84,
@@ -73,8 +73,8 @@
     ]
   },
   "right": {
-    "circuitJsonSha256": "87a6447ed819a9f9059b32620a0b4ac1a9ba4d695a4f3334047cb2c58ebd4256",
-    "components": 212,
+    "circuitJsonSha256": "bebb5626ac5d6e26e09d1d2c18d081d84591fa9b19e369660d47412c375d2d80",
+    "components": 213,
     "pcbComponents": 136,
     "printedParts": 7,
     "jlcpcbComponents": 84,

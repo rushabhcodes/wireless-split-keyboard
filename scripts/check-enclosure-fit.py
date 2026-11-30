@@ -74,12 +74,19 @@ for key in geometry['keys']:
         spacer=printed('SPACER_'+hole['reference'])
         clear(name+' fixed switch / '+hole['reference']+' spacer',switch,spacer)
 
-    # The upper moving plunger intentionally enters its cap. Fixed housing is
-    # the manufacturer model below z=5.8; clipping avoids testing the plunger.
-    housing=trimesh.creation.extrude_polygon(slab_envelope(switch,4.6,5.8),1.2,engine='earcut')
-    housing.apply_translation([0,0,4.6])
-    clear(name+' full-press cap / fixed housing',pressed,housing)
-for name in ['LCD_GLASS','LCD_ACTIVE','LCD_FLEX','J_LCD','J_USB','SW_PWR','ENC1_KNOB','BATTERY_CELL','BATTERY_LABEL']:
+    # Preserve the actual cavity and prongs. A filled convex housing falsely
+    # treats its plunger aperture as solid. C400230's red primitive is moving;
+    # all remaining supplier surfaces are fixed housing/base/contacts.
+    housing=glb.mesh(name+'_KEY',material_filter=lambda material:
+        material.get('pbrMetallicRoughness',{}).get('baseColorFactor')!=[1,0,0,1])
+    assert housing.bounds[1,2]<=5.801
+    manager=trimesh.collision.CollisionManager();manager.add_object('fixed housing',housing)
+    nominal=cap.copy();nominal.apply_translation([0,0,-3.0])
+    collision=manager.in_collision_single(nominal)
+    checks.append({'pair':name+' nominal 3.0 mm press / fixed housing surfaces',
+                   'surfaceCollision':bool(collision),'gapMm':round(float(manager.min_distance_single(nominal)),6)})
+    assert not collision,(name,'fixed housing at nominal switch stroke')
+for name in ['LCD_GLASS','LCD_ACTIVE','LCD_FLEX','J_LCD','J_USB','SW_PWR','ENC1_KNOB','BATTERY_CELL','BATTERY_LABEL','J_NTC_WIRES']:
     mesh=glb.mesh(name)
     clear(name+' / base',mesh,base)
     clear(name+' / plate',mesh,plate)
@@ -97,7 +104,9 @@ for e in json_data:
 knob=glb.mesh('ENC1_KNOB');tip=glb.vertices('ENC1')[:,2].max()
 assert abs(knob.bounds[1,2]-24)<.002
 assert abs(knob.bounds[0,2]-14)<.002
-flex=glb.vertices('LCD_FLEX');assert abs(np.ptp(flex[:,0])-7.3)<.002
+flex=glb.vertices('LCD_FLEX');assert abs(np.ptp(flex[:,0])-9.47)<.002
+tip_vertices=flex[flex[:,1]<4.02]
+assert .295<np.ptp(tip_vertices[:,2])<.315
 assert tip<=22.301,tip
 assert knob.bounds[0,2]-.8>12.3
 knob.apply_translation(-knob.bounds.mean(axis=0))
@@ -127,6 +136,6 @@ for angle in [5,10,15]:
         corridor.apply_transform(transform)
         clear(f'{angle} degree cradle / '+name,cradle,corridor)
 
-report={'passed':True,'method':'Native GLB triangles; matching watertight case STLs for booleans; conservative clipped-slab envelopes for open vendor switch shells and convex solids for other open vendor shells; full key travel','maximumKeyTravelMm':3.5,'encoderTipZMm':round(float(tip),4),'knobTopZMm':24,'previousKnobTopZMm':28,'knobBottomZMm':14,'knobNeckClearanceAtFullPushMm':.9,'keycapAtRestZMm':[8.1,11.9],'keycapAtFullPressZMm':[4.6,8.4],'batteryNominalMm':[29,36,4.75],'caseFastener':'M2 x 12, head <=3.5 mm OD / <=1.3 mm high','screwHeadToFullPressCapMm':.3,'bottomPartsEnteringBatteryBounds':bottom,'checks':checks,'glbSha256':hashlib.sha256(glb.raw).hexdigest(),'circuitJsonSha256':hashlib.sha256((folder/'keyboard.circuit.json').read_bytes()).hexdigest(),'physicalFitTested':False,'limitations':'Nominal CAD dimensions, illustrative keycaps and battery; FPC pin-1, contact engagement, actual stem fit, printing tolerances and stability need a physical prototype.'}
+report={'passed':True,'method':'Native GLB triangles; matching watertight case STLs for booleans; conservative clipped-slab envelopes for open vendor switch shells and convex solids for other open vendor shells; full key travel','maximumKeyTravelMm':3.5,'fixedHousingNominalStrokeMm':3.0,'encoderTipZMm':round(float(tip),4),'knobTopZMm':24,'previousKnobTopZMm':28,'knobBottomZMm':14,'knobNeckClearanceAtFullPushMm':.9,'keycapAtRestZMm':[round(float(glb.vertices('SW1_CAP')[:,2].min()),4),round(float(glb.vertices('SW1_CAP')[:,2].max()),4)],'keycapAtFullPressZMm':[round(float(glb.vertices('SW1_CAP')[:,2].min()-3.5),4),round(float(glb.vertices('SW1_CAP')[:,2].max()-3.5),4)],'batteryNominalMm':[29,36,4.75],'caseFastener':'M2 x 12, head <=3.5 mm OD / <=1.3 mm high','keycapProfile':'KLP Lame Choc size','bottomPartsEnteringBatteryBounds':bottom,'checks':checks,'glbSha256':hashlib.sha256(glb.raw).hexdigest(),'circuitJsonSha256':hashlib.sha256((folder/'keyboard.circuit.json').read_bytes()).hexdigest(),'physicalFitTested':False,'limitations':'Sourced KLP keycap and raw-panel CAD, supplier switch and connector models; nominal cell and encoder dimensions; FPC pin-1/contact engagement, stem tolerances, the actual switch travel tolerance endpoint, printing tolerances and stability need a physical prototype.'}
 (folder/'enclosure-fit-check.json').write_text(json.dumps(report,indent=2)+'\n')
 print(half,'exported-mesh fit checks passed:',len(checks),'pairs; knob top 24 mm')

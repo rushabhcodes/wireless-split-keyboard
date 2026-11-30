@@ -1,6 +1,6 @@
 {
   "tool": "@tscircuit/cli 0.1.2491",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "parts": [
     {
       "jlcpcb": "C179635",
@@ -71,7 +71,7 @@
       "file": "imports/CPG135001S30.tsx",
       "command": "tsci import C5333465 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C5333465",
-      "sha256": "3c7ee17cdc8bb56eb08a3f305ae85182f8042454ed0b7e104fb2b7faee7bd07c",
+      "sha256": "0fb10dff4a9c96ce967891c61b3665da245be4f36c40823b63e3cd21f3422339",
       "selectedInCurrentBoards": true
     },
     {
@@ -89,7 +89,7 @@
       "file": "imports/FH34SRJ_10S_0_5SH_50_.tsx",
       "command": "tsci import C324723 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C324723",
-      "sha256": "6456a594376dcf97f97b0c0b57e3c8f0a2d0446252d4ca84077439a3e3757543",
+      "sha256": "c36055bae6cba460f6868c31375bcc3200a43cdd982c31e7108c01626f89b25d",
       "selectedInCurrentBoards": true
     },
     {
@@ -98,7 +98,7 @@
       "file": "imports/NRF52840_QIAA_R.tsx",
       "command": "tsci import C190794 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C190794",
-      "sha256": "e41a2fb3fb8d0824c2991c20142b0ddfd690b0befa85d0935517fc42ef57334e",
+      "sha256": "3e20be56f5b17417420944fafa58cb427c220b3d34309b62580f770f7e697340",
       "selectedInCurrentBoards": true
     },
     {
@@ -107,7 +107,7 @@
       "file": "imports/PCM12SMTR.tsx",
       "command": "tsci import C221841 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C221841",
-      "sha256": "096340f2b70b315a9737533cbf7db40aaaec5288c70c70fc85e84cbb8f0ff77d",
+      "sha256": "d9cc881f91add9f64469c1886a1261a0cbb52d31e4ecb6214960bc56509d6c24",
       "selectedInCurrentBoards": true
     },
     {
@@ -134,7 +134,7 @@
       "file": "imports/TPD2EUSB30ADRTR.tsx",
       "command": "tsci import C94934 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C94934",
-      "sha256": "826deecfac9fc5963112e4c60b0f1536f89cbce7c988c1031e159410c6694f21",
+      "sha256": "953d62452a5fcad1af8b08057b6bc53e8da0c86c61c086c9abb27b996fa93eef",
       "selectedInCurrentBoards": true
     },
     {
@@ -143,7 +143,7 @@
       "file": "imports/TPS63802DLAR.tsx",
       "command": "tsci import C2845237 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C2845237",
-      "sha256": "4831bc44e5fa7ca3c3657af8f7bbe0f411ce3a89b2a14cfa30b8011413cf66d5",
+      "sha256": "ef6fc50132dce2f20ccce8d3126f1dde00815c9088c8821825a8db8305a30c47",
       "selectedInCurrentBoards": true
     },
     {
@@ -152,7 +152,7 @@
       "file": "imports/USB4105_GF_A.tsx",
       "command": "tsci import C3020560 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C3020560",
-      "sha256": "ca6028a752ff5dca7a54cfe70e26da95c660f4d604a55c920a8979aa77b3d11d",
+      "sha256": "26956dc0ef91564ee31d9b9290566a333147d88e4638e91e2a91e05d24063ea9",
       "selectedInCurrentBoards": true
     },
     {
@@ -181,7 +181,7 @@
       "file": "imports/PEC11R_4215K_S0012.tsx",
       "command": "tsci import C18164806 --lcsc",
       "catalog": "https://jlcpcb.com/partdetail/C18164806",
-      "sha256": "e4944931bee3d3669550ce03b9b6a56855f86a0020c322081d077b4ba63fee3c",
+      "sha256": "12fc0b87a14606cfc6bc62235626ed26bdf2febba936403a7dc14a381c18d80d",
       "selectedInCurrentBoards": true
     }
   ]

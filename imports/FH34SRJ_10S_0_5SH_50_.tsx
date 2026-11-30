@@ -1,5 +1,5 @@
 import * as React from 'react'
-import type { ChipProps } from "@tscircuit/props"
+import type { ConnectorProps } from "@tscircuit/props"
 
 const pinLabels = {
   pin1: ["pin1"],
@@ -16,9 +16,11 @@ const pinLabels = {
   pin12: ["pin12"]
 } as const
 
-export const FH34SRJ_10S_0_5SH_50_ = (props: ChipProps<typeof pinLabels>) => {
+export const FH34SRJ_10S_0_5SH_50_ = (props: ConnectorProps) => {
   return (
-    <chip
+    <connector
+      pinCount={12}
+      noConnect={['pin11','pin12']}
       pinLabels={pinLabels}
       supplierPartNumbers={{
   "jlcpcb": [
@@ -26,7 +28,7 @@ export const FH34SRJ_10S_0_5SH_50_ = (props: ChipProps<typeof pinLabels>) => {
   ]
 }}
       manufacturerPartNumber="FH34SRJ-10S-0.5SH(50)"
-      footprint={<footprint>
+      footprint={<footprint insertionDirection="from_bottom">
         <smtpad portHints={["pin1"]} pcbX="2.2500463mm" pcbY="1.2501245mm" width="0.2999994mm" height="0.7999984mm" shape="rect" />
 <smtpad portHints={["pin2"]} pcbX="1.7499203mm" pcbY="1.2501245mm" width="0.2999994mm" height="0.7999984mm" shape="rect" />
 <smtpad portHints={["pin3"]} pcbX="1.2500483mm" pcbY="1.2501245mm" width="0.2999994mm" height="0.7999984mm" shape="rect" />

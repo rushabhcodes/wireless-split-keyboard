@@ -16,6 +16,7 @@ export const PEC11R_4215K_S0012 = (props: ChipProps<typeof pinLabels>) => {
   return (
     <chip
       pinLabels={pinLabels}
+      pinAttributes={Object.fromEntries(Object.keys(pinLabels).map(pin=>[pin,{isPassive:true,requiresPower:false,requiresGround:pin==='pin4'||pin==='pin6'||pin==='pin7'}]))}
       symbol={
         <symbol>
           <schematicrect schX={0} schY={0} width={1.2} height={1.2} strokeWidth={0.02} color="#8D2323" />
@@ -66,7 +67,7 @@ export const PEC11R_4215K_S0012 = (props: ChipProps<typeof pinLabels>) => {
         <platedhole portHints={['pin2']} pcbX={2.5} pcbY={7} outerDiameter={1.8} holeDiameter={1.1} shape="circle"/>
         {([-5.7,5.7] as const).map((x,i)=><React.Fragment key={i}><platedhole portHints={[`pin${i+6}`]} pcbX={x} pcbY={0} holeWidth={1.8} holeHeight={2.6} outerWidth={2.4} outerHeight={3.2} shape="pill"/></React.Fragment>)}
         <silkscreentext text="{NAME}" pcbX={0} pcbY={-6.6} fontSize={.8} layer="bottom"/>
-      </footprint>}
+      <courtyardrect width={13.5} height={17.5}/></footprint>}
       // Supplier OBJ has a 4 mm D shaft; use the manufacturer's 6 mm knurled
       // shaft envelope instead. PCB top is z=0 in this local model.
       cadModel={{jscad:encoderCadModel}}

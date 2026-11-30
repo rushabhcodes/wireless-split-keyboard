@@ -11,7 +11,7 @@ const pinAttributes = {
   pin3: {requiresGround: true, mustBeConnected: true}
 } satisfies NonNullable<ChipProps["pinAttributes"]>
 
-export const TPD2EUSB30ADRTR = (props: ChipProps<typeof pinLabels>) => {
+export const TPD2EUSB30ADRTR = (props: Omit<ChipProps<typeof pinLabels>, 'pinAttributes'> & Pick<ChipProps, 'pinAttributes'>) => {
   return (
     <chip
       pinLabels={pinLabels}

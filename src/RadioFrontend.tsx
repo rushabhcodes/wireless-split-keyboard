@@ -20,12 +20,15 @@ export function RadioFrontend({half}:{half:Half}) {
  {ref:'C_ANT_TUNE',kind:'C',value:'1pF',from:'RF_TUNE',to:'GND',dx:-9,dy:6,doNotPlace:true},
  ]
  return <>
- <schematicsection name="rf" displayName="RF match + antenna" sectionTitleFontSize={.4}/>
+ <schematicsection name="rf" displayName="" sectionTitleFontSize={.4}/>
+ <schematictext text="RF match + antenna" schX={81.25} schY={10.5} fontSize={.4} anchor="left"/>
  <Passives half={half} anchor="U1" section="rf" specs={specs} schX={82} schY={8}/>
  <chip name="ANT1" manufacturerPartNumber="2450AT18A0100002E" pinLabels={{pin1:'FEED',pin2:'NC_ANCHOR'}}
+  pinAttributes={{pin1:{isPassive:true,requiresPower:false,requiresGround:false},pin2:{doNotConnect:true}}}
   footprint={<footprint>
    <smtpad shape="rect" width={0.8} height={1.6} pcbX={-1.7} pcbY={0} portHints={['pin1']}/>
    <smtpad shape="rect" width={0.8} height={1.6} pcbX={1.7} pcbY={0} portHints={['pin2']}/>
+   <courtyardrect width={4.7} height={2.1}/>
   </footprint>}
   pcbX={x} pcbY={49} pcbRotation={270} layer="bottom" schX={88} schY={2} schSectionName="rf"
   connections={{FEED:'net.RF_FEED'}} />

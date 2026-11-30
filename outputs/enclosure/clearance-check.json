@@ -22,23 +22,22 @@
         4.75
       ],
       "batteryTopZ": -4.25,
-      "panelFit": "14 x 32 x 0.745 mm glass on 0.2 mm adhesive, straight 13.63 mm FPC to top connector",
+      "panelFit": "14 x 32 x 0.745 mm glass on 0.2 mm adhesive, gently curved 13.63 mm FPC to top connector",
       "panelBottomZ": 1.8,
       "panelSupportZ": 1.6,
       "panelAdhesiveThicknessMm": 0.2,
       "panelXYClearancePerSideMm": 0.2,
       "panelUpperLipClearanceMm": 0.255,
-      "panelSupportAreaMm2": 141.2,
+      "panelSupportAreaMm2": 139.1,
       "panelWindowActiveClearanceMm": [
         0.378,
         0.36
       ],
-      "flexChannelWidthMm": 7.8,
-      "flexMaximumNeckWidthMm": 7.3,
-      "flexStiffenerWidthMm": 6.5,
+      "flexChannelWidthMm": 9.9,
+      "flexMaximumNeckWidthMm": 9.47,
+      "flexStiffenerWidthMm": 5.5,
       "keycapFullTravelMm": 3.5,
-      "keycapRimToPlateAtFullTravelMm": 1.6,
-      "keycapCavityToHousingAtFullTravelMm": 0.3,
+      "keycapProfile": "KLP Lame Choc stem / Choc size, unscaled upstream CAD",
       "usbBodyBottomAllocationZ": -4.1,
       "portWindowZ": [
         -6,
@@ -75,7 +74,7 @@
         },
         "CASE_PLATE": {
           "watertight": true,
-          "volumeMm3": 9770.498,
+          "volumeMm3": 9728.162,
           "bounds": [
             [
               -73.83509063720703,
@@ -192,23 +191,22 @@
         4.75
       ],
       "batteryTopZ": -4.25,
-      "panelFit": "14 x 32 x 0.745 mm glass on 0.2 mm adhesive, straight 13.63 mm FPC to top connector",
+      "panelFit": "14 x 32 x 0.745 mm glass on 0.2 mm adhesive, gently curved 13.63 mm FPC to top connector",
       "panelBottomZ": 1.8,
       "panelSupportZ": 1.6,
       "panelAdhesiveThicknessMm": 0.2,
       "panelXYClearancePerSideMm": 0.2,
       "panelUpperLipClearanceMm": 0.255,
-      "panelSupportAreaMm2": 141.2,
+      "panelSupportAreaMm2": 139.1,
       "panelWindowActiveClearanceMm": [
         0.378,
         0.36
       ],
-      "flexChannelWidthMm": 7.8,
-      "flexMaximumNeckWidthMm": 7.3,
-      "flexStiffenerWidthMm": 6.5,
+      "flexChannelWidthMm": 9.9,
+      "flexMaximumNeckWidthMm": 9.47,
+      "flexStiffenerWidthMm": 5.5,
       "keycapFullTravelMm": 3.5,
-      "keycapRimToPlateAtFullTravelMm": 1.6,
-      "keycapCavityToHousingAtFullTravelMm": 0.3,
+      "keycapProfile": "KLP Lame Choc stem / Choc size, unscaled upstream CAD",
       "usbBodyBottomAllocationZ": -4.1,
       "portWindowZ": [
         -6,
@@ -245,7 +243,7 @@
         },
         "CASE_PLATE": {
           "watertight": true,
-          "volumeMm3": 9770.498,
+          "volumeMm3": 9728.162,
           "bounds": [
             [
               -73.83509063720703,
