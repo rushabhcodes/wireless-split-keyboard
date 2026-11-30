@@ -13,6 +13,8 @@ for half in ['left','right']:
  assert hashlib.sha256(data).hexdigest()==report['halves'][half]['circuitJsonSha256'], 'Rebuild/recheck before publishing'
 out=root/'.cache/cloud-publish';out.mkdir(parents=True,exist_ok=True)
 for folder in ['src','imports','patches']:shutil.copytree(root/folder,out/folder,dirs_exist_ok=True)
+(out/'scripts').mkdir(exist_ok=True)
+shutil.copy2(root/'scripts/prepare-cloud-dependencies.ts',out/'scripts/prepare-cloud-dependencies.ts')
 # No local build artifacts are uploaded. The registry worker builds these sources.
 if (out/'dist').exists():shutil.rmtree(out/'dist')
 for folder in ['src','imports']:

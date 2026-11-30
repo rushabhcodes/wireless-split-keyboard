@@ -44,7 +44,9 @@ the footprint still declares its actual +Y mouth direction. Courtyard, copper,
 connectivity and measured enclosure checks remain enabled. A regression test
 checks that external USB orientation warnings still work and that omitting the
 internal role restores the FPC heuristic warning. The patch is installed by Bun
-on the server as well as locally.
+on the server as well as locally. The cloud prebuild reinstalls generated
+`node_modules` from the lockfile so the image's external dependency symlinks
+cannot resolve an unpatched copy outside the project.
 
 Optional exploded-view stages were removed because the SDK cannot check closed
 collision geometry for all vendor meshes. The measured assembly, battery-bay and

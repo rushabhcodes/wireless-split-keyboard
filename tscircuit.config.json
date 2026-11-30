@@ -6,6 +6,7 @@
   "previewComponentPath": "left.circuit.tsx",
   "siteDefaultComponentPath": "left.circuit.tsx",
   "alwaysUseLatestTscircuitOnCloud": false,
+  "prebuildCommand": "bun scripts/prepare-cloud-dependencies.ts",
   "buildCommand": "bun src/build-project.ts",
   "build": {
     "circuitJson": true,

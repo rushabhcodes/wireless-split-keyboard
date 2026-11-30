@@ -2,7 +2,7 @@
   "generatedAt": "2026-11-30T13:35:01.207Z",
   "builder": "tsci build + native 4096px GLB textures and seven A4 schematic sheets via src/build-project.ts",
   "inputs": {
-    "sha256": "1ab0673e3cfa594d62b0b25649ef09cb3c7179260bcd12ff4e6c2b4ac427b020",
+    "sha256": "9d1bffaf6071b5cc287c88134aed229fdf6e4d7a8d206f48b4cc98e7251a8c71",
     "files": [
       "bun.lock",
       "imports/ABS07_32_768KHZ_9_T.tsx",
@@ -84,5 +84,24 @@
       "vias": 273
     }
   },
-  "status": "ROUTED PROTOTYPE — hardware validation pending"
+  "status": "ROUTED PROTOTYPE — hardware validation pending",
+  "inputRevalidation": {
+    "at": "2026-11-30T13:51:04.239Z",
+    "previousInputHash": "1ab0673e3cfa594d62b0b25649ef09cb3c7179260bcd12ff4e6c2b4ac427b020",
+    "reason": "Cloud dependency bootstrap only. Clean isolated dependency install and fresh tsci build reproduced every circuit record except source-filesystem metadata. Previously measured Circuit JSON/GLB artifacts are retained unchanged.",
+    "boards": {
+      "left": {
+        "identicalNonMetadataRecords": true,
+        "nativeErrors": 0,
+        "nativeWarnings": 0,
+        "normalizedCircuitSha256": "d6ff2c26dae1dee4c69907e48cec03f404c6dd732604bd984eb43213a6bb2c80"
+      },
+      "right": {
+        "identicalNonMetadataRecords": true,
+        "nativeErrors": 0,
+        "nativeWarnings": 0,
+        "normalizedCircuitSha256": "ebd089947f305362c1edda597e7590ab201f45af8396c3c20e216dcb9828da9f"
+      }
+    }
+  }
 }
